@@ -1,0 +1,7267 @@
+fileFormatVersion: 2
+guid: e8ea95d50ad1db7469f5c5c028252eec
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2095340482644723039
+    second: JOSE_0
+  - first:
+      213: -2160442716366619081
+    second: JOSE_1
+  - first:
+      213: -3627491701428257903
+    second: JOSE_2
+  - first:
+      213: -9021593582539275889
+    second: JOSE_3
+  - first:
+      213: -1228905764414750753
+    second: JOSE_4
+  - first:
+      213: 7285089781428048730
+    second: JOSE_5
+  - first:
+      213: -8816563131359531637
+    second: JOSE_6
+  - first:
+      213: -7127349575262437477
+    second: JOSE_7
+  - first:
+      213: 7957382932951001478
+    second: JOSE_8
+  - first:
+      213: 7663428258927562980
+    second: JOSE_9
+  - first:
+      213: -1049006689860178425
+    second: JOSE_10
+  - first:
+      213: -958721936970255287
+    second: JOSE_11
+  - first:
+      213: -3291421703007216322
+    second: JOSE_12
+  - first:
+      213: 1858477999682680985
+    second: JOSE_13
+  - first:
+      213: -3388153512311991339
+    second: JOSE_14
+  - first:
+      213: 7342602148733058829
+    second: JOSE_15
+  - first:
+      213: 3766282076607463026
+    second: JOSE_16
+  - first:
+      213: 8834921118713816248
+    second: JOSE_17
+  - first:
+      213: 331638617985480607
+    second: JOSE_18
+  - first:
+      213: -460583798038071439
+    second: JOSE_19
+  - first:
+      213: -2109605836638250688
+    second: JOSE_20
+  - first:
+      213: -2605377334943144285
+    second: JOSE_21
+  - first:
+      213: -3645602530881360143
+    second: JOSE_22
+  - first:
+      213: 3678324081882436438
+    second: JOSE_23
+  - first:
+      213: -6444328189535080908
+    second: JOSE_24
+  - first:
+      213: -5207820834957766607
+    second: JOSE_25
+  - first:
+      213: -36590559127089135
+    second: JOSE_26
+  - first:
+      213: -8151743511116878723
+    second: JOSE_27
+  - first:
+      213: 4467476560459115956
+    second: JOSE_28
+  - first:
+      213: 8970831346428144831
+    second: JOSE_29
+  - first:
+      213: 8361543003120753701
+    second: JOSE_30
+  - first:
+      213: 3271152160777806307
+    second: JOSE_31
+  - first:
+      213: -4162985933664882869
+    second: JOSE_32
+  - first:
+      213: -2845490543145994913
+    second: JOSE_33
+  - first:
+      213: 8078158886879253223
+    second: JOSE_34
+  - first:
+      213: 387542608384438810
+    second: JOSE_35
+  - first:
+      213: 5455362217277116382
+    second: JOSE_36
+  - first:
+      213: 7944662921901179955
+    second: JOSE_37
+  - first:
+      213: -5676935215091677243
+    second: JOSE_38
+  - first:
+      213: 728385353085142808
+    second: JOSE_39
+  - first:
+      213: -6764078997380784859
+    second: JOSE_40
+  - first:
+      213: 2752421394112584548
+    second: JOSE_41
+  - first:
+      213: -6832568204443405183
+    second: JOSE_42
+  - first:
+      213: 5622271257909875104
+    second: JOSE_43
+  - first:
+      213: 6160639468427633708
+    second: JOSE_44
+  - first:
+      213: -770706550826769375
+    second: JOSE_45
+  - first:
+      213: -9023872474565801665
+    second: JOSE_46
+  - first:
+      213: 9141249397569976323
+    second: JOSE_47
+  - first:
+      213: 7493339116022922040
+    second: JOSE_48
+  - first:
+      213: 3920949794631109466
+    second: JOSE_49
+  - first:
+      213: 2114447067268630135
+    second: JOSE_50
+  - first:
+      213: 8736561111479280135
+    second: JOSE_51
+  - first:
+      213: 8187669912618303584
+    second: JOSE_52
+  - first:
+      213: -2356140038618208452
+    second: JOSE_53
+  - first:
+      213: 8443662158566108477
+    second: JOSE_54
+  - first:
+      213: 843224978840218485
+    second: JOSE_55
+  - first:
+      213: 639804572694143918
+    second: JOSE_56
+  - first:
+      213: 2194144475318574128
+    second: JOSE_57
+  - first:
+      213: 8728237822227904403
+    second: JOSE_58
+  - first:
+      213: 8565992093466475266
+    second: JOSE_59
+  - first:
+      213: -1014239720379209404
+    second: JOSE_60
+  - first:
+      213: 8030098302801058476
+    second: JOSE_61
+  - first:
+      213: -279093548105710541
+    second: JOSE_62
+  - first:
+      213: -7461309112718596889
+    second: JOSE_63
+  - first:
+      213: -3707433070643645630
+    second: JOSE_64
+  - first:
+      213: 7081223453611649549
+    second: JOSE_65
+  - first:
+      213: 4150939307449334548
+    second: JOSE_66
+  - first:
+      213: 6116883805959759491
+    second: JOSE_67
+  - first:
+      213: -727840422367185792
+    second: JOSE_68
+  - first:
+      213: -1719146106860044752
+    second: JOSE_69
+  - first:
+      213: -4683555783408331762
+    second: JOSE_70
+  - first:
+      213: 7677724683066902042
+    second: JOSE_71
+  - first:
+      213: -5643344679084134754
+    second: JOSE_72
+  - first:
+      213: -7698039961265279502
+    second: JOSE_73
+  - first:
+      213: 4561995913696876046
+    second: JOSE_74
+  - first:
+      213: -8952333365950922124
+    second: JOSE_75
+  - first:
+      213: -4989979447934290238
+    second: JOSE_76
+  - first:
+      213: 2405783754277215978
+    second: JOSE_77
+  - first:
+      213: -7462056719448500338
+    second: JOSE_78
+  - first:
+      213: -8925364696483281501
+    second: JOSE_79
+  - first:
+      213: -3012871579977638907
+    second: JOSE_80
+  - first:
+      213: 7989490975237238438
+    second: JOSE_81
+  - first:
+      213: 4602759992654943611
+    second: JOSE_82
+  - first:
+      213: 8110415167100488306
+    second: JOSE_83
+  - first:
+      213: -3295071159378404900
+    second: JOSE_84
+  - first:
+      213: 8958285709093343265
+    second: JOSE_85
+  - first:
+      213: 1790921401816548668
+    second: JOSE_86
+  - first:
+      213: 2024991924680665611
+    second: JOSE_87
+  - first:
+      213: -5196198113657650320
+    second: JOSE_88
+  - first:
+      213: 8327431899095855708
+    second: JOSE_89
+  - first:
+      213: 5461548924324966834
+    second: JOSE_90
+  - first:
+      213: -5155901028886164758
+    second: JOSE_91
+  - first:
+      213: -4287381496516518328
+    second: JOSE_92
+  - first:
+      213: 436280790434470187
+    second: JOSE_93
+  - first:
+      213: 5441009467055859404
+    second: JOSE_94
+  - first:
+      213: -8082432552125606209
+    second: JOSE_95
+  - first:
+      213: -8284322556722228724
+    second: JOSE_96
+  - first:
+      213: -259977867680062509
+    second: JOSE_97
+  - first:
+      213: -8417114242210818344
+    second: JOSE_98
+  - first:
+      213: -1694778238218097160
+    second: JOSE_99
+  - first:
+      213: -7734435556837822306
+    second: JOSE_100
+  - first:
+      213: -1653300461865849643
+    second: JOSE_101
+  - first:
+      213: 6592128009825250608
+    second: JOSE_102
+  - first:
+      213: 5122444350582381622
+    second: JOSE_103
+  - first:
+      213: -5621224370433595245
+    second: JOSE_104
+  - first:
+      213: -3182178150794233902
+    second: JOSE_105
+  - first:
+      213: -2344606007986620316
+    second: JOSE_106
+  - first:
+      213: -7091778501738522794
+    second: JOSE_107
+  - first:
+      213: 948427473762338773
+    second: JOSE_108
+  - first:
+      213: 216823998397872434
+    second: JOSE_109
+  - first:
+      213: 2827860997056786088
+    second: JOSE_110
+  - first:
+      213: -2033226533500160022
+    second: JOSE_111
+  - first:
+      213: 2741847063559390947
+    second: JOSE_112
+  - first:
+      213: -969782228718905132
+    second: JOSE_113
+  - first:
+      213: 8014902152687215851
+    second: JOSE_114
+  - first:
+      213: 1298016118729502576
+    second: JOSE_115
+  - first:
+      213: -377425836040153390
+    second: JOSE_116
+  - first:
+      213: 7626391073828094621
+    second: JOSE_117
+  - first:
+      213: -3875261682192502305
+    second: JOSE_118
+  - first:
+      213: -9222210582122255842
+    second: JOSE_119
+  - first:
+      213: -2904095381142472572
+    second: JOSE_120
+  - first:
+      213: -7616608025425881843
+    second: JOSE_121
+  - first:
+      213: -6478627676913569319
+    second: JOSE_122
+  - first:
+      213: 3108671246085205769
+    second: JOSE_123
+  - first:
+      213: 6345245518952447967
+    second: JOSE_124
+  - first:
+      213: -3452265241352524115
+    second: JOSE_125
+  - first:
+      213: -6673698197887356582
+    second: JOSE_126
+  - first:
+      213: -5854626032757377105
+    second: JOSE_127
+  - first:
+      213: 7172018830750338263
+    second: JOSE_128
+  - first:
+      213: -7970492777758065758
+    second: JOSE_129
+  - first:
+      213: 2789408158103736946
+    second: JOSE_130
+  - first:
+      213: 6259178841433997008
+    second: JOSE_131
+  - first:
+      213: 4873802324762616985
+    second: JOSE_132
+  - first:
+      213: 8008126923192977176
+    second: JOSE_133
+  - first:
+      213: 7823054027388331883
+    second: JOSE_134
+  - first:
+      213: 2897212976513704550
+    second: JOSE_135
+  - first:
+      213: -3221006941026892540
+    second: JOSE_136
+  - first:
+      213: 3453349388879291128
+    second: JOSE_137
+  - first:
+      213: -9154517012998638388
+    second: JOSE_138
+  - first:
+      213: 1757336568002505942
+    second: JOSE_139
+  - first:
+      213: -2781581312067427515
+    second: JOSE_140
+  - first:
+      213: -3300293063422289678
+    second: JOSE_141
+  - first:
+      213: 3762253874306500045
+    second: JOSE_142
+  - first:
+      213: -1004627359233461576
+    second: JOSE_143
+  - first:
+      213: 3521104741238970251
+    second: JOSE_144
+  - first:
+      213: 805991059406324303
+    second: JOSE_145
+  - first:
+      213: 4745468629740054445
+    second: JOSE_146
+  - first:
+      213: 110369612297689504
+    second: JOSE_147
+  - first:
+      213: -3256254002326156685
+    second: JOSE_148
+  - first:
+      213: 4213739532535403586
+    second: JOSE_149
+  - first:
+      213: 2758566759653133447
+    second: JOSE_150
+  - first:
+      213: -691577417364952751
+    second: JOSE_151
+  - first:
+      213: 7362804730723639295
+    second: JOSE_152
+  - first:
+      213: 4004655391587262339
+    second: JOSE_153
+  - first:
+      213: 7362414226464756103
+    second: JOSE_154
+  - first:
+      213: -1940809530411968259
+    second: JOSE_155
+  - first:
+      213: 6461190910458191694
+    second: JOSE_156
+  - first:
+      213: -8784811910938662553
+    second: JOSE_157
+  - first:
+      213: 537324024002643717
+    second: JOSE_158
+  - first:
+      213: -5730115081291882653
+    second: JOSE_159
+  - first:
+      213: -5531874191364042305
+    second: JOSE_160
+  - first:
+      213: 3700931276552405730
+    second: JOSE_161
+  - first:
+      213: -4977557565509071963
+    second: JOSE_162
+  - first:
+      213: 7156093913928813718
+    second: JOSE_163
+  - first:
+      213: -1159644599010467840
+    second: JOSE_164
+  - first:
+      213: -2046904886459420296
+    second: JOSE_165
+  - first:
+      213: -3865186754099560811
+    second: JOSE_166
+  - first:
+      213: -3083118806175140946
+    second: JOSE_167
+  - first:
+      213: -7759066643585392737
+    second: JOSE_168
+  - first:
+      213: -5350612695300774581
+    second: JOSE_169
+  - first:
+      213: 273903931610517285
+    second: JOSE_170
+  - first:
+      213: 6518036578242317958
+    second: JOSE_171
+  - first:
+      213: 805765989452586467
+    second: JOSE_172
+  - first:
+      213: -3309283613817509299
+    second: JOSE_173
+  - first:
+      213: 4793629248488110472
+    second: JOSE_174
+  - first:
+      213: -2165514593746480135
+    second: JOSE_175
+  - first:
+      213: 9042868810148838492
+    second: JOSE_176
+  - first:
+      213: 7690213597050846138
+    second: JOSE_177
+  - first:
+      213: -8617327619257220378
+    second: JOSE_178
+  - first:
+      213: 7527299297355789137
+    second: JOSE_179
+  - first:
+      213: 926370497748979345
+    second: JOSE_180
+  - first:
+      213: 6063889362174761595
+    second: JOSE_181
+  - first:
+      213: -2345495518648149105
+    second: JOSE_182
+  - first:
+      213: -5663244642148912118
+    second: JOSE_183
+  - first:
+      213: 5504360251419043448
+    second: JOSE_184
+  - first:
+      213: -9045430328693468899
+    second: JOSE_185
+  - first:
+      213: -2216765972339686505
+    second: JOSE_186
+  - first:
+      213: 4018796289256115085
+    second: JOSE_187
+  - first:
+      213: -5115875574034274868
+    second: JOSE_188
+  - first:
+      213: 994786775132190653
+    second: JOSE_189
+  - first:
+      213: 5964775931245318075
+    second: JOSE_190
+  - first:
+      213: -5935360565921919035
+    second: JOSE_191
+  - first:
+      213: -6262876911712497307
+    second: JOSE_192
+  - first:
+      213: -6154731368293142193
+    second: JOSE_193
+  - first:
+      213: -392685485631544
+    second: JOSE_194
+  - first:
+      213: -2103185032167043129
+    second: JOSE_195
+  - first:
+      213: -2497867254603196894
+    second: JOSE_196
+  - first:
+      213: 6659115517993961151
+    second: JOSE_197
+  - first:
+      213: 1815468126615860142
+    second: JOSE_198
+  - first:
+      213: -8914307714420284181
+    second: JOSE_199
+  - first:
+      213: 8225572839870394274
+    second: JOSE_200
+  - first:
+      213: 7563371896223893409
+    second: JOSE_201
+  - first:
+      213: -8493262136665031529
+    second: JOSE_202
+  - first:
+      213: -4064322048246283323
+    second: JOSE_203
+  - first:
+      213: -8544658224771217149
+    second: JOSE_204
+  - first:
+      213: -5651259435944746489
+    second: JOSE_205
+  - first:
+      213: 7184768188257137236
+    second: JOSE_206
+  - first:
+      213: -3507873152275817412
+    second: JOSE_207
+  - first:
+      213: 3893870752271747182
+    second: JOSE_208
+  - first:
+      213: -3442182538719997008
+    second: JOSE_209
+  - first:
+      213: 1395045643539837056
+    second: JOSE_210
+  - first:
+      213: -4163366496876025082
+    second: JOSE_211
+  - first:
+      213: -3858704933254998678
+    second: JOSE_212
+  - first:
+      213: -1504128135977276214
+    second: JOSE_213
+  - first:
+      213: 3555779364505249704
+    second: JOSE_214
+  - first:
+      213: 1035509967818810298
+    second: JOSE_215
+  - first:
+      213: 3880985554631628097
+    second: JOSE_216
+  - first:
+      213: -4297025213349730182
+    second: JOSE_217
+  - first:
+      213: -1306838707467348688
+    second: JOSE_218
+  - first:
+      213: 1505617539525859978
+    second: JOSE_219
+  - first:
+      213: -6312423863004364991
+    second: JOSE_220
+  - first:
+      213: -4854456450792326958
+    second: JOSE_221
+  - first:
+      213: -8214709067202973689
+    second: JOSE_222
+  - first:
+      213: -2712647908119495339
+    second: JOSE_223
+  - first:
+      213: -5310041113509790559
+    second: JOSE_224
+  - first:
+      213: -8435920199436955120
+    second: JOSE_225
+  - first:
+      213: 3954090862274863492
+    second: JOSE_226
+  - first:
+      213: -4265136231279403012
+    second: JOSE_227
+  - first:
+      213: -7218487092940757604
+    second: JOSE_228
+  - first:
+      213: 3985873549808500400
+    second: JOSE_229
+  - first:
+      213: 3322556020183313282
+    second: JOSE_230
+  - first:
+      213: -9146350290264783567
+    second: JOSE_231
+  - first:
+      213: -5914998798936891515
+    second: JOSE_232
+  - first:
+      213: 5311528109707462279
+    second: JOSE_233
+  - first:
+      213: 8672126134098489963
+    second: JOSE_234
+  - first:
+      213: 8619879897457931456
+    second: JOSE_235
+  - first:
+      213: -210665632082879167
+    second: JOSE_236
+  - first:
+      213: -1344684937431771621
+    second: JOSE_237
+  - first:
+      213: 111173691932899899
+    second: JOSE_238
+  - first:
+      213: -3121038375145826412
+    second: JOSE_239
+  - first:
+      213: -2684933404639164739
+    second: JOSE_240
+  - first:
+      213: 717422714355256017
+    second: JOSE_241
+  - first:
+      213: 6286808016292319
+    second: JOSE_242
+  - first:
+      213: 8285560402335242434
+    second: JOSE_243
+  - first:
+      213: -7482073587583329433
+    second: JOSE_244
+  - first:
+      213: 3416128222676888886
+    second: JOSE_245
+  - first:
+      213: -8262615129037225514
+    second: JOSE_246
+  - first:
+      213: 576547939939367549
+    second: JOSE_247
+  - first:
+      213: -3327643841514232744
+    second: JOSE_248
+  - first:
+      213: -3606017487923948455
+    second: JOSE_249
+  - first:
+      213: 403062541551184796
+    second: JOSE_250
+  - first:
+      213: 4343905281626704952
+    second: JOSE_251
+  - first:
+      213: -873156101170446595
+    second: JOSE_252
+  - first:
+      213: 2516574858228446323
+    second: JOSE_253
+  - first:
+      213: 5822647926544333987
+    second: JOSE_254
+  - first:
+      213: -8952205141708608738
+    second: JOSE_255
+  - first:
+      213: -8802842270324749387
+    second: JOSE_256
+  - first:
+      213: 1859720616448304153
+    second: JOSE_257
+  - first:
+      213: 3926983391775204706
+    second: JOSE_258
+  - first:
+      213: 729108176317942095
+    second: JOSE_259
+  - first:
+      213: 4914867684998213950
+    second: JOSE_260
+  - first:
+      213: -4727095041476835400
+    second: JOSE_261
+  - first:
+      213: 6712698721025921737
+    second: JOSE_262
+  - first:
+      213: 205627166169947334
+    second: JOSE_263
+  - first:
+      213: 1362098642496453546
+    second: JOSE_264
+  - first:
+      213: -6650698935727678595
+    second: JOSE_265
+  - first:
+      213: 5842038040286051294
+    second: JOSE_266
+  - first:
+      213: -9031649920609870724
+    second: JOSE_267
+  - first:
+      213: 7825910633152056222
+    second: JOSE_268
+  - first:
+      213: 3415381552653458675
+    second: JOSE_269
+  - first:
+      213: 5614186558162552758
+    second: JOSE_270
+  - first:
+      213: 3622310364229439703
+    second: JOSE_271
+  - first:
+      213: 2958637410744497142
+    second: JOSE_272
+  - first:
+      213: -7955431684763530432
+    second: JOSE_273
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: JOSE_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 931
+        width: 292
+        height: 323
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aa3770ceeadbe2e0800000000000000
+      internalID: -2095340482644723039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_1
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 148
+        width: 405
+        height: 1106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73e3365cbc09402e0800000000000000
+      internalID: -2160442716366619081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_2
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 582
+        width: 251
+        height: 672
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19bf0be448f88adc0800000000000000
+      internalID: -3627491701428257903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_3
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 1235
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f818dc46f6cdcc280800000000000000
+      internalID: -9021593582539275889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_4
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 1227
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdff0a1e7bc02fee0800000000000000
+      internalID: -1228905764414750753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_5
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 944
+        width: 268
+        height: 310
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a53d8d2ee86d91560800000000000000
+      internalID: 7285089781428048730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_6
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 1179
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8d628f4b8645a580800000000000000
+      internalID: -8816563131359531637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_7
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 1195
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9f7378d251961d90800000000000000
+      internalID: -7127349575262437477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_8
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 1096
+        width: 82
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 689ec441e9d4e6e60800000000000000
+      internalID: 7957382932951001478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_9
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 1171
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e0511f1667f95a60800000000000000
+      internalID: 7663428258927562980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1052
+        width: 83
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70e20e339fd2171f0800000000000000
+      internalID: -1049006689860178425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_11
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 1128
+        width: 51
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94473845a7fe1b2f0800000000000000
+      internalID: -958721936970255287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_12
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 1124
+        width: 47
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3d5e3a56658252d0800000000000000
+      internalID: -3291421703007216322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_13
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 1141
+        width: 50
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 998f6f1e4e3aac910800000000000000
+      internalID: 1858477999682680985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_14
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 1175
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d3d62ee45cdaf0d0800000000000000
+      internalID: -3388153512311991339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_15
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 1173
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0ff04260c926e560800000000000000
+      internalID: 7342602148733058829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_16
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 1124
+        width: 15
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27ebb141895844430800000000000000
+      internalID: 3766282076607463026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_17
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 1154
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b4a883b2f1fb9a70800000000000000
+      internalID: 8834921118713816248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_18
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 1148
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9773d2e0973a9400800000000000000
+      internalID: 331638617985480607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_19
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 1148
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 177f3a8d97dab99f0800000000000000
+      internalID: -460583798038071439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_20
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 1160
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04916133bac29b2e0800000000000000
+      internalID: -2109605836638250688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_21
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 1157
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a62cd42e17d7dbd0800000000000000
+      internalID: -2605377334943144285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_22
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 1143
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fe2d8a30d7386dc0800000000000000
+      internalID: -3645602530881360143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_23
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 1146
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6531e5d83480c0330800000000000000
+      internalID: 3678324081882436438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_24
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 1140
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43ea9b6b7a52196a0800000000000000
+      internalID: -6444328189535080908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_25
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 1146
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 130d676fa8a1ab7b0800000000000000
+      internalID: -5207820834957766607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_26
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 1128
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 110d81194110e7ff0800000000000000
+      internalID: -36590559127089135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_27
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 1130
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7c68c767703fde80800000000000000
+      internalID: -8151743511116878723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_28
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 1074
+        width: 44
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bdac84134aaffd30800000000000000
+      internalID: 4467476560459115956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_29
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 1120
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbce9cf749bce7c70800000000000000
+      internalID: 8970831346428144831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_30
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 1074
+        width: 23
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52c5a2b5f0b2a0470800000000000000
+      internalID: 8361543003120753701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_31
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 1112
+        width: 8
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e1a9651f87756d20800000000000000
+      internalID: 3271152160777806307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_32
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 1092
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4fe4fa895a1a36c0800000000000000
+      internalID: -4162985933664882869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_33
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 1080
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f55bc045d69c288d0800000000000000
+      internalID: -2845490543145994913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_34
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 1072
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e25a9b25b26b1070800000000000000
+      internalID: 8078158886879253223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_35
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 1066
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a123514f2f3d06500800000000000000
+      internalID: 387542608384438810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_36
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 1078
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edfc3e9680755bb40800000000000000
+      internalID: 5455362217277116382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_37
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 1054
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3340328b5dc114e60800000000000000
+      internalID: 7944662921901179955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_38
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 1052
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c70e83ef797731b0800000000000000
+      internalID: -5676935215091677243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_39
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 1056
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 817cc369e9ebb1a00800000000000000
+      internalID: 728385353085142808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_40
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 1050
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52d10705df92122a0800000000000000
+      internalID: -6764078997380784859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_41
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 1050
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46b144ccca0923620800000000000000
+      internalID: 2752421394112584548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_42
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 1008
+        width: 35
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 184b5862b67dd21a0800000000000000
+      internalID: -6832568204443405183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_43
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 1052
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a15b96cbe1560e40800000000000000
+      internalID: 5622271257909875104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_44
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 974
+        width: 44
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2461e0c4fcfe7550800000000000000
+      internalID: 6160639468427633708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_45
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1018
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12467e3b976ed45f0800000000000000
+      internalID: -770706550826769375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_46
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 1032
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f39841f7bc3c4c280800000000000000
+      internalID: -9023872474565801665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_47
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 1038
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 308796905ed3cde70800000000000000
+      internalID: 9141249397569976323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_48
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 1028
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83bf5108930bdf760800000000000000
+      internalID: 7493339116022922040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_49
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 987
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5bc02b60130a6630800000000000000
+      internalID: 3920949794631109466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_50
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 1010
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 776c9e4a766085d10800000000000000
+      internalID: 2114447067268630135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_51
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 986
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 702e638ea008e3970800000000000000
+      internalID: 8736561111479280135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_52
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 964
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06084c7c76270a170800000000000000
+      internalID: 8187669912618303584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_53
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 978
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3726154e1f4d4fd0800000000000000
+      internalID: -2356140038618208452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_54
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 976
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3dadbc2ff9ed2570800000000000000
+      internalID: 8443662158566108477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_55
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 1000
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57be18196acb3bb00800000000000000
+      internalID: 843224978840218485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_56
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 990
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea3ea197eda01e800800000000000000
+      internalID: 639804572694143918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_57
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 970
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03cdf3576ca237e10800000000000000
+      internalID: 2194144475318574128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_58
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 988
+        width: 37
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 397f50d1e0ee02970800000000000000
+      internalID: 8728237822227904403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_59
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 980
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20bbfd7ac6480e670800000000000000
+      internalID: 8565992093466475266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_60
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 998
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 449a4b51952bce1f0800000000000000
+      internalID: -1014239720379209404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_61
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 998
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caa9ce17cd3a07f60800000000000000
+      internalID: 8030098302801058476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_62
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 1004
+        width: 8
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3344e0e85e5702cf0800000000000000
+      internalID: -279093548105710541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_63
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 968
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e4e509c4ea147890800000000000000
+      internalID: -7461309112718596889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_64
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 962
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 243ffbbd34d8c8cc0800000000000000
+      internalID: -3707433070643645630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_65
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 955
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0aefaf863f854260800000000000000
+      internalID: 7081223453611649549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_66
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 971
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41b39b8be491b9930800000000000000
+      internalID: 4150939307449334548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_67
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 939
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3862292b96983e450800000000000000
+      internalID: 6116883805959759491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_68
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 937
+        width: 32
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08432abfdf036e5f0800000000000000
+      internalID: -727840422367185792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_69
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 937
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03e7c9769bd5428e0800000000000000
+      internalID: -1719146106860044752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_70
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 947
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e04583c54daa00fb0800000000000000
+      internalID: -4683555783408331762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_71
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 943
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a168371cbe1cc8a60800000000000000
+      internalID: 7677724683066902042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_72
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 945
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9e69120aefcea1b0800000000000000
+      internalID: -5643344679084134754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_73
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 927
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fd6502f0711b2590800000000000000
+      internalID: -7698039961265279502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_74
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 941
+        width: 32
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e069faeec177f4f30800000000000000
+      internalID: 4561995913696876046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_75
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 789
+        width: 82
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4724e933c3ce2c380800000000000000
+      internalID: -8952333365950922124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_76
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 937
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c67061512800cab0800000000000000
+      internalID: -4989979447934290238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_77
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 905
+        width: 32
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aee5910049f036120800000000000000
+      internalID: 2405783754277215978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_78
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 936
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e87947703f2717890800000000000000
+      internalID: -7462056719448500338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_79
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 927
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a54d4fd81cb22480800000000000000
+      internalID: -8925364696483281501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_80
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 580
+        width: 312
+        height: 356
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50c1099c2412036d0800000000000000
+      internalID: -3012871579977638907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_81
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 901
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ae643b36bf50ee60800000000000000
+      internalID: 7989490975237238438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_82
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 907
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b75d39ca3d940ef30800000000000000
+      internalID: 4602759992654943611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_83
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 897
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27a07f7af9bfd8070800000000000000
+      internalID: 8110415167100488306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_84
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 889
+        width: 13
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd99d931d3e8542d0800000000000000
+      internalID: -3295071159378404900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_85
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 885
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12097fea369325c70800000000000000
+      internalID: 8958285709093343265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_86
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 889
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c358be7b681aad810800000000000000
+      internalID: 1790921401816548668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_87
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 891
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0a20a73d673a1c10800000000000000
+      internalID: 2024991924680665611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_88
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 907
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07381e4a85563e7b0800000000000000
+      internalID: -5196198113657650320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_89
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 905
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c527ddc013bf09370800000000000000
+      internalID: 8327431899095855708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_90
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 546
+        width: 256
+        height: 390
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b17ec56fc15bcb40800000000000000
+      internalID: 5461548924324966834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_91
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 859
+        width: 32
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aea4b24d45f8278b0800000000000000
+      internalID: -5155901028886164758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_92
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 875
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84edc839e392084c0800000000000000
+      internalID: -4287381496516518328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_93
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 813
+        width: 33
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b295c20411bfd0600800000000000000
+      internalID: 436280790434470187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_94
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 829
+        width: 47
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc6e6675849528b40800000000000000
+      internalID: 5441009467055859404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_95
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 837
+        width: 51
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb6df799a6e65df80800000000000000
+      internalID: -8082432552125606209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_96
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 817
+        width: 51
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c02d0d1e68c280d80800000000000000
+      internalID: -8284322556722228724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_97
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 850
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d3677bb18f546cf0800000000000000
+      internalID: -259977867680062509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_98
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 840
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d694274137603b80800000000000000
+      internalID: -8417114242210818344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_99
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 839
+        width: 43
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fda2f1fb20fa78e0800000000000000
+      internalID: -1694778238218097160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_100
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 857
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e90f78007d3c9a490800000000000000
+      internalID: -7734435556837822306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_101
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 809
+        width: 28
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dc2f7f4dfb4e09e0800000000000000
+      internalID: -1653300461865849643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_102
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 833
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03d69839f71fb7b50800000000000000
+      internalID: 6592128009825250608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_103
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 837
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63c5b2a3ff3961740800000000000000
+      internalID: 5122444350582381622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_104
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 841
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3986985b7366df1b0800000000000000
+      internalID: -5621224370433595245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_105
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 833
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d776ede4d1a6d3d0800000000000000
+      internalID: -3182178150794233902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_106
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 813
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 468f5bb0249467fd0800000000000000
+      internalID: -2344606007986620316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_107
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 796
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6579f1ac601f49d90800000000000000
+      internalID: -7091778501738522794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_108
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 809
+        width: 30
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d743dc23cd792d00800000000000000
+      internalID: 948427473762338773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_109
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 783
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 239f84b1740520300800000000000000
+      internalID: 216823998397872434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_110
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 791
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ae60cb18949e3720800000000000000
+      internalID: 2827860997056786088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_111
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 791
+        width: 28
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae7f2d28d3788c3e0800000000000000
+      internalID: -2033226533500160022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_112
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 789
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e6c7eb906ffc0620800000000000000
+      internalID: 2741847063559390947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_113
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 784
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d819bb7334aa82f0800000000000000
+      internalID: -969782228718905132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_114
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 773
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be46f680b07aa3f60800000000000000
+      internalID: 8014902152687215851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_115
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 753
+        width: 32
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07f6a9568ca730210800000000000000
+      internalID: 1298016118729502576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_116
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 779
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d695c9a33d13caf0800000000000000
+      internalID: -377425836040153390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_117
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 755
+        width: 28
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d92cbb9764266d960800000000000000
+      internalID: 7626391073828094621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_118
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 743
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd1bb35380e483ac0800000000000000
+      internalID: -3875261682192502305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_119
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 757
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1a21c04650240080800000000000000
+      internalID: -9222210582122255842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_120
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 729
+        width: 44
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 488762d23a492b7d0800000000000000
+      internalID: -2904095381142472572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_121
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 761
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d05d91bfa5f5c4690800000000000000
+      internalID: -7616608025425881843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_122
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 747
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d17d8df37a4716a0800000000000000
+      internalID: -6478627676913569319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_123
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 744
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90f21622708342b20800000000000000
+      internalID: 3108671246085205769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_124
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 721
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdfbcc15e27de0850800000000000000
+      internalID: 6345245518952447967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_125
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 744
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dae21cacd071710d0800000000000000
+      internalID: -3452265241352524115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_126
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 730
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5172c809d24263a0800000000000000
+      internalID: -6673698197887356582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_127
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 727
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa7fdb074a030cea0800000000000000
+      internalID: -5854626032757377105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_128
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 734
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dc4949a021288360800000000000000
+      internalID: 7172018830750338263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_129
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 730
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2abf9e05c0f136190800000000000000
+      internalID: -7970492777758065758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_130
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 728
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 272995dd0f7f5b620800000000000000
+      internalID: 2789408158103736946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_131
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 705
+        width: 38
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0de70556ef11dd650800000000000000
+      internalID: 6259178841433997008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_132
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 714
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 994e2f0546933a340800000000000000
+      internalID: 4873802324762616985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_133
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 704
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 817c82df105922f60800000000000000
+      internalID: 8008126923192977176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_134
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 711
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b67ab298032119c60800000000000000
+      internalID: 7823054027388331883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_135
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 672
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66260cf1ad7f43820800000000000000
+      internalID: 2897212976513704550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_136
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 694
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4054605b04fac43d0800000000000000
+      internalID: -3221006941026892540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_137
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 680
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f26679f8f2ccef20800000000000000
+      internalID: 3453349388879291128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_138
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 690
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc432f5874f94f080800000000000000
+      internalID: -9154517012998638388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_139
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 672
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dce79e3c40536810800000000000000
+      internalID: 1757336568002505942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_140
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 666
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5432b5cb886d569d0800000000000000
+      internalID: -2781581312067427515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_141
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 642
+        width: 26
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f8570cc1f00332d0800000000000000
+      internalID: -3300293063422289678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_142
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 648
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc540e427f5363430800000000000000
+      internalID: 3762253874306500045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_143
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 638
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b230415db8de02f0800000000000000
+      internalID: -1004627359233461576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_144
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 626
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b871e764b1a7dd030800000000000000
+      internalID: 3521104741238970251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_145
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 632
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f420e0429947f2b00800000000000000
+      internalID: 805991059406324303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_146
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 618
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da76a60839a4bd140800000000000000
+      internalID: 4745468629740054445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_147
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 626
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a9500fd39c188100800000000000000
+      internalID: 110369612297689504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_148
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 608
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37ac7ecbc367fc2d0800000000000000
+      internalID: -3256254002326156685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_149
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 596
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2441bcc87c53a7a30800000000000000
+      internalID: 4213739532535403586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_150
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 602
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78c43563ad5684620800000000000000
+      internalID: 2758566759653133447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_151
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 596
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 159a747c0060766f0800000000000000
+      internalID: -691577417364952751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_152
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 308
+        width: 198
+        height: 310
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fff195d84efed2660800000000000000
+      internalID: 7362804730723639295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_153
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 590
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38f596f6cd4639730800000000000000
+      internalID: 4004655391587262339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_154
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 582
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 781d6b13bbc8c2660800000000000000
+      internalID: 7362414226464756103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_155
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 598
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df81a13d30cd015e0800000000000000
+      internalID: -1940809530411968259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_156
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 569
+        width: 29
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4fd7d376e2caa950800000000000000
+      internalID: 6461190910458191694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_157
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 604
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76961e56c14161680800000000000000
+      internalID: -8784811910938662553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_158
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 598
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50706fb5a55f47700800000000000000
+      internalID: 537324024002643717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_159
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 308
+        height: 607
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36f1d7961ba8a70b0800000000000000
+      internalID: -5730115081291882653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_160
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 590
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb158996bb5da33b0800000000000000
+      internalID: -5531874191364042305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_161
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 558
+        width: 41
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e20a0d33695c5330800000000000000
+      internalID: 3700931276552405730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_162
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 558
+        width: 43
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ab06c234c92ceab0800000000000000
+      internalID: -4977557565509071963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_163
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 569
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69ccf07008d8f4360800000000000000
+      internalID: 7156093913928813718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_164
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 548
+        width: 25
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 000e74a916d18efe0800000000000000
+      internalID: -1159644599010467840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_165
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 594
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8713399c9dee793e0800000000000000
+      internalID: -2046904886459420296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_166
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 586
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59eb95330291c5ac0800000000000000
+      internalID: -3865186754099560811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_167
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 548
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea3ba95e7cf8635d0800000000000000
+      internalID: -3083118806175140946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_168
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 572
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9f92883ff1425490800000000000000
+      internalID: -7759066643585392737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_169
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 566
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b45e6e53a1eceb5b0800000000000000
+      internalID: -5350612695300774581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_170
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 562
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52f4a32bc2a1dc300800000000000000
+      internalID: 273903931610517285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_171
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 574
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68ec22fdbb7b47a50800000000000000
+      internalID: 6518036578242317958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_172
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 548
+        width: 13
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ed9965f5e7ae2b00800000000000000
+      internalID: 805765989452586467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_173
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 377
+        width: 118
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4ae26926101312d0800000000000000
+      internalID: -3309283613817509299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_174
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 300
+        width: 242
+        height: 269
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8897e0d5764668240800000000000000
+      internalID: 4793629248488110472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_175
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 566
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f311db43fb82f1e0800000000000000
+      internalID: -2165514593746480135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_176
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 562
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5c716b8549be7d70800000000000000
+      internalID: 9042868810148838492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_177
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 560
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abb3813a58029ba60800000000000000
+      internalID: 7690213597050846138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_178
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 554
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e2c205df2a196880800000000000000
+      internalID: -8617327619257220378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_179
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 513
+        width: 41
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15370f064d6567860800000000000000
+      internalID: 7527299297355789137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_180
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 544
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19ecab04f012bdc00800000000000000
+      internalID: 926370497748979345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_181
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 517
+        width: 18
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7a52bd3f33472450800000000000000
+      internalID: 6063889362174761595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_182
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 539
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8bd4b4b040237fd0800000000000000
+      internalID: -2345495518648149105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_183
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 473
+        width: 27
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a04749cc00d1861b0800000000000000
+      internalID: -5663244642148912118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_184
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 530
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 876ac9d3c7a636c40800000000000000
+      internalID: 5504360251419043448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_185
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 495
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d115ea17a0d287280800000000000000
+      internalID: -9045430328693468899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_186
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 445
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7930584d7177c31e0800000000000000
+      internalID: -2216765972339686505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_187
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 467
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8bc4cdbee1a5c730800000000000000
+      internalID: 4018796289256115085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_188
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 465
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc5e69e3542c009b0800000000000000
+      internalID: -5115875574034274868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_189
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 469
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db7b2072d413ecd00800000000000000
+      internalID: 994786775132190653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_190
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 453
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbf4da25b1427c250800000000000000
+      internalID: 5964775931245318075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_191
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 427
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cfcc5e130d51ada0800000000000000
+      internalID: -5935360565921919035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_192
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 435
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 561916581aac519a0800000000000000
+      internalID: -6262876911712497307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_193
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 427
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f41fee00e60069aa0800000000000000
+      internalID: -6154731368293142193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_194
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 423
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c7de19cada9efff0800000000000000
+      internalID: -392685485631544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_195
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 397
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cfc3cc3b5cffc2e0800000000000000
+      internalID: -2103185032167043129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_196
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 406
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 226db4957fac55dd0800000000000000
+      internalID: -2497867254603196894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_197
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 383
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb64258384ee96c50800000000000000
+      internalID: 6659115517993961151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_198
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 409
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea37bf374a6d13910800000000000000
+      internalID: 1815468126615860142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_199
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 401
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be4647f1d540a4480800000000000000
+      internalID: -8914307714420284181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_200
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 399
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2af639abaea172270800000000000000
+      internalID: 8225572839870394274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_201
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 403
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a7099acaae76f860800000000000000
+      internalID: 7563371896223893409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_202
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 369
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79c3ecff51fd12a80800000000000000
+      internalID: -8493262136665031529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_203
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 387
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c30e7d71a0a897c0800000000000000
+      internalID: -4064322048246283323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_204
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 393
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3094469bd964b6980800000000000000
+      internalID: -8544658224771217149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_205
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 343
+        width: 49
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70260f21c71b291b0800000000000000
+      internalID: -5651259435944746489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_206
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 337
+        width: 26
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 452f796c99c65b360800000000000000
+      internalID: 7184768188257137236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_207
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 379
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3c587914f7815fc0800000000000000
+      internalID: -3507873152275817412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_208
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 373
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e68c07e81dec90630800000000000000
+      internalID: 3893870752271747182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_209
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 355
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b3da8fe739ea30d0800000000000000
+      internalID: -3442182538719997008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_210
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 352
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 080f5ac1f923c5310800000000000000
+      internalID: 1395045643539837056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_211
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 322
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60b21f3ca30c836c0800000000000000
+      internalID: -4163366496876025082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_212
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 325
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a65d948be40237ac0800000000000000
+      internalID: -3858704933254998678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_213
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 316
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acc6766fd63402be0800000000000000
+      internalID: -1504128135977276214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_214
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 290
+        width: 35
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a7eff02e7aa85130800000000000000
+      internalID: 3555779364505249704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_215
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 302
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab3673154dede5e00800000000000000
+      internalID: 1035509967818810298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_216
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 0
+        width: 285
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1459d32bcc70cd530800000000000000
+      internalID: 3880985554631628097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_217
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 304
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a786467c556ed54c0800000000000000
+      internalID: -4297025213349730182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_218
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 307
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0359da69e1d2ddde0800000000000000
+      internalID: -1306838707467348688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_219
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 306
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8a5903dc2705e410800000000000000
+      internalID: 1505617539525859978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_220
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 306
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14ffce5f0f3c568a0800000000000000
+      internalID: -6312423863004364991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_221
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 307
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d87be8f39181acb0800000000000000
+      internalID: -4854456450792326958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_222
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 299
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 700bf2470ad7ffd80800000000000000
+      internalID: -8214709067202973689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_223
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 0
+        width: 325
+        height: 319
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55db4db891dba5ad0800000000000000
+      internalID: -2712647908119495339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_224
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 278
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ac7786bdb1fe46b0800000000000000
+      internalID: -5310041113509790559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_225
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 0
+        width: 307
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 012940726479dea80800000000000000
+      internalID: -8435920199436955120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_226
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 286
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 481e28780b0cfd630800000000000000
+      internalID: 3954090862274863492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_227
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 293
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cff51fff1313fc4c0800000000000000
+      internalID: -4265136231279403012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_228
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 290
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c952681fb38c2db90800000000000000
+      internalID: -7218487092940757604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_229
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 258
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bef5ff10eaa05730800000000000000
+      internalID: 3985873549808500400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_230
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 282
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28bac51c8171c1e20800000000000000
+      internalID: 3322556020183313282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_231
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 272
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1350a75ded2a11180800000000000000
+      internalID: -9146350290264783567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_232
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 262
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f118e6ee3b9eda0800000000000000
+      internalID: -5914998798936891515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_233
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 256
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7868d919ca656b940800000000000000
+      internalID: 5311528109707462279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_234
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 238
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b627256a5c4995870800000000000000
+      internalID: 8672126134098489963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_235
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 222
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c4b28eb817ff9770800000000000000
+      internalID: 8619879897457931456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_236
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 190
+        width: 59
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14d115949b0931df0800000000000000
+      internalID: -210665632082879167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_237
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 214
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b169f818c28b65de0800000000000000
+      internalID: -1344684937431771621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_238
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 194
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3a770042e7fa8100800000000000000
+      internalID: 111173691932899899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_239
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 194
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 497121f3228dfa4d0800000000000000
+      internalID: -3121038375145826412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_240
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 150
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db607ea3b433dbad0800000000000000
+      internalID: -2684933404639164739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_241
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 144
+        width: 53
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1da01fa582cc4f900800000000000000
+      internalID: 717422714355256017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_242
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 160
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd9059e81d5561000800000000000000
+      internalID: 6286808016292319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_243
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 165
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c81c3289493cf270800000000000000
+      internalID: 8285560402335242434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_244
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 152
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76b53ccb6b55a2890800000000000000
+      internalID: -7482073587583329433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_245
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 99
+        width: 58
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63da7d3e486886f20800000000000000
+      internalID: 3416128222676888886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_246
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 134
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d1c7fd315b455d80800000000000000
+      internalID: -8262615129037225514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_247
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 142
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7ab114fb4f400800800000000000000
+      internalID: 576547939939367549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_248
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 138
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85427878e85d1d1d0800000000000000
+      internalID: -3327643841514232744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_249
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 128
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9545272433ad4fdc0800000000000000
+      internalID: -3606017487923948455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_250
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 65
+        width: 71
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9bac6bfe37f79500800000000000000
+      internalID: 403062541551184796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_251
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 126
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83c8d41b6d6a84c30800000000000000
+      internalID: 4343905281626704952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_252
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 114
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfe3544f62de1e3f0800000000000000
+      internalID: -873156101170446595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_253
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 102
+        width: 43
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 374b26b008bace220800000000000000
+      internalID: 2516574858228446323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_254
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 134
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3acf6d180733ec050800000000000000
+      internalID: 5822647926544333987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_255
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 81
+        width: 29
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1b680cbad063c380800000000000000
+      internalID: -8952205141708608738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_256
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 116
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bb0087389506d580800000000000000
+      internalID: -8802842270324749387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_257
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 93
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9142fd42c0e0fc910800000000000000
+      internalID: 1859720616448304153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_258
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 93
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 265ae99b6927f7630800000000000000
+      internalID: 3926983391775204706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_259
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 77
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f49834cf5005e1a00800000000000000
+      internalID: 729108176317942095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_260
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 87
+        width: 34
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e317d529e1e153440800000000000000
+      internalID: 4914867684998213950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_261
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 67
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b74341ea1cf56eb0800000000000000
+      internalID: -4727095041476835400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_262
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 78
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c218fedbeb482d50800000000000000
+      internalID: 6712698721025921737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_263
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 73
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ccdab371d88ad200800000000000000
+      internalID: 205627166169947334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_264
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 81
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aabfa07af7527e210800000000000000
+      internalID: 1362098642496453546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_265
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 49
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7b12eb0e88f3b3a0800000000000000
+      internalID: -6650698935727678595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_266
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 48
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edbb19b25a6131150800000000000000
+      internalID: 5842038040286051294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_267
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 41
+        width: 12
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7c1d5abf3229a280800000000000000
+      internalID: -9031649920609870724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_268
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 51
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9b0bf4e1483b9c60800000000000000
+      internalID: 7825910633152056222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_269
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 9
+        width: 53
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fcd45a3d6fd56f20800000000000000
+      internalID: 3415381552653458675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_270
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 21
+        width: 40
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b74d0eede899ed40800000000000000
+      internalID: 5614186558162552758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_271
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 13
+        width: 30
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d09c1e9518054230800000000000000
+      internalID: 3622310364229439703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_272
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 22
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f37b9eac013f0920800000000000000
+      internalID: 2958637410744497142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOSE_273
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 17
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04b48ca4801a89190800000000000000
+      internalID: -7955431684763530432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      JOSE_0: -2095340482644723039
+      JOSE_1: -2160442716366619081
+      JOSE_10: -1049006689860178425
+      JOSE_100: -7734435556837822306
+      JOSE_101: -1653300461865849643
+      JOSE_102: 6592128009825250608
+      JOSE_103: 5122444350582381622
+      JOSE_104: -5621224370433595245
+      JOSE_105: -3182178150794233902
+      JOSE_106: -2344606007986620316
+      JOSE_107: -7091778501738522794
+      JOSE_108: 948427473762338773
+      JOSE_109: 216823998397872434
+      JOSE_11: -958721936970255287
+      JOSE_110: 2827860997056786088
+      JOSE_111: -2033226533500160022
+      JOSE_112: 2741847063559390947
+      JOSE_113: -969782228718905132
+      JOSE_114: 8014902152687215851
+      JOSE_115: 1298016118729502576
+      JOSE_116: -377425836040153390
+      JOSE_117: 7626391073828094621
+      JOSE_118: -3875261682192502305
+      JOSE_119: -9222210582122255842
+      JOSE_12: -3291421703007216322
+      JOSE_120: -2904095381142472572
+      JOSE_121: -7616608025425881843
+      JOSE_122: -6478627676913569319
+      JOSE_123: 3108671246085205769
+      JOSE_124: 6345245518952447967
+      JOSE_125: -3452265241352524115
+      JOSE_126: -6673698197887356582
+      JOSE_127: -5854626032757377105
+      JOSE_128: 7172018830750338263
+      JOSE_129: -7970492777758065758
+      JOSE_13: 1858477999682680985
+      JOSE_130: 2789408158103736946
+      JOSE_131: 6259178841433997008
+      JOSE_132: 4873802324762616985
+      JOSE_133: 8008126923192977176
+      JOSE_134: 7823054027388331883
+      JOSE_135: 2897212976513704550
+      JOSE_136: -3221006941026892540
+      JOSE_137: 3453349388879291128
+      JOSE_138: -9154517012998638388
+      JOSE_139: 1757336568002505942
+      JOSE_14: -3388153512311991339
+      JOSE_140: -2781581312067427515
+      JOSE_141: -3300293063422289678
+      JOSE_142: 3762253874306500045
+      JOSE_143: -1004627359233461576
+      JOSE_144: 3521104741238970251
+      JOSE_145: 805991059406324303
+      JOSE_146: 4745468629740054445
+      JOSE_147: 110369612297689504
+      JOSE_148: -3256254002326156685
+      JOSE_149: 4213739532535403586
+      JOSE_15: 7342602148733058829
+      JOSE_150: 2758566759653133447
+      JOSE_151: -691577417364952751
+      JOSE_152: 7362804730723639295
+      JOSE_153: 4004655391587262339
+      JOSE_154: 7362414226464756103
+      JOSE_155: -1940809530411968259
+      JOSE_156: 6461190910458191694
+      JOSE_157: -8784811910938662553
+      JOSE_158: 537324024002643717
+      JOSE_159: -5730115081291882653
+      JOSE_16: 3766282076607463026
+      JOSE_160: -5531874191364042305
+      JOSE_161: 3700931276552405730
+      JOSE_162: -4977557565509071963
+      JOSE_163: 7156093913928813718
+      JOSE_164: -1159644599010467840
+      JOSE_165: -2046904886459420296
+      JOSE_166: -3865186754099560811
+      JOSE_167: -3083118806175140946
+      JOSE_168: -7759066643585392737
+      JOSE_169: -5350612695300774581
+      JOSE_17: 8834921118713816248
+      JOSE_170: 273903931610517285
+      JOSE_171: 6518036578242317958
+      JOSE_172: 805765989452586467
+      JOSE_173: -3309283613817509299
+      JOSE_174: 4793629248488110472
+      JOSE_175: -2165514593746480135
+      JOSE_176: 9042868810148838492
+      JOSE_177: 7690213597050846138
+      JOSE_178: -8617327619257220378
+      JOSE_179: 7527299297355789137
+      JOSE_18: 331638617985480607
+      JOSE_180: 926370497748979345
+      JOSE_181: 6063889362174761595
+      JOSE_182: -2345495518648149105
+      JOSE_183: -5663244642148912118
+      JOSE_184: 5504360251419043448
+      JOSE_185: -9045430328693468899
+      JOSE_186: -2216765972339686505
+      JOSE_187: 4018796289256115085
+      JOSE_188: -5115875574034274868
+      JOSE_189: 994786775132190653
+      JOSE_19: -460583798038071439
+      JOSE_190: 5964775931245318075
+      JOSE_191: -5935360565921919035
+      JOSE_192: -6262876911712497307
+      JOSE_193: -6154731368293142193
+      JOSE_194: -392685485631544
+      JOSE_195: -2103185032167043129
+      JOSE_196: -2497867254603196894
+      JOSE_197: 6659115517993961151
+      JOSE_198: 1815468126615860142
+      JOSE_199: -8914307714420284181
+      JOSE_2: -3627491701428257903
+      JOSE_20: -2109605836638250688
+      JOSE_200: 8225572839870394274
+      JOSE_201: 7563371896223893409
+      JOSE_202: -8493262136665031529
+      JOSE_203: -4064322048246283323
+      JOSE_204: -8544658224771217149
+      JOSE_205: -5651259435944746489
+      JOSE_206: 7184768188257137236
+      JOSE_207: -3507873152275817412
+      JOSE_208: 3893870752271747182
+      JOSE_209: -3442182538719997008
+      JOSE_21: -2605377334943144285
+      JOSE_210: 1395045643539837056
+      JOSE_211: -4163366496876025082
+      JOSE_212: -3858704933254998678
+      JOSE_213: -1504128135977276214
+      JOSE_214: 3555779364505249704
+      JOSE_215: 1035509967818810298
+      JOSE_216: 3880985554631628097
+      JOSE_217: -4297025213349730182
+      JOSE_218: -1306838707467348688
+      JOSE_219: 1505617539525859978
+      JOSE_22: -3645602530881360143
+      JOSE_220: -6312423863004364991
+      JOSE_221: -4854456450792326958
+      JOSE_222: -8214709067202973689
+      JOSE_223: -2712647908119495339
+      JOSE_224: -5310041113509790559
+      JOSE_225: -8435920199436955120
+      JOSE_226: 3954090862274863492
+      JOSE_227: -4265136231279403012
+      JOSE_228: -7218487092940757604
+      JOSE_229: 3985873549808500400
+      JOSE_23: 3678324081882436438
+      JOSE_230: 3322556020183313282
+      JOSE_231: -9146350290264783567
+      JOSE_232: -5914998798936891515
+      JOSE_233: 5311528109707462279
+      JOSE_234: 8672126134098489963
+      JOSE_235: 8619879897457931456
+      JOSE_236: -210665632082879167
+      JOSE_237: -1344684937431771621
+      JOSE_238: 111173691932899899
+      JOSE_239: -3121038375145826412
+      JOSE_24: -6444328189535080908
+      JOSE_240: -2684933404639164739
+      JOSE_241: 717422714355256017
+      JOSE_242: 6286808016292319
+      JOSE_243: 8285560402335242434
+      JOSE_244: -7482073587583329433
+      JOSE_245: 3416128222676888886
+      JOSE_246: -8262615129037225514
+      JOSE_247: 576547939939367549
+      JOSE_248: -3327643841514232744
+      JOSE_249: -3606017487923948455
+      JOSE_25: -5207820834957766607
+      JOSE_250: 403062541551184796
+      JOSE_251: 4343905281626704952
+      JOSE_252: -873156101170446595
+      JOSE_253: 2516574858228446323
+      JOSE_254: 5822647926544333987
+      JOSE_255: -8952205141708608738
+      JOSE_256: -8802842270324749387
+      JOSE_257: 1859720616448304153
+      JOSE_258: 3926983391775204706
+      JOSE_259: 729108176317942095
+      JOSE_26: -36590559127089135
+      JOSE_260: 4914867684998213950
+      JOSE_261: -4727095041476835400
+      JOSE_262: 6712698721025921737
+      JOSE_263: 205627166169947334
+      JOSE_264: 1362098642496453546
+      JOSE_265: -6650698935727678595
+      JOSE_266: 5842038040286051294
+      JOSE_267: -9031649920609870724
+      JOSE_268: 7825910633152056222
+      JOSE_269: 3415381552653458675
+      JOSE_27: -8151743511116878723
+      JOSE_270: 5614186558162552758
+      JOSE_271: 3622310364229439703
+      JOSE_272: 2958637410744497142
+      JOSE_273: -7955431684763530432
+      JOSE_28: 4467476560459115956
+      JOSE_29: 8970831346428144831
+      JOSE_3: -9021593582539275889
+      JOSE_30: 8361543003120753701
+      JOSE_31: 3271152160777806307
+      JOSE_32: -4162985933664882869
+      JOSE_33: -2845490543145994913
+      JOSE_34: 8078158886879253223
+      JOSE_35: 387542608384438810
+      JOSE_36: 5455362217277116382
+      JOSE_37: 7944662921901179955
+      JOSE_38: -5676935215091677243
+      JOSE_39: 728385353085142808
+      JOSE_4: -1228905764414750753
+      JOSE_40: -6764078997380784859
+      JOSE_41: 2752421394112584548
+      JOSE_42: -6832568204443405183
+      JOSE_43: 5622271257909875104
+      JOSE_44: 6160639468427633708
+      JOSE_45: -770706550826769375
+      JOSE_46: -9023872474565801665
+      JOSE_47: 9141249397569976323
+      JOSE_48: 7493339116022922040
+      JOSE_49: 3920949794631109466
+      JOSE_5: 7285089781428048730
+      JOSE_50: 2114447067268630135
+      JOSE_51: 8736561111479280135
+      JOSE_52: 8187669912618303584
+      JOSE_53: -2356140038618208452
+      JOSE_54: 8443662158566108477
+      JOSE_55: 843224978840218485
+      JOSE_56: 639804572694143918
+      JOSE_57: 2194144475318574128
+      JOSE_58: 8728237822227904403
+      JOSE_59: 8565992093466475266
+      JOSE_6: -8816563131359531637
+      JOSE_60: -1014239720379209404
+      JOSE_61: 8030098302801058476
+      JOSE_62: -279093548105710541
+      JOSE_63: -7461309112718596889
+      JOSE_64: -3707433070643645630
+      JOSE_65: 7081223453611649549
+      JOSE_66: 4150939307449334548
+      JOSE_67: 6116883805959759491
+      JOSE_68: -727840422367185792
+      JOSE_69: -1719146106860044752
+      JOSE_7: -7127349575262437477
+      JOSE_70: -4683555783408331762
+      JOSE_71: 7677724683066902042
+      JOSE_72: -5643344679084134754
+      JOSE_73: -7698039961265279502
+      JOSE_74: 4561995913696876046
+      JOSE_75: -8952333365950922124
+      JOSE_76: -4989979447934290238
+      JOSE_77: 2405783754277215978
+      JOSE_78: -7462056719448500338
+      JOSE_79: -8925364696483281501
+      JOSE_8: 7957382932951001478
+      JOSE_80: -3012871579977638907
+      JOSE_81: 7989490975237238438
+      JOSE_82: 4602759992654943611
+      JOSE_83: 8110415167100488306
+      JOSE_84: -3295071159378404900
+      JOSE_85: 8958285709093343265
+      JOSE_86: 1790921401816548668
+      JOSE_87: 2024991924680665611
+      JOSE_88: -5196198113657650320
+      JOSE_89: 8327431899095855708
+      JOSE_9: 7663428258927562980
+      JOSE_90: 5461548924324966834
+      JOSE_91: -5155901028886164758
+      JOSE_92: -4287381496516518328
+      JOSE_93: 436280790434470187
+      JOSE_94: 5441009467055859404
+      JOSE_95: -8082432552125606209
+      JOSE_96: -8284322556722228724
+      JOSE_97: -259977867680062509
+      JOSE_98: -8417114242210818344
+      JOSE_99: -1694778238218097160
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

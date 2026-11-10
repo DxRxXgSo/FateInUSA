@@ -1,0 +1,4199 @@
+fileFormatVersion: 2
+guid: e68ea06a9cefd3f4bb811ddec50819c8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7203856281783355509
+    second: Seguridad_0
+  - first:
+      213: 1545789289203977380
+    second: Seguridad_1
+  - first:
+      213: -552731037495153162
+    second: Seguridad_2
+  - first:
+      213: -5935203806612189246
+    second: Seguridad_3
+  - first:
+      213: -8960873663782554205
+    second: Seguridad_4
+  - first:
+      213: 2984450444109485842
+    second: Seguridad_5
+  - first:
+      213: -6291343890795309659
+    second: Seguridad_6
+  - first:
+      213: -7379939054282325320
+    second: Seguridad_7
+  - first:
+      213: -5209185765871904705
+    second: Seguridad_8
+  - first:
+      213: 1568957760354504850
+    second: Seguridad_9
+  - first:
+      213: -1243675761521691380
+    second: Seguridad_10
+  - first:
+      213: 341287426031694236
+    second: Seguridad_11
+  - first:
+      213: -4914908739745261680
+    second: Seguridad_12
+  - first:
+      213: -3233019947410132907
+    second: Seguridad_13
+  - first:
+      213: 6992478547455134320
+    second: Seguridad_14
+  - first:
+      213: 2713869047041796412
+    second: Seguridad_15
+  - first:
+      213: -3191094076321205345
+    second: Seguridad_16
+  - first:
+      213: 4286000028457955043
+    second: Seguridad_17
+  - first:
+      213: -3636337927076520912
+    second: Seguridad_18
+  - first:
+      213: -3840403997359082831
+    second: Seguridad_19
+  - first:
+      213: -4405673024238723344
+    second: Seguridad_20
+  - first:
+      213: 5825620141912752606
+    second: Seguridad_21
+  - first:
+      213: 875628095095703714
+    second: Seguridad_22
+  - first:
+      213: -8800474232416277952
+    second: Seguridad_23
+  - first:
+      213: -1607731588493699714
+    second: Seguridad_24
+  - first:
+      213: 394353397292330575
+    second: Seguridad_25
+  - first:
+      213: 6668519838332410302
+    second: Seguridad_26
+  - first:
+      213: -5798280827348668470
+    second: Seguridad_27
+  - first:
+      213: -2472077416743783639
+    second: Seguridad_28
+  - first:
+      213: -6114857136968088182
+    second: Seguridad_29
+  - first:
+      213: 5708035710869506183
+    second: Seguridad_30
+  - first:
+      213: -8285364471892197667
+    second: Seguridad_31
+  - first:
+      213: -8348699054415694741
+    second: Seguridad_32
+  - first:
+      213: 3836675689938429852
+    second: Seguridad_33
+  - first:
+      213: 4608876049870140109
+    second: Seguridad_34
+  - first:
+      213: 4982846669250371494
+    second: Seguridad_35
+  - first:
+      213: 6004543428217174142
+    second: Seguridad_36
+  - first:
+      213: -1301946347428376490
+    second: Seguridad_37
+  - first:
+      213: 1960568721919515611
+    second: Seguridad_38
+  - first:
+      213: 984247572517376911
+    second: Seguridad_39
+  - first:
+      213: 3905009373556585280
+    second: Seguridad_40
+  - first:
+      213: 8812522807169512004
+    second: Seguridad_41
+  - first:
+      213: 4793589407250117411
+    second: Seguridad_42
+  - first:
+      213: -8302521399674131205
+    second: Seguridad_43
+  - first:
+      213: -2537350776181517638
+    second: Seguridad_44
+  - first:
+      213: 4588065763984664021
+    second: Seguridad_45
+  - first:
+      213: -1271502109380937056
+    second: Seguridad_46
+  - first:
+      213: -1430071920446433831
+    second: Seguridad_47
+  - first:
+      213: -129929075165153419
+    second: Seguridad_48
+  - first:
+      213: 6693642525338012783
+    second: Seguridad_49
+  - first:
+      213: -9155410296854544350
+    second: Seguridad_50
+  - first:
+      213: 1773976972525778650
+    second: Seguridad_51
+  - first:
+      213: -592287893890231094
+    second: Seguridad_52
+  - first:
+      213: -7330775939067419421
+    second: Seguridad_53
+  - first:
+      213: 7216075565197390
+    second: Seguridad_54
+  - first:
+      213: -1706041017005670216
+    second: Seguridad_55
+  - first:
+      213: 5553801408084633364
+    second: Seguridad_56
+  - first:
+      213: -9159120192318291717
+    second: Seguridad_57
+  - first:
+      213: -4708329940632539904
+    second: Seguridad_58
+  - first:
+      213: -729056142443965458
+    second: Seguridad_59
+  - first:
+      213: -129820480544994797
+    second: Seguridad_60
+  - first:
+      213: 2654799280158014807
+    second: Seguridad_61
+  - first:
+      213: 6338307143384627538
+    second: Seguridad_62
+  - first:
+      213: -5199992428169734095
+    second: Seguridad_63
+  - first:
+      213: -2584823576464178919
+    second: Seguridad_64
+  - first:
+      213: 4064919921248061914
+    second: Seguridad_65
+  - first:
+      213: -2802465647625625114
+    second: Seguridad_66
+  - first:
+      213: -2164848036298242503
+    second: Seguridad_67
+  - first:
+      213: -609178628547348908
+    second: Seguridad_68
+  - first:
+      213: -5579143062533608625
+    second: Seguridad_69
+  - first:
+      213: -6312151557135384806
+    second: Seguridad_70
+  - first:
+      213: 6785892376478369162
+    second: Seguridad_71
+  - first:
+      213: -2772186118366597221
+    second: Seguridad_72
+  - first:
+      213: -5909225446813510250
+    second: Seguridad_73
+  - first:
+      213: -5214394605364453554
+    second: Seguridad_74
+  - first:
+      213: -9147726326390343210
+    second: Seguridad_75
+  - first:
+      213: 2036309840961423000
+    second: Seguridad_76
+  - first:
+      213: -4027338574651227455
+    second: Seguridad_77
+  - first:
+      213: -3983065844122839772
+    second: Seguridad_78
+  - first:
+      213: -1553496875249886642
+    second: Seguridad_79
+  - first:
+      213: 2671967203173266085
+    second: Seguridad_80
+  - first:
+      213: -3440422778122735283
+    second: Seguridad_81
+  - first:
+      213: -6847384000592978094
+    second: Seguridad_82
+  - first:
+      213: -9184057033199678036
+    second: Seguridad_83
+  - first:
+      213: 1819916849490561220
+    second: Seguridad_84
+  - first:
+      213: -929415266311873771
+    second: Seguridad_85
+  - first:
+      213: 6506539120733675316
+    second: Seguridad_86
+  - first:
+      213: -2488302342026562037
+    second: Seguridad_87
+  - first:
+      213: -3563730506102490789
+    second: Seguridad_88
+  - first:
+      213: 8907902825469265574
+    second: Seguridad_89
+  - first:
+      213: -8925007828790382006
+    second: Seguridad_90
+  - first:
+      213: 5578900092670705603
+    second: Seguridad_91
+  - first:
+      213: 5881999889455350559
+    second: Seguridad_92
+  - first:
+      213: 7748432142739423061
+    second: Seguridad_93
+  - first:
+      213: -7014779323560939749
+    second: Seguridad_94
+  - first:
+      213: -6862542673970086008
+    second: Seguridad_95
+  - first:
+      213: -963896489142674918
+    second: Seguridad_96
+  - first:
+      213: 257552441577755955
+    second: Seguridad_97
+  - first:
+      213: -3071270514847825322
+    second: Seguridad_98
+  - first:
+      213: -891565186304429524
+    second: Seguridad_99
+  - first:
+      213: 262202973779023905
+    second: Seguridad_100
+  - first:
+      213: 2581309127353322290
+    second: Seguridad_101
+  - first:
+      213: -8241343220661279579
+    second: Seguridad_102
+  - first:
+      213: -1366442147691681428
+    second: Seguridad_103
+  - first:
+      213: -2122550585774556435
+    second: Seguridad_104
+  - first:
+      213: 660196765124462561
+    second: Seguridad_105
+  - first:
+      213: 2474218034140827528
+    second: Seguridad_106
+  - first:
+      213: 28616508784946461
+    second: Seguridad_107
+  - first:
+      213: -109656757705090230
+    second: Seguridad_108
+  - first:
+      213: -513427395269843039
+    second: Seguridad_109
+  - first:
+      213: 3134102597788466199
+    second: Seguridad_110
+  - first:
+      213: -1658795395785436325
+    second: Seguridad_111
+  - first:
+      213: 357501078492493318
+    second: Seguridad_112
+  - first:
+      213: -6205426932322968573
+    second: Seguridad_113
+  - first:
+      213: 6075762768428909031
+    second: Seguridad_114
+  - first:
+      213: 4574222874339604349
+    second: Seguridad_115
+  - first:
+      213: 7109038450651805809
+    second: Seguridad_116
+  - first:
+      213: 8229922177936446097
+    second: Seguridad_117
+  - first:
+      213: -3614166400889478502
+    second: Seguridad_118
+  - first:
+      213: 2019419076393270904
+    second: Seguridad_119
+  - first:
+      213: 5429963848275539329
+    second: Seguridad_120
+  - first:
+      213: 1561679445050778427
+    second: Seguridad_121
+  - first:
+      213: -5129342638895009081
+    second: Seguridad_122
+  - first:
+      213: 1050100197989037128
+    second: Seguridad_123
+  - first:
+      213: 1745118069011683095
+    second: Seguridad_124
+  - first:
+      213: -5119433575575923454
+    second: Seguridad_125
+  - first:
+      213: 9116144388693869273
+    second: Seguridad_126
+  - first:
+      213: -1885866387048618418
+    second: Seguridad_127
+  - first:
+      213: -604758568651289916
+    second: Seguridad_128
+  - first:
+      213: -7528247888613939334
+    second: Seguridad_129
+  - first:
+      213: 7327043266505593227
+    second: Seguridad_130
+  - first:
+      213: -6015410740469342665
+    second: Seguridad_131
+  - first:
+      213: -564443104662545616
+    second: Seguridad_132
+  - first:
+      213: -2969488796608719918
+    second: Seguridad_133
+  - first:
+      213: 4333332921727538056
+    second: Seguridad_134
+  - first:
+      213: -1299949701213499731
+    second: Seguridad_135
+  - first:
+      213: 5510313380893040684
+    second: Seguridad_136
+  - first:
+      213: 5575994259669370052
+    second: Seguridad_137
+  - first:
+      213: -3740471625785501857
+    second: Seguridad_138
+  - first:
+      213: 2326810872357968782
+    second: Seguridad_139
+  - first:
+      213: 7554908350824064402
+    second: Seguridad_140
+  - first:
+      213: -6576644131689547748
+    second: Seguridad_141
+  - first:
+      213: 1329396694307105979
+    second: Seguridad_142
+  - first:
+      213: 8340435394343778856
+    second: Seguridad_143
+  - first:
+      213: -8362018310115089737
+    second: Seguridad_144
+  - first:
+      213: 3652004257674370635
+    second: Seguridad_145
+  - first:
+      213: -1437621992443558946
+    second: Seguridad_146
+  - first:
+      213: -2842315536466738565
+    second: Seguridad_147
+  - first:
+      213: 4755837841506837455
+    second: Seguridad_148
+  - first:
+      213: -5760112224814027417
+    second: Seguridad_149
+  - first:
+      213: -475177623740015169
+    second: Seguridad_150
+  - first:
+      213: 1506502974978994247
+    second: Seguridad_151
+  - first:
+      213: -9062913931944377287
+    second: Seguridad_152
+  - first:
+      213: 100028030566159765
+    second: Seguridad_153
+  - first:
+      213: -5610471001076462310
+    second: Seguridad_154
+  - first:
+      213: -4598880257474166266
+    second: Seguridad_155
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Seguridad_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1221
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b87365f11e2c60c90800000000000000
+      internalID: -7203856281783355509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 920
+        width: 296
+        height: 311
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ac4b982b2fb37510800000000000000
+      internalID: 1545789289203977380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_2
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 891
+        width: 335
+        height: 355
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fda4c5cc0e4458f0800000000000000
+      internalID: -552731037495153162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_3
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 1140
+        width: 83
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cf855d759be1ada0800000000000000
+      internalID: -5935203806612189246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_4
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 887
+        width: 291
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a5761921e494a380800000000000000
+      internalID: -8960873663782554205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_5
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 1187
+        width: 17
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21717eaddd5ea6920800000000000000
+      internalID: 2984450444109485842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_6
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 904
+        width: 305
+        height: 328
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a552557018a0b8a0800000000000000
+      internalID: -6291343890795309659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_7
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 1195
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b2487dd780359990800000000000000
+      internalID: -7379939054282325320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_8
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 1205
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f381f28352145b7b0800000000000000
+      internalID: -5209185765871904705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_9
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 1148
+        width: 66
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 290d58535ce06c510800000000000000
+      internalID: 1568957760354504850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_10
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 1160
+        width: 11
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c057cb2fb739dbee0800000000000000
+      internalID: -1243675761521691380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_11
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 1186
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c913de21b1f7cb400800000000000000
+      internalID: 341287426031694236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_12
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 1187
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0975500aa8cbacbb0800000000000000
+      internalID: -4914908739745261680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_13
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 1156
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 550fdd2bc710223d0800000000000000
+      internalID: -3233019947410132907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_14
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 1132
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07a4a90f0364a0160800000000000000
+      internalID: 6992478547455134320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_15
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 1122
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c39aad3058999a520800000000000000
+      internalID: 2713869047041796412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_16
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 1112
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f93750048d4f6b3d0800000000000000
+      internalID: -3191094076321205345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_17
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1115
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eeec83515eea7b30800000000000000
+      internalID: 4286000028457955043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_18
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 1092
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03cd255ebe1298dc0800000000000000
+      internalID: -3636337927076520912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_19
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 982
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b2fb6769e424bac0800000000000000
+      internalID: -3840403997359082831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_20
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 931
+        width: 53
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fedab90ab7ebd2c0800000000000000
+      internalID: -4405673024238723344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_21
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 935
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed1021357a2c8d050800000000000000
+      internalID: 5825620141912752606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_22
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 903
+        width: 15
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a8088bfc1bd62c00800000000000000
+      internalID: 875628095095703714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_23
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 931
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04a69d1005f6ed580800000000000000
+      internalID: -8800474232416277952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_24
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 890
+        width: 69
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7598ad63a030b9e0800000000000000
+      internalID: -1607731588493699714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 597
+        width: 276
+        height: 328
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4ee3915356097500800000000000000
+      internalID: 394353397292330575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_26
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 916
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb9d27d26775b8c50800000000000000
+      internalID: 6668519838332410302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_27
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 919
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acface1ee4e588fa0800000000000000
+      internalID: -5798280827348668470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_28
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 905
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 923b8b5efaa61bdd0800000000000000
+      internalID: -2472077416743783639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_29
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 917
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8541c2f4d9a32ba0800000000000000
+      internalID: -6114857136968088182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_30
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 923
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7880f9f8c34073f40800000000000000
+      internalID: 5708035710869506183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_31
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 592
+        width: 289
+        height: 329
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dde393a19e8740d80800000000000000
+      internalID: -8285364471892197667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_32
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 899
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b64b9ec7176732c80800000000000000
+      internalID: -8348699054415694741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_33
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 905
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c972821663c9e3530800000000000000
+      internalID: 3836675689938429852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_34
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 899
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc2b056395406ff30800000000000000
+      internalID: 4608876049870140109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_35
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 886
+        width: 37
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6af18ea35a0a62540800000000000000
+      internalID: 4982846669250371494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_36
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 614
+        width: 310
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e787a4d3f6c645350800000000000000
+      internalID: 6004543428217174142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_37
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 893
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6501aece1be8eede0800000000000000
+      internalID: -1301946347428376490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_38
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 900
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdb11c37dd6553b10800000000000000
+      internalID: 1960568721919515611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_39
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 905
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8350f2d3ffb8ad00800000000000000
+      internalID: 984247572517376911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_40
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 907
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 043396be551613630800000000000000
+      internalID: 3905009373556585280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_41
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 807
+        width: 40
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 442fd586dce5c4a70800000000000000
+      internalID: 8812522807169512004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_42
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 863
+        width: 29
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 323f73a1b20468240800000000000000
+      internalID: 4793589407250117411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_43
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 837
+        width: 42
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfc285096c487cc80800000000000000
+      internalID: -8302521399674131205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_44
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 582
+        width: 326
+        height: 323
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab2932b99e489ccd0800000000000000
+      internalID: -2537350776181517638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_45
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 827
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d5ef64f0851caf30800000000000000
+      internalID: 4588065763984664021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_46
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 826
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aa70377197ba5ee0800000000000000
+      internalID: -1271502109380937056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_47
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 759
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d5978a4a2d572ce0800000000000000
+      internalID: -1430071920446433831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_48
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 773
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57739ccc136623ef0800000000000000
+      internalID: -129929075165153419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_49
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 746
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6c8830996894ec50800000000000000
+      internalID: 6693642525338012783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_50
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 744
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 220080ba7d271f080800000000000000
+      internalID: -9155410296854544350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_51
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 736
+        width: 30
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad63f1758ae6e9810800000000000000
+      internalID: 1773976972525778650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_52
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 724
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac498ef6c45c7c7f0800000000000000
+      internalID: -592287893890231094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_53
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 720
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e4e7ef9f1ad34a90800000000000000
+      internalID: -7330775939067419421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_54
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 680
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e486cb48bf2a91000800000000000000
+      internalID: 7216075565197390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_55
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 690
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b08129ebbce258e0800000000000000
+      internalID: -1706041017005670216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_56
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 658
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 417e2f194f0131d40800000000000000
+      internalID: 5553801408084633364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_57
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 658
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf0c2c156b444e080800000000000000
+      internalID: -9159120192318291717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_58
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 667
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00de2436dd6a8aeb0800000000000000
+      internalID: -4708329940632539904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_59
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 650
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee39f481d4fd1e5f0800000000000000
+      internalID: -729056142443965458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_60
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 612
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31a8b84f5f8c23ef0800000000000000
+      internalID: -129820480544994797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_61
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 615
+        width: 11
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75df7cb21edb7d420800000000000000
+      internalID: 2654799280158014807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_62
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 302
+        width: 298
+        height: 320
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 259f2ced3c036f750800000000000000
+      internalID: 6338307143384627538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_63
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 533
+        width: 39
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 138d834ff6ae5d7b0800000000000000
+      internalID: -5199992428169734095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_64
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 596
+        width: 9
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9114cc5f6acd02cd0800000000000000
+      internalID: -2584823576464178919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_65
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 618
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad9466aa12f796830800000000000000
+      internalID: 4064919921248061914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_66
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 214
+        width: 309
+        height: 392
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e12a027754ab19d0800000000000000
+      internalID: -2802465647625625114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_67
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 596
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 936cdbb4e2ae4f1e0800000000000000
+      internalID: -2164848036298242503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_68
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 594
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 456fca0d343cb87f0800000000000000
+      internalID: -609178628547348908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_69
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 570
+        width: 29
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b6996b1f6e292b0800000000000000
+      internalID: -5579143062533608625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_70
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 548
+        width: 35
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f348c1a9bb668a0800000000000000
+      internalID: -6312151557135384806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_71
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 578
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a854608c9255c2e50800000000000000
+      internalID: 6785892376478369162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_72
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 590
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9f6d7bb9673789d0800000000000000
+      internalID: -2772186118366597221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_73
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 318
+        width: 303
+        height: 277
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6955bf8b3c63efda0800000000000000
+      internalID: -5909225446813510250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_74
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 586
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4fd984cbbfb2a7b0800000000000000
+      internalID: -5214394605364453554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_75
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 572
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d9b3057f5fbc0180800000000000000
+      internalID: -9147726326390343210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_76
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 150
+        width: 346
+        height: 433
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8964323f20d624c10800000000000000
+      internalID: 2036309840961423000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_77
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 577
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c28fa377e40c18c0800000000000000
+      internalID: -4027338574651227455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_78
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 562
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 425111cc7be49b8c0800000000000000
+      internalID: -3983065844122839772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_79
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 550
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4a1d0f92ded07ae0800000000000000
+      internalID: -1553496875249886642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_80
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 515
+        width: 35
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a2f2acb30cb41520800000000000000
+      internalID: 2671967203173266085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_81
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 515
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d41f4d026b92140d0800000000000000
+      internalID: -3440422778122735283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_82
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 522
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25f56fbc78439f0a0800000000000000
+      internalID: -6847384000592978094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_83
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 503
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cad843b99ccab8080800000000000000
+      internalID: -9184057033199678036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_84
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 495
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c802a67bb4a14910800000000000000
+      internalID: 1819916849490561220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_85
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 465
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51bd7a25dbd0a13f0800000000000000
+      internalID: -929415266311873771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_86
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 379
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43f53807bdedb4a50800000000000000
+      internalID: 6506539120733675316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_87
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 372
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b06fbb91436c77dd0800000000000000
+      internalID: -2488302342026562037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_88
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 339
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b59b9847cf51b8ec0800000000000000
+      internalID: -3563730506102490789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_89
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 304
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a64bc57c6a3f9b70800000000000000
+      internalID: 8907902825469265574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_90
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 304
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a427e5b9aa0042480800000000000000
+      internalID: -8925007828790382006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_91
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 0
+        width: 287
+        height: 328
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cff705731c3c6d40800000000000000
+      internalID: 5578900092670705603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_92
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 294
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f138fdb3cbf01a150800000000000000
+      internalID: 5881999889455350559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_93
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 292
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55fb33a1bf5f78b60800000000000000
+      internalID: 7748432142739423061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_94
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 304
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1f25610f5f76ae90800000000000000
+      internalID: -7014779323560939749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_95
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 290
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88fbd0e1cc953c0a0800000000000000
+      internalID: -6862542673970086008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_96
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 232
+        width: 116
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1a9764004d8f92f0800000000000000
+      internalID: -963896489142674918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_97
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 303
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 335d64fb492039300800000000000000
+      internalID: 257552441577755955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_98
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 246
+        width: 55
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6524d513db7a065d0800000000000000
+      internalID: -3071270514847825322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_99
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 288
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c223830df2680a3f0800000000000000
+      internalID: -891565186304429524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_100
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 276
+        width: 25
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1285627273883a300800000000000000
+      internalID: 262202973779023905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_101
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 286
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23b4e5799f6a2d320800000000000000
+      internalID: 2581309127353322290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_102
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 268
+        width: 57
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a4296c510ed0ad80800000000000000
+      internalID: -8241343220661279579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_103
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 272
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6927bc3b1c690de0800000000000000
+      internalID: -1366442147691681428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_104
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 290
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dea3c1dec7f2b82e0800000000000000
+      internalID: -2122550585774556435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_105
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 274
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e70b13c57d792900800000000000000
+      internalID: 660196765124462561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_106
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 272
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88f44dd6130365220800000000000000
+      internalID: 2474218034140827528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_107
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 284
+        height: 281
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1da6d8209aa56000800000000000000
+      internalID: 28616508784946461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_108
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 176
+        width: 85
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4b54c582cb6a7ef0800000000000000
+      internalID: -109656757705090230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_109
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 262
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a7acf61180ffd8f0800000000000000
+      internalID: -513427395269843039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_110
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 252
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71c7fce15b19e7b20800000000000000
+      internalID: 3134102597788466199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_111
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 252
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b53d72f4066caf8e0800000000000000
+      internalID: -1658795395785436325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_112
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 254
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6063d56365916f400800000000000000
+      internalID: 357501078492493318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_113
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 271
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30c5f333515e1e9a0800000000000000
+      internalID: -6205426932322968573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_114
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 262
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e1cfbf0c02715450800000000000000
+      internalID: 6075762768428909031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_115
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 270
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d777a7c0877ea7f30800000000000000
+      internalID: 4574222874339604349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_116
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 239
+        width: 37
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 178b1b93ec068a260800000000000000
+      internalID: 7109038450651805809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_117
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 254
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 192d209ed9e863270800000000000000
+      internalID: 8229922177936446097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_118
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 216
+        width: 23
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a92a4db9ec6e7ddc0800000000000000
+      internalID: -3614166400889478502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_119
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 258
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87e711d53fa660c10800000000000000
+      internalID: 2019419076393270904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_120
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 240
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1853dafc95b1b5b40800000000000000
+      internalID: 5429963848275539329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_121
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 248
+        width: 43
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b33e74f5e233ca510800000000000000
+      internalID: 1561679445050778427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_122
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 238
+        width: 12
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c2f56ddb0ae0d8b0800000000000000
+      internalID: -5129342638895009081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_123
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 232
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84434bff094b29e00800000000000000
+      internalID: 1050100197989037128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_124
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 0
+        width: 351
+        height: 249
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7179e8243a7e73810800000000000000
+      internalID: 1745118069011683095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_125
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 238
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 205d694794e14f8b0800000000000000
+      internalID: -5119433575575923454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_126
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 194
+        width: 41
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d2c449a50d038e70800000000000000
+      internalID: 9116144388693869273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_127
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 236
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e462e12438e04d5e0800000000000000
+      internalID: -1885866387048618418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_128
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 240
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ca8aa439477b97f0800000000000000
+      internalID: -604758568651289916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_129
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 226
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a77e4128e6a468790800000000000000
+      internalID: -7528247888613939334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_130
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 222
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b81dbf1d703eea560800000000000000
+      internalID: 7327043266505593227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_131
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 220
+        width: 27
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73e51447dc7f48ca0800000000000000
+      internalID: -6015410740469342665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_132
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 236
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03b9ba2acf1ba28f0800000000000000
+      internalID: -564443104662545616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_133
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 222
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d392a92ca14ac6d0800000000000000
+      internalID: -2969488796608719918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_134
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 216
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88353155557132c30800000000000000
+      internalID: 4333332921727538056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_135
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 206
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dae4b4952a6a5fde0800000000000000
+      internalID: -1299949701213499731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_136
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 200
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c20263533d0987c40800000000000000
+      internalID: 5510313380893040684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_137
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 196
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c4c53d7c39e16d40800000000000000
+      internalID: 5575994259669370052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_138
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 208
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5790accfdc271cc0800000000000000
+      internalID: -3740471625785501857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_139
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 182
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8bd962192e7a4020800000000000000
+      internalID: 2326810872357968782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_140
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 206
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29520811e1d68d860800000000000000
+      internalID: 7554908350824064402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_141
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 204
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c18bc7cb1011bb4a0800000000000000
+      internalID: -6576644131689547748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_142
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 192
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbce0c10047f27210800000000000000
+      internalID: 1329396694307105979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_143
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 174
+        width: 30
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82ab4f73dcd2fb370800000000000000
+      internalID: 8340435394343778856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_144
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 152
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b2274c96a424fb80800000000000000
+      internalID: -8362018310115089737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_145
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 166
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4e15e0f5868ea230800000000000000
+      internalID: 3652004257674370635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_146
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 158
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed3cc1b2a6a8c0ce0800000000000000
+      internalID: -1437621992443558946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_147
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 168
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b72835d24111e88d0800000000000000
+      internalID: -2842315536466738565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_148
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 174
+        width: 32
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc32060c151200240800000000000000
+      internalID: 4755837841506837455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_149
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 160
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76d239d2378ff00b0800000000000000
+      internalID: -5760112224814027417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_150
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 152
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbd13c30874d769f0800000000000000
+      internalID: -475177623740015169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_151
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 149
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74031b4597c28e410800000000000000
+      internalID: 1506502974978994247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_152
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 17
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9344488dbcf0a3280800000000000000
+      internalID: -9062913931944377287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_153
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 17
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5955a7db6fe536100800000000000000
+      internalID: 100028030566159765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_154
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 0
+        width: 320
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d053e995a9322b0800000000000000
+      internalID: -5610471001076462310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seguridad_155
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 2
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60202b095ce7d20c0800000000000000
+      internalID: -4598880257474166266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Seguridad_0: -7203856281783355509
+      Seguridad_1: 1545789289203977380
+      Seguridad_10: -1243675761521691380
+      Seguridad_100: 262202973779023905
+      Seguridad_101: 2581309127353322290
+      Seguridad_102: -8241343220661279579
+      Seguridad_103: -1366442147691681428
+      Seguridad_104: -2122550585774556435
+      Seguridad_105: 660196765124462561
+      Seguridad_106: 2474218034140827528
+      Seguridad_107: 28616508784946461
+      Seguridad_108: -109656757705090230
+      Seguridad_109: -513427395269843039
+      Seguridad_11: 341287426031694236
+      Seguridad_110: 3134102597788466199
+      Seguridad_111: -1658795395785436325
+      Seguridad_112: 357501078492493318
+      Seguridad_113: -6205426932322968573
+      Seguridad_114: 6075762768428909031
+      Seguridad_115: 4574222874339604349
+      Seguridad_116: 7109038450651805809
+      Seguridad_117: 8229922177936446097
+      Seguridad_118: -3614166400889478502
+      Seguridad_119: 2019419076393270904
+      Seguridad_12: -4914908739745261680
+      Seguridad_120: 5429963848275539329
+      Seguridad_121: 1561679445050778427
+      Seguridad_122: -5129342638895009081
+      Seguridad_123: 1050100197989037128
+      Seguridad_124: 1745118069011683095
+      Seguridad_125: -5119433575575923454
+      Seguridad_126: 9116144388693869273
+      Seguridad_127: -1885866387048618418
+      Seguridad_128: -604758568651289916
+      Seguridad_129: -7528247888613939334
+      Seguridad_13: -3233019947410132907
+      Seguridad_130: 7327043266505593227
+      Seguridad_131: -6015410740469342665
+      Seguridad_132: -564443104662545616
+      Seguridad_133: -2969488796608719918
+      Seguridad_134: 4333332921727538056
+      Seguridad_135: -1299949701213499731
+      Seguridad_136: 5510313380893040684
+      Seguridad_137: 5575994259669370052
+      Seguridad_138: -3740471625785501857
+      Seguridad_139: 2326810872357968782
+      Seguridad_14: 6992478547455134320
+      Seguridad_140: 7554908350824064402
+      Seguridad_141: -6576644131689547748
+      Seguridad_142: 1329396694307105979
+      Seguridad_143: 8340435394343778856
+      Seguridad_144: -8362018310115089737
+      Seguridad_145: 3652004257674370635
+      Seguridad_146: -1437621992443558946
+      Seguridad_147: -2842315536466738565
+      Seguridad_148: 4755837841506837455
+      Seguridad_149: -5760112224814027417
+      Seguridad_15: 2713869047041796412
+      Seguridad_150: -475177623740015169
+      Seguridad_151: 1506502974978994247
+      Seguridad_152: -9062913931944377287
+      Seguridad_153: 100028030566159765
+      Seguridad_154: -5610471001076462310
+      Seguridad_155: -4598880257474166266
+      Seguridad_16: -3191094076321205345
+      Seguridad_17: 4286000028457955043
+      Seguridad_18: -3636337927076520912
+      Seguridad_19: -3840403997359082831
+      Seguridad_2: -552731037495153162
+      Seguridad_20: -4405673024238723344
+      Seguridad_21: 5825620141912752606
+      Seguridad_22: 875628095095703714
+      Seguridad_23: -8800474232416277952
+      Seguridad_24: -1607731588493699714
+      Seguridad_25: 394353397292330575
+      Seguridad_26: 6668519838332410302
+      Seguridad_27: -5798280827348668470
+      Seguridad_28: -2472077416743783639
+      Seguridad_29: -6114857136968088182
+      Seguridad_3: -5935203806612189246
+      Seguridad_30: 5708035710869506183
+      Seguridad_31: -8285364471892197667
+      Seguridad_32: -8348699054415694741
+      Seguridad_33: 3836675689938429852
+      Seguridad_34: 4608876049870140109
+      Seguridad_35: 4982846669250371494
+      Seguridad_36: 6004543428217174142
+      Seguridad_37: -1301946347428376490
+      Seguridad_38: 1960568721919515611
+      Seguridad_39: 984247572517376911
+      Seguridad_4: -8960873663782554205
+      Seguridad_40: 3905009373556585280
+      Seguridad_41: 8812522807169512004
+      Seguridad_42: 4793589407250117411
+      Seguridad_43: -8302521399674131205
+      Seguridad_44: -2537350776181517638
+      Seguridad_45: 4588065763984664021
+      Seguridad_46: -1271502109380937056
+      Seguridad_47: -1430071920446433831
+      Seguridad_48: -129929075165153419
+      Seguridad_49: 6693642525338012783
+      Seguridad_5: 2984450444109485842
+      Seguridad_50: -9155410296854544350
+      Seguridad_51: 1773976972525778650
+      Seguridad_52: -592287893890231094
+      Seguridad_53: -7330775939067419421
+      Seguridad_54: 7216075565197390
+      Seguridad_55: -1706041017005670216
+      Seguridad_56: 5553801408084633364
+      Seguridad_57: -9159120192318291717
+      Seguridad_58: -4708329940632539904
+      Seguridad_59: -729056142443965458
+      Seguridad_6: -6291343890795309659
+      Seguridad_60: -129820480544994797
+      Seguridad_61: 2654799280158014807
+      Seguridad_62: 6338307143384627538
+      Seguridad_63: -5199992428169734095
+      Seguridad_64: -2584823576464178919
+      Seguridad_65: 4064919921248061914
+      Seguridad_66: -2802465647625625114
+      Seguridad_67: -2164848036298242503
+      Seguridad_68: -609178628547348908
+      Seguridad_69: -5579143062533608625
+      Seguridad_7: -7379939054282325320
+      Seguridad_70: -6312151557135384806
+      Seguridad_71: 6785892376478369162
+      Seguridad_72: -2772186118366597221
+      Seguridad_73: -5909225446813510250
+      Seguridad_74: -5214394605364453554
+      Seguridad_75: -9147726326390343210
+      Seguridad_76: 2036309840961423000
+      Seguridad_77: -4027338574651227455
+      Seguridad_78: -3983065844122839772
+      Seguridad_79: -1553496875249886642
+      Seguridad_8: -5209185765871904705
+      Seguridad_80: 2671967203173266085
+      Seguridad_81: -3440422778122735283
+      Seguridad_82: -6847384000592978094
+      Seguridad_83: -9184057033199678036
+      Seguridad_84: 1819916849490561220
+      Seguridad_85: -929415266311873771
+      Seguridad_86: 6506539120733675316
+      Seguridad_87: -2488302342026562037
+      Seguridad_88: -3563730506102490789
+      Seguridad_89: 8907902825469265574
+      Seguridad_9: 1568957760354504850
+      Seguridad_90: -8925007828790382006
+      Seguridad_91: 5578900092670705603
+      Seguridad_92: 5881999889455350559
+      Seguridad_93: 7748432142739423061
+      Seguridad_94: -7014779323560939749
+      Seguridad_95: -6862542673970086008
+      Seguridad_96: -963896489142674918
+      Seguridad_97: 257552441577755955
+      Seguridad_98: -3071270514847825322
+      Seguridad_99: -891565186304429524
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

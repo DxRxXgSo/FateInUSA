@@ -1,0 +1,3809 @@
+fileFormatVersion: 2
+guid: 0bc58246ed52dee4d86cddc8c3323bb6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7280621157936129532
+    second: Carlos_0
+  - first:
+      213: 2377848219290501401
+    second: Carlos_1
+  - first:
+      213: 3471236094387990884
+    second: Carlos_2
+  - first:
+      213: 8336751043694802128
+    second: Carlos_3
+  - first:
+      213: 8762357140353679277
+    second: Carlos_4
+  - first:
+      213: -8165214408425809241
+    second: Carlos_5
+  - first:
+      213: -2766317646804997637
+    second: Carlos_6
+  - first:
+      213: -2588938009568769634
+    second: Carlos_7
+  - first:
+      213: 5392003713570568065
+    second: Carlos_8
+  - first:
+      213: 1845492155479343991
+    second: Carlos_9
+  - first:
+      213: -280982115368355999
+    second: Carlos_10
+  - first:
+      213: -1472814205362759605
+    second: Carlos_11
+  - first:
+      213: -4899719313821526936
+    second: Carlos_12
+  - first:
+      213: 9209281274387766584
+    second: Carlos_13
+  - first:
+      213: -4687832715245933434
+    second: Carlos_14
+  - first:
+      213: -2719697305606034548
+    second: Carlos_15
+  - first:
+      213: -8208577401779523940
+    second: Carlos_16
+  - first:
+      213: 6302075603651163760
+    second: Carlos_17
+  - first:
+      213: -7931007502812226367
+    second: Carlos_18
+  - first:
+      213: -4170417415543970646
+    second: Carlos_19
+  - first:
+      213: -6480155276445818506
+    second: Carlos_20
+  - first:
+      213: 1227877763690397518
+    second: Carlos_21
+  - first:
+      213: -6640973793317254587
+    second: Carlos_22
+  - first:
+      213: 6375053303612776972
+    second: Carlos_23
+  - first:
+      213: 600457076499445213
+    second: Carlos_24
+  - first:
+      213: 4915418740273075877
+    second: Carlos_25
+  - first:
+      213: -5670984190426794369
+    second: Carlos_26
+  - first:
+      213: -1143216367099448102
+    second: Carlos_27
+  - first:
+      213: -4517471589794993217
+    second: Carlos_28
+  - first:
+      213: 94846136790803216
+    second: Carlos_29
+  - first:
+      213: 8828729569755718909
+    second: Carlos_30
+  - first:
+      213: 6715378019835930839
+    second: Carlos_31
+  - first:
+      213: -4023741799323341711
+    second: Carlos_32
+  - first:
+      213: -3714922021319813664
+    second: Carlos_33
+  - first:
+      213: 5082387773023743567
+    second: Carlos_34
+  - first:
+      213: 5277444603694359114
+    second: Carlos_35
+  - first:
+      213: 22067997211066527
+    second: Carlos_36
+  - first:
+      213: -2677475086584823839
+    second: Carlos_37
+  - first:
+      213: -2318518153586543439
+    second: Carlos_38
+  - first:
+      213: -7401599320674982823
+    second: Carlos_39
+  - first:
+      213: 2660815231805436337
+    second: Carlos_40
+  - first:
+      213: -6643629115362982899
+    second: Carlos_41
+  - first:
+      213: -2015257536351378799
+    second: Carlos_42
+  - first:
+      213: 5116299665063813929
+    second: Carlos_43
+  - first:
+      213: -3771462737287222982
+    second: Carlos_44
+  - first:
+      213: -5859054320486504540
+    second: Carlos_45
+  - first:
+      213: 4941957316705389558
+    second: Carlos_46
+  - first:
+      213: -5586424406363657213
+    second: Carlos_47
+  - first:
+      213: 5945930081220334250
+    second: Carlos_48
+  - first:
+      213: -8327106354489000643
+    second: Carlos_49
+  - first:
+      213: -8628304976835372085
+    second: Carlos_50
+  - first:
+      213: 5363073785396032592
+    second: Carlos_51
+  - first:
+      213: -3796432974544155594
+    second: Carlos_52
+  - first:
+      213: -5282585088709389715
+    second: Carlos_53
+  - first:
+      213: -7222478750606757373
+    second: Carlos_54
+  - first:
+      213: 6693938805554742871
+    second: Carlos_55
+  - first:
+      213: -2555863805296004492
+    second: Carlos_56
+  - first:
+      213: -4397162308828264530
+    second: Carlos_57
+  - first:
+      213: 8177205410683744842
+    second: Carlos_58
+  - first:
+      213: -7549515590127947304
+    second: Carlos_59
+  - first:
+      213: -7736534040698613246
+    second: Carlos_60
+  - first:
+      213: -6538648657700681249
+    second: Carlos_61
+  - first:
+      213: -406742931521226322
+    second: Carlos_62
+  - first:
+      213: -2995077948665377331
+    second: Carlos_63
+  - first:
+      213: -8345938179243467390
+    second: Carlos_64
+  - first:
+      213: -5518623332990966789
+    second: Carlos_65
+  - first:
+      213: 3727694010342134852
+    second: Carlos_66
+  - first:
+      213: -3139282451710983144
+    second: Carlos_67
+  - first:
+      213: 3588631954500303406
+    second: Carlos_68
+  - first:
+      213: 759035262525904077
+    second: Carlos_69
+  - first:
+      213: 8195646583974764403
+    second: Carlos_70
+  - first:
+      213: -3564743367789209343
+    second: Carlos_71
+  - first:
+      213: -6677981664543356024
+    second: Carlos_72
+  - first:
+      213: 8392303795759032973
+    second: Carlos_73
+  - first:
+      213: -8364251285361546850
+    second: Carlos_74
+  - first:
+      213: -5837136658661281540
+    second: Carlos_75
+  - first:
+      213: -3845455265111041881
+    second: Carlos_76
+  - first:
+      213: 5445896829071748202
+    second: Carlos_77
+  - first:
+      213: -5100581829063352136
+    second: Carlos_78
+  - first:
+      213: -5365398448083185446
+    second: Carlos_79
+  - first:
+      213: 162981655191503030
+    second: Carlos_80
+  - first:
+      213: 2427355630136327877
+    second: Carlos_81
+  - first:
+      213: -4300498100568285799
+    second: Carlos_82
+  - first:
+      213: -675151855975292729
+    second: Carlos_83
+  - first:
+      213: 8866673790037086425
+    second: Carlos_84
+  - first:
+      213: -2211254017195853248
+    second: Carlos_85
+  - first:
+      213: 3663232864100034953
+    second: Carlos_86
+  - first:
+      213: 4548188163779733468
+    second: Carlos_87
+  - first:
+      213: -6468695660280272011
+    second: Carlos_88
+  - first:
+      213: -5546844268176516375
+    second: Carlos_89
+  - first:
+      213: -154474835446076035
+    second: Carlos_90
+  - first:
+      213: 6236825788838844515
+    second: Carlos_91
+  - first:
+      213: 1893976361648025795
+    second: Carlos_92
+  - first:
+      213: -1568379655764692153
+    second: Carlos_93
+  - first:
+      213: -5128424255568951672
+    second: Carlos_94
+  - first:
+      213: 6945108314524779462
+    second: Carlos_95
+  - first:
+      213: -8881043826464521232
+    second: Carlos_96
+  - first:
+      213: 2723471640728825887
+    second: Carlos_97
+  - first:
+      213: -6539860610336800096
+    second: Carlos_98
+  - first:
+      213: -8051513392788452292
+    second: Carlos_99
+  - first:
+      213: 4857719080030597878
+    second: Carlos_100
+  - first:
+      213: 7493762292663987536
+    second: Carlos_101
+  - first:
+      213: -301349725231307480
+    second: Carlos_102
+  - first:
+      213: 8719861986454039452
+    second: Carlos_103
+  - first:
+      213: -1438816572873066311
+    second: Carlos_104
+  - first:
+      213: -8844408806792085587
+    second: Carlos_105
+  - first:
+      213: 3656367977869699161
+    second: Carlos_106
+  - first:
+      213: 7642750934427299532
+    second: Carlos_107
+  - first:
+      213: 7475484474221653908
+    second: Carlos_108
+  - first:
+      213: -7830883334826780037
+    second: Carlos_109
+  - first:
+      213: 4536073906087490869
+    second: Carlos_110
+  - first:
+      213: 6668771567225019675
+    second: Carlos_111
+  - first:
+      213: 3517134544867224519
+    second: Carlos_112
+  - first:
+      213: 4007616263526150770
+    second: Carlos_113
+  - first:
+      213: -4982533546470749057
+    second: Carlos_114
+  - first:
+      213: 913560680641006197
+    second: Carlos_115
+  - first:
+      213: -7964034365883904250
+    second: Carlos_116
+  - first:
+      213: -2117167648634646035
+    second: Carlos_117
+  - first:
+      213: -8166455073323457106
+    second: Carlos_118
+  - first:
+      213: -8239390416965030608
+    second: Carlos_119
+  - first:
+      213: 1210936014145518351
+    second: Carlos_120
+  - first:
+      213: -3771788180732595121
+    second: Carlos_121
+  - first:
+      213: -2095414443817276701
+    second: Carlos_122
+  - first:
+      213: -8916628729863504787
+    second: Carlos_123
+  - first:
+      213: -5394531261503171202
+    second: Carlos_124
+  - first:
+      213: 8029532121284206917
+    second: Carlos_125
+  - first:
+      213: 8723441824980852499
+    second: Carlos_126
+  - first:
+      213: 5190246516856695696
+    second: Carlos_127
+  - first:
+      213: -4710354815683119086
+    second: Carlos_128
+  - first:
+      213: -3369360422008927748
+    second: Carlos_129
+  - first:
+      213: -8886921704138449531
+    second: Carlos_130
+  - first:
+      213: -1326065572082058192
+    second: Carlos_131
+  - first:
+      213: -4163289725792567161
+    second: Carlos_132
+  - first:
+      213: -6731699582068303853
+    second: Carlos_133
+  - first:
+      213: -5102484719953683355
+    second: Carlos_134
+  - first:
+      213: -2281770478135632664
+    second: Carlos_135
+  - first:
+      213: 6774638064711902180
+    second: Carlos_136
+  - first:
+      213: -8487437552246043494
+    second: Carlos_137
+  - first:
+      213: 2037232095424293376
+    second: Carlos_138
+  - first:
+      213: -2757215424053461668
+    second: Carlos_139
+  - first:
+      213: -293418534413002088
+    second: Carlos_140
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Carlos_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1244
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf5e9f66e56f90560800000000000000
+      internalID: 7280621157936129532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 943
+        width: 276
+        height: 298
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9110b986b50dff020800000000000000
+      internalID: 2377848219290501401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1116
+        width: 39
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 461b28126de4c2030800000000000000
+      internalID: 3471236094387990884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_3
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 1148
+        width: 94
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d4bb4c77e612b370800000000000000
+      internalID: 8336751043694802128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_4
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 1207
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daf73e9e4652a9970800000000000000
+      internalID: 8762357140353679277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_5
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 923
+        width: 230
+        height: 319
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aad0e6b1c45fae80800000000000000
+      internalID: -8165214408425809241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_6
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 1171
+        width: 55
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf92b4eb1c01c99d0800000000000000
+      internalID: -2766317646804997637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_7
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 891
+        width: 306
+        height: 348
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e99852ad89e321cd0800000000000000
+      internalID: -2588938009568769634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_8
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 891
+        width: 307
+        height: 349
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 187f5f63fce34da40800000000000000
+      internalID: 5392003713570568065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_9
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 1191
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 773cd1b66518c9910800000000000000
+      internalID: 1845492155479343991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_10
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 1181
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1673b393140c91cf0800000000000000
+      internalID: -280982115368355999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_11
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 1147
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b48143598438f8be0800000000000000
+      internalID: -1472814205362759605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_12
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 1130
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8641c807e33b00cb0800000000000000
+      internalID: -4899719313821526936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_13
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 1150
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83d1a84b680fdcf70800000000000000
+      internalID: 9209281274387766584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_14
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 1139
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68caf419bf871feb0800000000000000
+      internalID: -4687832715245933434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_15
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 1052
+        width: 29
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8be3cac5b1b14ad0800000000000000
+      internalID: -2719697305606034548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_16
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 1152
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9ee1af0856451e80800000000000000
+      internalID: -8208577401779523940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_17
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1145
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07678472f58757750800000000000000
+      internalID: 6302075603651163760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_18
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 1130
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cc5beb42b66fe190800000000000000
+      internalID: -7931007502812226367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_19
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 1020
+        width: 68
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa42665d473bf16c0800000000000000
+      internalID: -4170417415543970646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_20
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 1092
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 671e2120c1dd116a0800000000000000
+      internalID: -6480155276445818506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_21
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 1052
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4ffd5c025c4a0110800000000000000
+      internalID: 1227877763690397518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_22
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 1018
+        width: 32
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54a85a6358586d3a0800000000000000
+      internalID: -6640973793317254587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_23
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 1050
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c022502043db87850800000000000000
+      internalID: 6375053303612776972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_24
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 1046
+        width: 31
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd57e9b9780455800800000000000000
+      internalID: 600457076499445213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_25
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 1008
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a656402d43173440800000000000000
+      internalID: 4915418740273075877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_26
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 1019
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7631cacced9c41b0800000000000000
+      internalID: -5670984190426794369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_27
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 1010
+        width: 35
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad4ff9965ca7220f0800000000000000
+      internalID: -1143216367099448102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_28
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 1027
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbba95f0687be41c0800000000000000
+      internalID: -4517471589794993217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_29
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 996
+        width: 40
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 013ebb31f06f05100800000000000000
+      internalID: 94846136790803216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_30
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 992
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df4e64f54c2f58a70800000000000000
+      internalID: 8828729569755718909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_31
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 941
+        width: 6
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d869ccbab0d13d50800000000000000
+      internalID: 6715378019835930839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_32
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 883
+        width: 34
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17ce077f62cc828c0800000000000000
+      internalID: -4023741799323341711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_33
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 952
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e5d4f6aa12f17cc0800000000000000
+      internalID: -3714922021319813664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_34
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 935
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4e6edd70c4488640800000000000000
+      internalID: 5082387773023743567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 479
+        width: 307
+        height: 446
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a42210de7ef3d3940800000000000000
+      internalID: 5277444603694359114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_36
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 505
+        width: 300
+        height: 422
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f908baef9b66e4000800000000000000
+      internalID: 22067997211066527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_37
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 923
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ef37293892b7dad0800000000000000
+      internalID: -2677475086584823839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_38
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 925
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b4fd2af508f2dfd0800000000000000
+      internalID: -2318518153586543439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_39
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 923
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 954256912ac384990800000000000000
+      internalID: -7401599320674982823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_40
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 248
+        width: 349
+        height: 674
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b136b01b5d1de420800000000000000
+      internalID: 2660815231805436337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_41
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 891
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d04c85fd4861dc3a0800000000000000
+      internalID: -6643629115362982899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_42
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 326
+        width: 283
+        height: 591
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 192e8dea2fd5804e0800000000000000
+      internalID: -2015257536351378799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_43
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 849
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9232494207fb00740800000000000000
+      internalID: 5116299665063813929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_44
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 867
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a396f5c5f9219abc0800000000000000
+      internalID: -3771462737287222982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_45
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 730
+        width: 53
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a72fab532570bea0800000000000000
+      internalID: -5859054320486504540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_46
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 853
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fb0e55fefb559440800000000000000
+      internalID: 4941957316705389558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_47
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 825
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30c2f1eb9980972b0800000000000000
+      internalID: -5586424406363657213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_48
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 739
+        width: 67
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa2927ee7ef248250800000000000000
+      internalID: 5945930081220334250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_49
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 842
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3df8c5b3ec207c80800000000000000
+      internalID: -8327106354489000643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_50
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 849
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcb1ef9965a124880800000000000000
+      internalID: -8628304976835372085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_51
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 779
+        width: 44
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0547dba61377d6a40800000000000000
+      internalID: 5363073785396032592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_52
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 829
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63c47b2f25c505bc0800000000000000
+      internalID: -3796432974544155594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_53
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 828
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6293b3a9dc70b6b0800000000000000
+      internalID: -5282585088709389715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_54
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 825
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 302f648b7d994cb90800000000000000
+      internalID: -7222478750606757373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_55
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 793
+        width: 26
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7560b4da0e5a5ec50800000000000000
+      internalID: 6693938805554742871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_56
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 741
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 472bd0f196fb78cd0800000000000000
+      internalID: -2555863805296004492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_57
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 744
+        width: 30
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea70e826d242af2c0800000000000000
+      internalID: -4397162308828264530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_58
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 754
+        width: 22
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a42f43f0ff44b7170800000000000000
+      internalID: 8177205410683744842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_59
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 763
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d17620e19bba3790800000000000000
+      internalID: -7549515590127947304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_60
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 723
+        width: 29
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2021177a74f42a490800000000000000
+      internalID: -7736534040698613246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_61
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 718
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd98aa660bd0245a0800000000000000
+      internalID: -6538648657700681249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_62
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 722
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea9b6c37575fa5af0800000000000000
+      internalID: -406742931521226322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_63
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 686
+        width: 8
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcdc13b69785f66d0800000000000000
+      internalID: -2995077948665377331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_64
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 704
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28d92d4d1754d2c80800000000000000
+      internalID: -8345938179243467390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_65
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 681
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf324eb4159e963b0800000000000000
+      internalID: -5518623332990966789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_66
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 600
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4445bc5c3fd6bb330800000000000000
+      internalID: 3727694010342134852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_67
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 610
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81446282e370f64d0800000000000000
+      internalID: -3139282451710983144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_68
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 570
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2a3b9dcfb16dc130800000000000000
+      internalID: 3588631954500303406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_69
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 562
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc41adabc82a88a00800000000000000
+      internalID: 759035262525904077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_70
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 365
+        width: 244
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37f957e4529ccb170800000000000000
+      internalID: 8195646583974764403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_71
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 550
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1099e773bcc778ec0800000000000000
+      internalID: -3564743367789209343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_72
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 544
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88b425cbe0b0353a0800000000000000
+      internalID: -6677981664543356024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_73
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 521
+        width: 21
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8a216186d3777470800000000000000
+      internalID: 8392303795759032973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_74
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 548
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e99abeb85c53ceb80800000000000000
+      internalID: -8364251285361546850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_75
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 552
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf0751ba2235efea0800000000000000
+      internalID: -5837136658661281540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_76
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 300
+        width: 192
+        height: 235
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a8966b7fc232aac0800000000000000
+      internalID: -3845455265111041881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_77
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 529
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6c6f3cff46b39b40800000000000000
+      internalID: 5445896829071748202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_78
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 526
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b0eddab9d71739b0800000000000000
+      internalID: -5100581829063352136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_79
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 517
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad0d19fd9864a85b0800000000000000
+      internalID: -5365398448083185446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_80
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 530
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b0489ea3f6034200800000000000000
+      internalID: 162981655191503030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_81
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 519
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cef1ddb513bfa120800000000000000
+      internalID: 2427355630136327877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_82
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 535
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99d926633cf8154c0800000000000000
+      internalID: -4300498100568285799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_83
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 531
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c0a52fc6f061a6f0800000000000000
+      internalID: -675151855975292729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_84
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 517
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d05d6a95d0cc0b70800000000000000
+      internalID: 8866673790037086425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_85
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 471
+        width: 31
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04ab2e4ef2c0051e0800000000000000
+      internalID: -2211254017195853248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_86
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 513
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 989283a91ea66d230800000000000000
+      internalID: 3663232864100034953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_87
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 511
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd72ab1a9096e1f30800000000000000
+      internalID: 4548188163779733468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_88
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 451
+        width: 44
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57b22e0d1939a36a0800000000000000
+      internalID: -6468695660280272011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_89
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 306
+        width: 193
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ea5deac686a503b0800000000000000
+      internalID: -5546844268176516375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_90
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 521
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7def72a4f13bddf0800000000000000
+      internalID: -154474835446076035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_91
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 463
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3681cb5c208ad8650800000000000000
+      internalID: 6236825788838844515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_92
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 455
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c074095771c84a10800000000000000
+      internalID: 1893976361648025795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_93
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 457
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7433231430ffb3ae0800000000000000
+      internalID: -1568379655764692153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_94
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 455
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 886c055af4d24d8b0800000000000000
+      internalID: -5128424255568951672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_95
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 455
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c38cdd173bf16060800000000000000
+      internalID: 6945108314524779462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_96
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 409
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f308e091b130c480800000000000000
+      internalID: -8881043826464521232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_97
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 429
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f10fd751707bbc520800000000000000
+      internalID: 2723471640728825887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_98
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 425
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a24e40bc6fbd35a0800000000000000
+      internalID: -6539860610336800096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_99
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 377
+        width: 33
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3c4b8e5a37434090800000000000000
+      internalID: -8051513392788452292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_100
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 347
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f27cd714c51a6340800000000000000
+      internalID: 4857719080030597878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_101
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 365
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05d247df9113ff760800000000000000
+      internalID: 7493762292663987536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_102
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 311
+        width: 45
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8252d62850461dbf0800000000000000
+      internalID: -301349725231307480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_103
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 393
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9b6601e64c230970800000000000000
+      internalID: 8719861986454039452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_104
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 355
+        width: 56
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b8b4fc33fb480ce0800000000000000
+      internalID: -1438816572873066311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_105
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 363
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daf32d6cc09524580800000000000000
+      internalID: -8844408806792085587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_106
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 345
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9586909bd470eb230800000000000000
+      internalID: 3656367977869699161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_107
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 286
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccee2595b71801a60800000000000000
+      internalID: 7642750934427299532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_108
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 0
+        width: 311
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49fede1c5814eb760800000000000000
+      internalID: 7475484474221653908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_109
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 318
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7a9f16c81d135390800000000000000
+      internalID: -7830883334826780037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_110
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 321
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53573473f2f53fe30800000000000000
+      internalID: 4536073906087490869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_111
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 322
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1d1ca0686c3c8c50800000000000000
+      internalID: 6668771567225019675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_112
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 310
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cbe016eb3f5fc030800000000000000
+      internalID: 3517134544867224519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_113
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 307
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 272fd8722c9ed9730800000000000000
+      internalID: 4007616263526150770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_114
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 294
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7cc429532c7adab0800000000000000
+      internalID: -4982533546470749057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_115
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 294
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57a0f5a499e9dac00800000000000000
+      internalID: 913560680641006197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_116
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 292
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60f8c7280f01a7190800000000000000
+      internalID: -7964034365883904250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_117
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 0
+        width: 278
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de1de25ad3f4e92e0800000000000000
+      internalID: -2117167648634646035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_118
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 223
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea56e58e06ceaae80800000000000000
+      internalID: -8166455073323457106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_119
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 223
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03daa07e11ec7ad80800000000000000
+      internalID: -8239390416965030608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_120
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 238
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0bfed893eb1ec010800000000000000
+      internalID: 1210936014145518351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_121
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 212
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f44ba6722aae7abc0800000000000000
+      internalID: -3771788180732595121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_122
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 180
+        width: 15
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ea6c035aa79be2e0800000000000000
+      internalID: -2095414443817276701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_123
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 214
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6c717a9965c14480800000000000000
+      internalID: -8916628729863504787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_124
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 210
+        width: 49
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e751d5c2666c225b0800000000000000
+      internalID: -5394531261503171202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_125
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 290
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 541ebb90ce0ae6f60800000000000000
+      internalID: 8029532121284206917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_126
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 218
+        width: 52
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31fd4ccfe14ef0970800000000000000
+      internalID: 8723441824980852499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_127
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 0
+        width: 282
+        height: 298
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09ba3fd35b5770840800000000000000
+      internalID: 5190246516856695696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_128
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 196
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 218382d604571aeb0800000000000000
+      internalID: -4710354815683119086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_129
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 178
+        width: 34
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf9c5ed3c80ad31d0800000000000000
+      internalID: -3369360422008927748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_130
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 148
+        width: 21
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58d5e168bcf4ba480800000000000000
+      internalID: -8886921704138449531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_131
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 176
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03c7c23536ed89de0800000000000000
+      internalID: -1326065572082058192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_132
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 162
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 780c91d6d060936c0800000000000000
+      internalID: -4163289725792567161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_133
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 148
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3185c2c65e23492a0800000000000000
+      internalID: -6731699582068303853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_134
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 128
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56c5d4b6e255039b0800000000000000
+      internalID: -5102484719953683355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_135
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 134
+        width: 31
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ec90c7e6d58550e0800000000000000
+      internalID: -2281770478135632664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_136
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 114
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e32ef02d69540e50800000000000000
+      internalID: 6774638064711902180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_137
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 119
+        width: 25
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9c401db380963a80800000000000000
+      internalID: -8487437552246043494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_138
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 91
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00a2acc0cc3b54c10800000000000000
+      internalID: 2037232095424293376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_139
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 89
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5db0102e276cb9d0800000000000000
+      internalID: -2757215424053461668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_140
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 73
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89a1cc5c5619debf0800000000000000
+      internalID: -293418534413002088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Carlos_0: 7280621157936129532
+      Carlos_1: 2377848219290501401
+      Carlos_10: -280982115368355999
+      Carlos_100: 4857719080030597878
+      Carlos_101: 7493762292663987536
+      Carlos_102: -301349725231307480
+      Carlos_103: 8719861986454039452
+      Carlos_104: -1438816572873066311
+      Carlos_105: -8844408806792085587
+      Carlos_106: 3656367977869699161
+      Carlos_107: 7642750934427299532
+      Carlos_108: 7475484474221653908
+      Carlos_109: -7830883334826780037
+      Carlos_11: -1472814205362759605
+      Carlos_110: 4536073906087490869
+      Carlos_111: 6668771567225019675
+      Carlos_112: 3517134544867224519
+      Carlos_113: 4007616263526150770
+      Carlos_114: -4982533546470749057
+      Carlos_115: 913560680641006197
+      Carlos_116: -7964034365883904250
+      Carlos_117: -2117167648634646035
+      Carlos_118: -8166455073323457106
+      Carlos_119: -8239390416965030608
+      Carlos_12: -4899719313821526936
+      Carlos_120: 1210936014145518351
+      Carlos_121: -3771788180732595121
+      Carlos_122: -2095414443817276701
+      Carlos_123: -8916628729863504787
+      Carlos_124: -5394531261503171202
+      Carlos_125: 8029532121284206917
+      Carlos_126: 8723441824980852499
+      Carlos_127: 5190246516856695696
+      Carlos_128: -4710354815683119086
+      Carlos_129: -3369360422008927748
+      Carlos_13: 9209281274387766584
+      Carlos_130: -8886921704138449531
+      Carlos_131: -1326065572082058192
+      Carlos_132: -4163289725792567161
+      Carlos_133: -6731699582068303853
+      Carlos_134: -5102484719953683355
+      Carlos_135: -2281770478135632664
+      Carlos_136: 6774638064711902180
+      Carlos_137: -8487437552246043494
+      Carlos_138: 2037232095424293376
+      Carlos_139: -2757215424053461668
+      Carlos_14: -4687832715245933434
+      Carlos_140: -293418534413002088
+      Carlos_15: -2719697305606034548
+      Carlos_16: -8208577401779523940
+      Carlos_17: 6302075603651163760
+      Carlos_18: -7931007502812226367
+      Carlos_19: -4170417415543970646
+      Carlos_2: 3471236094387990884
+      Carlos_20: -6480155276445818506
+      Carlos_21: 1227877763690397518
+      Carlos_22: -6640973793317254587
+      Carlos_23: 6375053303612776972
+      Carlos_24: 600457076499445213
+      Carlos_25: 4915418740273075877
+      Carlos_26: -5670984190426794369
+      Carlos_27: -1143216367099448102
+      Carlos_28: -4517471589794993217
+      Carlos_29: 94846136790803216
+      Carlos_3: 8336751043694802128
+      Carlos_30: 8828729569755718909
+      Carlos_31: 6715378019835930839
+      Carlos_32: -4023741799323341711
+      Carlos_33: -3714922021319813664
+      Carlos_34: 5082387773023743567
+      Carlos_35: 5277444603694359114
+      Carlos_36: 22067997211066527
+      Carlos_37: -2677475086584823839
+      Carlos_38: -2318518153586543439
+      Carlos_39: -7401599320674982823
+      Carlos_4: 8762357140353679277
+      Carlos_40: 2660815231805436337
+      Carlos_41: -6643629115362982899
+      Carlos_42: -2015257536351378799
+      Carlos_43: 5116299665063813929
+      Carlos_44: -3771462737287222982
+      Carlos_45: -5859054320486504540
+      Carlos_46: 4941957316705389558
+      Carlos_47: -5586424406363657213
+      Carlos_48: 5945930081220334250
+      Carlos_49: -8327106354489000643
+      Carlos_5: -8165214408425809241
+      Carlos_50: -8628304976835372085
+      Carlos_51: 5363073785396032592
+      Carlos_52: -3796432974544155594
+      Carlos_53: -5282585088709389715
+      Carlos_54: -7222478750606757373
+      Carlos_55: 6693938805554742871
+      Carlos_56: -2555863805296004492
+      Carlos_57: -4397162308828264530
+      Carlos_58: 8177205410683744842
+      Carlos_59: -7549515590127947304
+      Carlos_6: -2766317646804997637
+      Carlos_60: -7736534040698613246
+      Carlos_61: -6538648657700681249
+      Carlos_62: -406742931521226322
+      Carlos_63: -2995077948665377331
+      Carlos_64: -8345938179243467390
+      Carlos_65: -5518623332990966789
+      Carlos_66: 3727694010342134852
+      Carlos_67: -3139282451710983144
+      Carlos_68: 3588631954500303406
+      Carlos_69: 759035262525904077
+      Carlos_7: -2588938009568769634
+      Carlos_70: 8195646583974764403
+      Carlos_71: -3564743367789209343
+      Carlos_72: -6677981664543356024
+      Carlos_73: 8392303795759032973
+      Carlos_74: -8364251285361546850
+      Carlos_75: -5837136658661281540
+      Carlos_76: -3845455265111041881
+      Carlos_77: 5445896829071748202
+      Carlos_78: -5100581829063352136
+      Carlos_79: -5365398448083185446
+      Carlos_8: 5392003713570568065
+      Carlos_80: 162981655191503030
+      Carlos_81: 2427355630136327877
+      Carlos_82: -4300498100568285799
+      Carlos_83: -675151855975292729
+      Carlos_84: 8866673790037086425
+      Carlos_85: -2211254017195853248
+      Carlos_86: 3663232864100034953
+      Carlos_87: 4548188163779733468
+      Carlos_88: -6468695660280272011
+      Carlos_89: -5546844268176516375
+      Carlos_9: 1845492155479343991
+      Carlos_90: -154474835446076035
+      Carlos_91: 6236825788838844515
+      Carlos_92: 1893976361648025795
+      Carlos_93: -1568379655764692153
+      Carlos_94: -5128424255568951672
+      Carlos_95: 6945108314524779462
+      Carlos_96: -8881043826464521232
+      Carlos_97: 2723471640728825887
+      Carlos_98: -6539860610336800096
+      Carlos_99: -8051513392788452292
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

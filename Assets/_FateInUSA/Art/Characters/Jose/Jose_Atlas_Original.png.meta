@@ -1,0 +1,7267 @@
+fileFormatVersion: 2
+guid: a80ff055b09fc494fb217a62cbb27f3e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6801098700484086566
+    second: Jose_Atlas_Original_0
+  - first:
+      213: 9128809868094175750
+    second: Jose_Atlas_Original_1
+  - first:
+      213: 731294235720480400
+    second: Jose_Atlas_Original_2
+  - first:
+      213: -6039262030676850321
+    second: Jose_Atlas_Original_3
+  - first:
+      213: -6145345565694462509
+    second: Jose_Atlas_Original_4
+  - first:
+      213: 1945402211687163620
+    second: Jose_Atlas_Original_5
+  - first:
+      213: 296601556718431592
+    second: Jose_Atlas_Original_6
+  - first:
+      213: -783369983878100105
+    second: Jose_Atlas_Original_7
+  - first:
+      213: 3733892403222854289
+    second: Jose_Atlas_Original_8
+  - first:
+      213: -8569531266367656516
+    second: Jose_Atlas_Original_9
+  - first:
+      213: -3141404177034539747
+    second: Jose_Atlas_Original_10
+  - first:
+      213: -985787118321164532
+    second: Jose_Atlas_Original_11
+  - first:
+      213: -5723735477030804125
+    second: Jose_Atlas_Original_12
+  - first:
+      213: 6968364498211314633
+    second: Jose_Atlas_Original_13
+  - first:
+      213: 6684790266751066515
+    second: Jose_Atlas_Original_14
+  - first:
+      213: 4915247845249863280
+    second: Jose_Atlas_Original_15
+  - first:
+      213: -4191472455088727896
+    second: Jose_Atlas_Original_16
+  - first:
+      213: -3881743509363721395
+    second: Jose_Atlas_Original_17
+  - first:
+      213: -5109642498299987460
+    second: Jose_Atlas_Original_18
+  - first:
+      213: -1975835832504775145
+    second: Jose_Atlas_Original_19
+  - first:
+      213: 4552870838537523751
+    second: Jose_Atlas_Original_20
+  - first:
+      213: 2551976243979152620
+    second: Jose_Atlas_Original_21
+  - first:
+      213: 2497030762340035140
+    second: Jose_Atlas_Original_22
+  - first:
+      213: 8017890049687495561
+    second: Jose_Atlas_Original_23
+  - first:
+      213: -499934271929262871
+    second: Jose_Atlas_Original_24
+  - first:
+      213: -8881165337947655933
+    second: Jose_Atlas_Original_25
+  - first:
+      213: 3891117111809789875
+    second: Jose_Atlas_Original_26
+  - first:
+      213: 3505181158994619104
+    second: Jose_Atlas_Original_27
+  - first:
+      213: 2743833899133030105
+    second: Jose_Atlas_Original_28
+  - first:
+      213: 7334547323222098687
+    second: Jose_Atlas_Original_29
+  - first:
+      213: -6663056699902358693
+    second: Jose_Atlas_Original_30
+  - first:
+      213: -6072840361998449534
+    second: Jose_Atlas_Original_31
+  - first:
+      213: 8316337836656044655
+    second: Jose_Atlas_Original_32
+  - first:
+      213: 2556053396544945796
+    second: Jose_Atlas_Original_33
+  - first:
+      213: -7103576419700922434
+    second: Jose_Atlas_Original_34
+  - first:
+      213: 8042782060717063159
+    second: Jose_Atlas_Original_35
+  - first:
+      213: -2717115309270948013
+    second: Jose_Atlas_Original_36
+  - first:
+      213: -3997503756945852066
+    second: Jose_Atlas_Original_37
+  - first:
+      213: -1073783211865732823
+    second: Jose_Atlas_Original_38
+  - first:
+      213: 5056236684530726356
+    second: Jose_Atlas_Original_39
+  - first:
+      213: 3874980749861090747
+    second: Jose_Atlas_Original_40
+  - first:
+      213: -4472184796930683503
+    second: Jose_Atlas_Original_41
+  - first:
+      213: 5444587422942865788
+    second: Jose_Atlas_Original_42
+  - first:
+      213: 2557239432750383028
+    second: Jose_Atlas_Original_43
+  - first:
+      213: -5199616414905887030
+    second: Jose_Atlas_Original_44
+  - first:
+      213: 4769409322399254635
+    second: Jose_Atlas_Original_45
+  - first:
+      213: 1946136505890301481
+    second: Jose_Atlas_Original_46
+  - first:
+      213: 3832403828610561238
+    second: Jose_Atlas_Original_47
+  - first:
+      213: -2069202650669838799
+    second: Jose_Atlas_Original_48
+  - first:
+      213: 4132080240581705190
+    second: Jose_Atlas_Original_49
+  - first:
+      213: -9128713560651989199
+    second: Jose_Atlas_Original_50
+  - first:
+      213: -4409069031507654045
+    second: Jose_Atlas_Original_51
+  - first:
+      213: -7626327979500352109
+    second: Jose_Atlas_Original_52
+  - first:
+      213: 1314545073359042406
+    second: Jose_Atlas_Original_53
+  - first:
+      213: -3288413322074457619
+    second: Jose_Atlas_Original_54
+  - first:
+      213: -8189417134728828374
+    second: Jose_Atlas_Original_55
+  - first:
+      213: -753480312898563766
+    second: Jose_Atlas_Original_56
+  - first:
+      213: -7689267332141999845
+    second: Jose_Atlas_Original_57
+  - first:
+      213: 3991038714485115481
+    second: Jose_Atlas_Original_58
+  - first:
+      213: 8365436635421111688
+    second: Jose_Atlas_Original_59
+  - first:
+      213: 27529388118269893
+    second: Jose_Atlas_Original_60
+  - first:
+      213: -8663975937087095625
+    second: Jose_Atlas_Original_61
+  - first:
+      213: -2364553222349440603
+    second: Jose_Atlas_Original_62
+  - first:
+      213: -6927349191352774513
+    second: Jose_Atlas_Original_63
+  - first:
+      213: 3811538113801016170
+    second: Jose_Atlas_Original_64
+  - first:
+      213: 7437042639418500529
+    second: Jose_Atlas_Original_65
+  - first:
+      213: 4897286370954033549
+    second: Jose_Atlas_Original_66
+  - first:
+      213: -8403371103727066366
+    second: Jose_Atlas_Original_67
+  - first:
+      213: -7353490063868660653
+    second: Jose_Atlas_Original_68
+  - first:
+      213: -131068955318964026
+    second: Jose_Atlas_Original_69
+  - first:
+      213: 9146296700661030137
+    second: Jose_Atlas_Original_70
+  - first:
+      213: -7170580952420072794
+    second: Jose_Atlas_Original_71
+  - first:
+      213: 6991411399162573449
+    second: Jose_Atlas_Original_72
+  - first:
+      213: 312054894069236762
+    second: Jose_Atlas_Original_73
+  - first:
+      213: -8175660217611085095
+    second: Jose_Atlas_Original_74
+  - first:
+      213: -5475647377086154301
+    second: Jose_Atlas_Original_75
+  - first:
+      213: -8574575926580830460
+    second: Jose_Atlas_Original_76
+  - first:
+      213: -6837449247478079635
+    second: Jose_Atlas_Original_77
+  - first:
+      213: -2523414720864619202
+    second: Jose_Atlas_Original_78
+  - first:
+      213: -8399832222493378067
+    second: Jose_Atlas_Original_79
+  - first:
+      213: -890131723110648071
+    second: Jose_Atlas_Original_80
+  - first:
+      213: 8589813852067811710
+    second: Jose_Atlas_Original_81
+  - first:
+      213: 2832524615316793282
+    second: Jose_Atlas_Original_82
+  - first:
+      213: -6618659541639511874
+    second: Jose_Atlas_Original_83
+  - first:
+      213: -207274131925652976
+    second: Jose_Atlas_Original_84
+  - first:
+      213: -169139438008234976
+    second: Jose_Atlas_Original_85
+  - first:
+      213: -4707657678008575473
+    second: Jose_Atlas_Original_86
+  - first:
+      213: -7084982118420924545
+    second: Jose_Atlas_Original_87
+  - first:
+      213: -8669015342842262478
+    second: Jose_Atlas_Original_88
+  - first:
+      213: 2128655492353791658
+    second: Jose_Atlas_Original_89
+  - first:
+      213: -6886088235332246306
+    second: Jose_Atlas_Original_90
+  - first:
+      213: 2737555399595900215
+    second: Jose_Atlas_Original_91
+  - first:
+      213: 1133543285757136213
+    second: Jose_Atlas_Original_92
+  - first:
+      213: -879172900681528238
+    second: Jose_Atlas_Original_93
+  - first:
+      213: 6726202651721988179
+    second: Jose_Atlas_Original_94
+  - first:
+      213: 8228296764190749412
+    second: Jose_Atlas_Original_95
+  - first:
+      213: -3546853522423486551
+    second: Jose_Atlas_Original_96
+  - first:
+      213: -4675288435002726173
+    second: Jose_Atlas_Original_97
+  - first:
+      213: 8456283358489855093
+    second: Jose_Atlas_Original_98
+  - first:
+      213: 7156475228435941523
+    second: Jose_Atlas_Original_99
+  - first:
+      213: 8701663522401263888
+    second: Jose_Atlas_Original_100
+  - first:
+      213: -3910142709973148560
+    second: Jose_Atlas_Original_101
+  - first:
+      213: 8211286943813168713
+    second: Jose_Atlas_Original_102
+  - first:
+      213: -5537307523917288296
+    second: Jose_Atlas_Original_103
+  - first:
+      213: -3201015619628837782
+    second: Jose_Atlas_Original_104
+  - first:
+      213: 284211110341295192
+    second: Jose_Atlas_Original_105
+  - first:
+      213: -7362380371132747875
+    second: Jose_Atlas_Original_106
+  - first:
+      213: 2507970069404222945
+    second: Jose_Atlas_Original_107
+  - first:
+      213: -6176536545506434328
+    second: Jose_Atlas_Original_108
+  - first:
+      213: -8642625483249960745
+    second: Jose_Atlas_Original_109
+  - first:
+      213: -5957844517423328369
+    second: Jose_Atlas_Original_110
+  - first:
+      213: -726227250300189427
+    second: Jose_Atlas_Original_111
+  - first:
+      213: -2190112189359374840
+    second: Jose_Atlas_Original_112
+  - first:
+      213: 4342701353821204518
+    second: Jose_Atlas_Original_113
+  - first:
+      213: -1121300402765091203
+    second: Jose_Atlas_Original_114
+  - first:
+      213: 964867991315987842
+    second: Jose_Atlas_Original_115
+  - first:
+      213: 48111941642964997
+    second: Jose_Atlas_Original_116
+  - first:
+      213: 2089038556693968671
+    second: Jose_Atlas_Original_117
+  - first:
+      213: -3252436287726690637
+    second: Jose_Atlas_Original_118
+  - first:
+      213: 2515842605094637015
+    second: Jose_Atlas_Original_119
+  - first:
+      213: 4490996991320428441
+    second: Jose_Atlas_Original_120
+  - first:
+      213: -2894687091633750020
+    second: Jose_Atlas_Original_121
+  - first:
+      213: -356165679670543783
+    second: Jose_Atlas_Original_122
+  - first:
+      213: -435719178806404992
+    second: Jose_Atlas_Original_123
+  - first:
+      213: -2171980438610679010
+    second: Jose_Atlas_Original_124
+  - first:
+      213: -7901045914628301811
+    second: Jose_Atlas_Original_125
+  - first:
+      213: 5704074544959860605
+    second: Jose_Atlas_Original_126
+  - first:
+      213: 8029770377483816358
+    second: Jose_Atlas_Original_127
+  - first:
+      213: 3855607465637815241
+    second: Jose_Atlas_Original_128
+  - first:
+      213: 8838433411918065359
+    second: Jose_Atlas_Original_129
+  - first:
+      213: 3477237695914300687
+    second: Jose_Atlas_Original_130
+  - first:
+      213: 1956983041959254875
+    second: Jose_Atlas_Original_131
+  - first:
+      213: -1033157055374059359
+    second: Jose_Atlas_Original_132
+  - first:
+      213: 874380472952631392
+    second: Jose_Atlas_Original_133
+  - first:
+      213: -1370391126702108989
+    second: Jose_Atlas_Original_134
+  - first:
+      213: 7313268184146234903
+    second: Jose_Atlas_Original_135
+  - first:
+      213: 6310821877889138435
+    second: Jose_Atlas_Original_136
+  - first:
+      213: 5233549621228921478
+    second: Jose_Atlas_Original_137
+  - first:
+      213: -8616218977788480533
+    second: Jose_Atlas_Original_138
+  - first:
+      213: 2448314004661886154
+    second: Jose_Atlas_Original_139
+  - first:
+      213: -2805963939063982766
+    second: Jose_Atlas_Original_140
+  - first:
+      213: 3136849970603721173
+    second: Jose_Atlas_Original_141
+  - first:
+      213: 7381988861942021240
+    second: Jose_Atlas_Original_142
+  - first:
+      213: 459248020439867703
+    second: Jose_Atlas_Original_143
+  - first:
+      213: -7119299684190533394
+    second: Jose_Atlas_Original_144
+  - first:
+      213: -4587336938074047678
+    second: Jose_Atlas_Original_145
+  - first:
+      213: 8893352035414033108
+    second: Jose_Atlas_Original_146
+  - first:
+      213: -5724327165966955371
+    second: Jose_Atlas_Original_147
+  - first:
+      213: 8548453896968112402
+    second: Jose_Atlas_Original_148
+  - first:
+      213: -7478872904766553506
+    second: Jose_Atlas_Original_149
+  - first:
+      213: 415442942268667104
+    second: Jose_Atlas_Original_150
+  - first:
+      213: -1568099718642618175
+    second: Jose_Atlas_Original_151
+  - first:
+      213: -4199349456483664404
+    second: Jose_Atlas_Original_152
+  - first:
+      213: 6350899148872751698
+    second: Jose_Atlas_Original_153
+  - first:
+      213: -6178526568445697024
+    second: Jose_Atlas_Original_154
+  - first:
+      213: 6813958621863416742
+    second: Jose_Atlas_Original_155
+  - first:
+      213: -5866751928024018633
+    second: Jose_Atlas_Original_156
+  - first:
+      213: 6102462581436501880
+    second: Jose_Atlas_Original_157
+  - first:
+      213: 2341199109620409052
+    second: Jose_Atlas_Original_158
+  - first:
+      213: -2963907771060287628
+    second: Jose_Atlas_Original_159
+  - first:
+      213: -4704217647373121728
+    second: Jose_Atlas_Original_160
+  - first:
+      213: -2364491221802389612
+    second: Jose_Atlas_Original_161
+  - first:
+      213: -7936239257681005308
+    second: Jose_Atlas_Original_162
+  - first:
+      213: 8760246552731860349
+    second: Jose_Atlas_Original_163
+  - first:
+      213: 2649350133335104218
+    second: Jose_Atlas_Original_164
+  - first:
+      213: 6106432812068392522
+    second: Jose_Atlas_Original_165
+  - first:
+      213: 816325629981356981
+    second: Jose_Atlas_Original_166
+  - first:
+      213: -92404994265448555
+    second: Jose_Atlas_Original_167
+  - first:
+      213: -3846557401227942818
+    second: Jose_Atlas_Original_168
+  - first:
+      213: -4062716903040191191
+    second: Jose_Atlas_Original_169
+  - first:
+      213: -6136626385479891843
+    second: Jose_Atlas_Original_170
+  - first:
+      213: -5019652979731615
+    second: Jose_Atlas_Original_171
+  - first:
+      213: -6425502952142973326
+    second: Jose_Atlas_Original_172
+  - first:
+      213: 3818180515001290549
+    second: Jose_Atlas_Original_173
+  - first:
+      213: -5047868265157498573
+    second: Jose_Atlas_Original_174
+  - first:
+      213: 1785181464739959707
+    second: Jose_Atlas_Original_175
+  - first:
+      213: 6373497725642954746
+    second: Jose_Atlas_Original_176
+  - first:
+      213: -1949781635618598936
+    second: Jose_Atlas_Original_177
+  - first:
+      213: 6966598643128157204
+    second: Jose_Atlas_Original_178
+  - first:
+      213: 5992571041641339094
+    second: Jose_Atlas_Original_179
+  - first:
+      213: 2525461410342937625
+    second: Jose_Atlas_Original_180
+  - first:
+      213: -8444543277946162226
+    second: Jose_Atlas_Original_181
+  - first:
+      213: -649959573330770477
+    second: Jose_Atlas_Original_182
+  - first:
+      213: -4277371141005689905
+    second: Jose_Atlas_Original_183
+  - first:
+      213: -7465891799852665400
+    second: Jose_Atlas_Original_184
+  - first:
+      213: 1995437553679661471
+    second: Jose_Atlas_Original_185
+  - first:
+      213: -3373737086409675892
+    second: Jose_Atlas_Original_186
+  - first:
+      213: -5248458522140338487
+    second: Jose_Atlas_Original_187
+  - first:
+      213: -6411672756230488921
+    second: Jose_Atlas_Original_188
+  - first:
+      213: 7997166603590723226
+    second: Jose_Atlas_Original_189
+  - first:
+      213: -1277612882073131150
+    second: Jose_Atlas_Original_190
+  - first:
+      213: 8573972623686192047
+    second: Jose_Atlas_Original_191
+  - first:
+      213: -7716868954934786176
+    second: Jose_Atlas_Original_192
+  - first:
+      213: 3318774974286803659
+    second: Jose_Atlas_Original_193
+  - first:
+      213: -6327035230574738024
+    second: Jose_Atlas_Original_194
+  - first:
+      213: -139468516990991536
+    second: Jose_Atlas_Original_195
+  - first:
+      213: -5929519953763759820
+    second: Jose_Atlas_Original_196
+  - first:
+      213: -7463919473683026500
+    second: Jose_Atlas_Original_197
+  - first:
+      213: 4446487242430741910
+    second: Jose_Atlas_Original_198
+  - first:
+      213: 8071373021904093677
+    second: Jose_Atlas_Original_199
+  - first:
+      213: -7069710302422766413
+    second: Jose_Atlas_Original_200
+  - first:
+      213: -5680949525097133901
+    second: Jose_Atlas_Original_201
+  - first:
+      213: 6440987376274750775
+    second: Jose_Atlas_Original_202
+  - first:
+      213: -2310449776692784995
+    second: Jose_Atlas_Original_203
+  - first:
+      213: 7623100284531250695
+    second: Jose_Atlas_Original_204
+  - first:
+      213: 3372539203034470395
+    second: Jose_Atlas_Original_205
+  - first:
+      213: -5651435704756357797
+    second: Jose_Atlas_Original_206
+  - first:
+      213: 2625755571187961382
+    second: Jose_Atlas_Original_207
+  - first:
+      213: -5822692720567053939
+    second: Jose_Atlas_Original_208
+  - first:
+      213: -1454215019476629266
+    second: Jose_Atlas_Original_209
+  - first:
+      213: 4928242628006582185
+    second: Jose_Atlas_Original_210
+  - first:
+      213: -5386399156583855466
+    second: Jose_Atlas_Original_211
+  - first:
+      213: -2144273157532256419
+    second: Jose_Atlas_Original_212
+  - first:
+      213: 5663044790925502366
+    second: Jose_Atlas_Original_213
+  - first:
+      213: 9171466739162703244
+    second: Jose_Atlas_Original_214
+  - first:
+      213: -8956284870656697388
+    second: Jose_Atlas_Original_215
+  - first:
+      213: 33952517861559745
+    second: Jose_Atlas_Original_216
+  - first:
+      213: 5157523766424806901
+    second: Jose_Atlas_Original_217
+  - first:
+      213: -1532423759969058212
+    second: Jose_Atlas_Original_218
+  - first:
+      213: 6132964087874034842
+    second: Jose_Atlas_Original_219
+  - first:
+      213: 6119566366508915246
+    second: Jose_Atlas_Original_220
+  - first:
+      213: 7554000176138220794
+    second: Jose_Atlas_Original_221
+  - first:
+      213: -6975490937895607186
+    second: Jose_Atlas_Original_222
+  - first:
+      213: -5021235099010508461
+    second: Jose_Atlas_Original_223
+  - first:
+      213: -503260819740200830
+    second: Jose_Atlas_Original_224
+  - first:
+      213: 5671537263422535793
+    second: Jose_Atlas_Original_225
+  - first:
+      213: 141745983270070134
+    second: Jose_Atlas_Original_226
+  - first:
+      213: -3592540678980952152
+    second: Jose_Atlas_Original_227
+  - first:
+      213: 4490154354005853954
+    second: Jose_Atlas_Original_228
+  - first:
+      213: 925309926203376125
+    second: Jose_Atlas_Original_229
+  - first:
+      213: 7475769735600641947
+    second: Jose_Atlas_Original_230
+  - first:
+      213: 6095998527178418472
+    second: Jose_Atlas_Original_231
+  - first:
+      213: 6785747414115219868
+    second: Jose_Atlas_Original_232
+  - first:
+      213: 8354323578448967459
+    second: Jose_Atlas_Original_233
+  - first:
+      213: 4131139717256561492
+    second: Jose_Atlas_Original_234
+  - first:
+      213: 5351612472146145032
+    second: Jose_Atlas_Original_235
+  - first:
+      213: 5158757296004038247
+    second: Jose_Atlas_Original_236
+  - first:
+      213: -6312647843081985334
+    second: Jose_Atlas_Original_237
+  - first:
+      213: 1396096122680815598
+    second: Jose_Atlas_Original_238
+  - first:
+      213: -7706444302205278727
+    second: Jose_Atlas_Original_239
+  - first:
+      213: 4936226605499301265
+    second: Jose_Atlas_Original_240
+  - first:
+      213: -5642604468645065903
+    second: Jose_Atlas_Original_241
+  - first:
+      213: -143327189585722993
+    second: Jose_Atlas_Original_242
+  - first:
+      213: -2574267601854819155
+    second: Jose_Atlas_Original_243
+  - first:
+      213: -3559275138780496745
+    second: Jose_Atlas_Original_244
+  - first:
+      213: 7925029868829640524
+    second: Jose_Atlas_Original_245
+  - first:
+      213: -8817765105766515545
+    second: Jose_Atlas_Original_246
+  - first:
+      213: -1195119794008317344
+    second: Jose_Atlas_Original_247
+  - first:
+      213: -2352530722074362973
+    second: Jose_Atlas_Original_248
+  - first:
+      213: -9082296472269127187
+    second: Jose_Atlas_Original_249
+  - first:
+      213: -3952796144735007937
+    second: Jose_Atlas_Original_250
+  - first:
+      213: 7666132072261845964
+    second: Jose_Atlas_Original_251
+  - first:
+      213: -4745719750203604747
+    second: Jose_Atlas_Original_252
+  - first:
+      213: -3557901372933555573
+    second: Jose_Atlas_Original_253
+  - first:
+      213: -5709592761966112295
+    second: Jose_Atlas_Original_254
+  - first:
+      213: 7184960146406683055
+    second: Jose_Atlas_Original_255
+  - first:
+      213: -7419870541892217667
+    second: Jose_Atlas_Original_256
+  - first:
+      213: -4454007386441682365
+    second: Jose_Atlas_Original_257
+  - first:
+      213: -3051242438089174840
+    second: Jose_Atlas_Original_258
+  - first:
+      213: 6872433591120309455
+    second: Jose_Atlas_Original_259
+  - first:
+      213: -2962113461280367511
+    second: Jose_Atlas_Original_260
+  - first:
+      213: -2458527154710620352
+    second: Jose_Atlas_Original_261
+  - first:
+      213: -2143144473414489114
+    second: Jose_Atlas_Original_262
+  - first:
+      213: -6555799053067357291
+    second: Jose_Atlas_Original_263
+  - first:
+      213: -2792470853081580032
+    second: Jose_Atlas_Original_264
+  - first:
+      213: 6732842516707370703
+    second: Jose_Atlas_Original_265
+  - first:
+      213: 859574984189827820
+    second: Jose_Atlas_Original_266
+  - first:
+      213: -4269126457559017394
+    second: Jose_Atlas_Original_267
+  - first:
+      213: 6266346416707598705
+    second: Jose_Atlas_Original_268
+  - first:
+      213: -695076131440565366
+    second: Jose_Atlas_Original_269
+  - first:
+      213: -274450459234200937
+    second: Jose_Atlas_Original_270
+  - first:
+      213: -4983602549551846343
+    second: Jose_Atlas_Original_271
+  - first:
+      213: 2947467846143061316
+    second: Jose_Atlas_Original_272
+  - first:
+      213: 4832742300377461633
+    second: Jose_Atlas_Original_273
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 931
+        width: 292
+        height: 323
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b89bcfb3b526e50800000000000000
+      internalID: 6801098700484086566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_1
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 148
+        width: 405
+        height: 1106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60a75d1653c00be70800000000000000
+      internalID: 9128809868094175750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_2
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 582
+        width: 251
+        height: 672
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 096f86a9b34162a00800000000000000
+      internalID: 731294235720480400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_3
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 1235
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6980043e2b303ca0800000000000000
+      internalID: -6039262030676850321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_4
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 1227
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d572c674c857baa0800000000000000
+      internalID: -6145345565694462509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_5
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 944
+        width: 268
+        height: 310
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e66fdc11057ffa10800000000000000
+      internalID: 1945402211687163620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_6
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 1179
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86da70c5b8dbd1400800000000000000
+      internalID: 296601556718431592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_7
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 1195
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77b0e3f6629e025f0800000000000000
+      internalID: -783369983878100105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_8
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 1096
+        width: 82
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19ab0a39b5371d330800000000000000
+      internalID: 3733892403222854289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_9
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 1171
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbd6d8077b8e21980800000000000000
+      internalID: -8569531266367656516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1052
+        width: 83
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1d8deb7b8d7764d0800000000000000
+      internalID: -3141404177034539747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_11
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 1128
+        width: 51
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0f9f4cb6d7c152f0800000000000000
+      internalID: -985787118321164532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_12
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 1124
+        width: 47
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3652747c8e43190b0800000000000000
+      internalID: -5723735477030804125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_13
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 1141
+        width: 50
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cb1455579a94b060800000000000000
+      internalID: 6968364498211314633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_14
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 1175
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 391afaf745525cc50800000000000000
+      internalID: 6684790266751066515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_15
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 1173
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07e4f178fd7763440800000000000000
+      internalID: 4915247845249863280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_16
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 1124
+        width: 15
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a81a9c6206e4d5c0800000000000000
+      internalID: -4191472455088727896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_17
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 1154
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4b723738d6412ac0800000000000000
+      internalID: -3881743509363721395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_18
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 1148
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf9f6974837e619b0800000000000000
+      internalID: -5109642498299987460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_19
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 1148
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71e801d57cb6494e0800000000000000
+      internalID: -1975835832504775145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_20
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 1160
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 722934fc7eb0f2f30800000000000000
+      internalID: 4552870838537523751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_21
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 1157
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cecec997fd07a6320800000000000000
+      internalID: 2551976243979152620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_22
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 1143
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a208e9f3c37a220800000000000000
+      internalID: 2497030762340035140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_23
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 1146
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98323c30584454f60800000000000000
+      internalID: 8017890049687495561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_24
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 1140
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ecdc9ead60ef09f0800000000000000
+      internalID: -499934271929262871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_25
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 1146
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3013e18fd23cfb480800000000000000
+      internalID: -8881165337947655933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_26
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 1128
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bfcddca566000630800000000000000
+      internalID: 3891117111809789875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_27
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 1130
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ea244f51b7e4a030800000000000000
+      internalID: 3505181158994619104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_28
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 1074
+        width: 44
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9decf70d46e041620800000000000000
+      internalID: 2743833899133030105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_29
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 1120
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff202fc2eeb89c560800000000000000
+      internalID: 7334547323222098687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_30
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 1074
+        width: 23
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5b880cdb311883a0800000000000000
+      internalID: -6663056699902358693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_31
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 1112
+        width: 8
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2848d65bddfe8bba0800000000000000
+      internalID: -6072840361998449534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_32
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 1092
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6a260a5331996370800000000000000
+      internalID: 8316337836656044655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_33
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 1080
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48efdf7850de87320800000000000000
+      internalID: 2556053396544945796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_34
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 1072
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb7a2e4f1e60b6d90800000000000000
+      internalID: -7103576419700922434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_35
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 1066
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fbbce6fba3bd9f60800000000000000
+      internalID: 8042782060717063159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_36
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 1078
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3572129a50eda4ad0800000000000000
+      internalID: -2717115309270948013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_37
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 1054
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e59f3f243830688c0800000000000000
+      internalID: -3997503756945852066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_38
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 1052
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92907f2abd72911f0800000000000000
+      internalID: -1073783211865732823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_39
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 1056
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d5b0c9b97c5b2640800000000000000
+      internalID: 5056236684530726356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_40
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 1050
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb572f22672b6c530800000000000000
+      internalID: 3874980749861090747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_41
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 1050
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19d4b013f9b9fe1c0800000000000000
+      internalID: -4472184796930683503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_42
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 1008
+        width: 35
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c79a11d1a6f0f8b40800000000000000
+      internalID: 5444587422942865788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_43
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 1052
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bf35ba17b32d7320800000000000000
+      internalID: 2557239432750383028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_44
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 974
+        width: 44
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac69e3d5b6047d7b0800000000000000
+      internalID: -5199616414905887030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_45
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1018
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b684b026288503240800000000000000
+      internalID: 4769409322399254635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_46
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 1032
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 926e20e47d0120b10800000000000000
+      internalID: 1946136505890301481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_47
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 1038
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d4fd282afe6f2530800000000000000
+      internalID: 3832403828610561238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_48
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 1028
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13e078ef627b843e0800000000000000
+      internalID: -2069202650669838799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_49
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 987
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ed784b0619185930800000000000000
+      internalID: 4132080240581705190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_50
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 1010
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13ffb01f16b405180800000000000000
+      internalID: -9128713560651989199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_51
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 986
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36a8fca7317dfc2c0800000000000000
+      internalID: -4409069031507654045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_52
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 964
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39d4241db17d92690800000000000000
+      internalID: -7626327979500352109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_53
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 978
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6673eca87c33e3210800000000000000
+      internalID: 1314545073359042406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_54
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 976
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de9f61f91853d52d0800000000000000
+      internalID: -3288413322074457619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_55
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 1000
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2aadfe5188595e80800000000000000
+      internalID: -8189417134728828374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_56
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 990
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a415e64c5a91b85f0800000000000000
+      internalID: -753480312898563766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_57
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 970
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1919a4d91c3a4590800000000000000
+      internalID: -7689267332141999845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_58
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 988
+        width: 37
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95a87bdb094036730800000000000000
+      internalID: 3991038714485115481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_59
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 980
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88570554c40081470800000000000000
+      internalID: 8365436635421111688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_60
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 998
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cf5ca725ddc16000800000000000000
+      internalID: 27529388118269893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_61
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 998
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bc3467f9cf53c780800000000000000
+      internalID: -8663975937087095625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_62
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 1004
+        width: 8
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a93b594f5b6f2fd0800000000000000
+      internalID: -2364553222349440603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_63
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 968
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f801456fc9c1ddf90800000000000000
+      internalID: -6927349191352774513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_64
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 962
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a63d8f858bd45e430800000000000000
+      internalID: 3811538113801016170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_65
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 955
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b529fd90eea53760800000000000000
+      internalID: 7437042639418500529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_66
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 971
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d89b318e108a6f340800000000000000
+      internalID: 4897286370954033549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_67
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 939
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 203e09e018a316b80800000000000000
+      internalID: -8403371103727066366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_68
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 937
+        width: 32
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3547eb35fb723f990800000000000000
+      internalID: -7353490063868660653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_69
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 937
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c0b125ca795e2ef0800000000000000
+      internalID: -131068955318964026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_70
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 947
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fc5a3dd36c2eee70800000000000000
+      internalID: 9146296700661030137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_71
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 943
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a2c1d97d9afc7c90800000000000000
+      internalID: -7170580952420072794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_72
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 945
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 982b3bd10ab760160800000000000000
+      internalID: 6991411399162573449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_73
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 927
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a144b67d544a45400800000000000000
+      internalID: 312054894069236762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_74
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 941
+        width: 32
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9da9ffc39583a8e80800000000000000
+      internalID: -8175660217611085095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_75
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 789
+        width: 82
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c9fa75c8b79204b0800000000000000
+      internalID: -5475647377086154301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_76
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 937
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f9884ff9cf00980800000000000000
+      internalID: -8574575926580830460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_77
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 905
+        width: 32
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6f9e42c2208c11a0800000000000000
+      internalID: -6837449247478079635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_78
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 936
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e357fd55ea70bfcd0800000000000000
+      internalID: -2523414720864619202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_79
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 927
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de9f66d091dcd6b80800000000000000
+      internalID: -8399832222493378067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_80
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 580
+        width: 312
+        height: 356
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f6fea8f9ed95a3f0800000000000000
+      internalID: -890131723110648071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_81
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 901
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e715b3b0036253770800000000000000
+      internalID: 8589813852067811710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_82
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 907
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c7e18951262f4720800000000000000
+      internalID: 2832524615316793282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_83
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 897
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb0c35bc63cc524a0800000000000000
+      internalID: -6618659541639511874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_84
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 889
+        width: 13
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01aa173764d9f1df0800000000000000
+      internalID: -207274131925652976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_85
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 885
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02c8208c39817adf0800000000000000
+      internalID: -169139438008234976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_86
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 889
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0a982ab84a0baeb0800000000000000
+      internalID: -4707657678008575473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_87
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 891
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f77b6871d461dad90800000000000000
+      internalID: -7084982118420924545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_88
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 907
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23cc971e97871b780800000000000000
+      internalID: -8669015342842262478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_89
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 905
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa69ee664e08a8d10800000000000000
+      internalID: 2128655492353791658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_90
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 546
+        width: 256
+        height: 390
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed46609eb33bf60a0800000000000000
+      internalID: -6886088235332246306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_91
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 859
+        width: 32
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73dbdd9b120cdf520800000000000000
+      internalID: 2737555399595900215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_92
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 875
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55d4515dc972bbf00800000000000000
+      internalID: 1133543285757136213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_93
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 813
+        width: 33
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25c4ab6a7ec8cc3f0800000000000000
+      internalID: -879172900681528238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_94
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 829
+        width: 47
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 358fd2fbca5485d50800000000000000
+      internalID: 6726202651721988179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_95
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 837
+        width: 51
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e2f518cf48c03270800000000000000
+      internalID: 8228296764190749412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_96
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 817
+        width: 51
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a7ea9d638b07cec0800000000000000
+      internalID: -3546853522423486551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_97
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 850
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e8ab2960f90e1fb0800000000000000
+      internalID: -4675288435002726173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_98
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 840
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 574c5d649e0ca5570800000000000000
+      internalID: 8456283358489855093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_99
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 839
+        width: 43
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3988ecabd48e05360800000000000000
+      internalID: 7156475228435941523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_100
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 857
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 011a3b7ced482c870800000000000000
+      internalID: 8701663522401263888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_101
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 809
+        width: 28
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07c97fe0ce16cb9c0800000000000000
+      internalID: -3910142709973148560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_102
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 833
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94e69ca58f954f170800000000000000
+      internalID: 8211286943813168713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_103
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 837
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89cefc815288723b0800000000000000
+      internalID: -5537307523917288296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_104
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 841
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a64db8fe045b393d0800000000000000
+      internalID: -3201015619628837782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_105
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 833
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85cbc11cf78b1f300800000000000000
+      internalID: 284211110341295192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_106
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 813
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9fe25d5f0293d990800000000000000
+      internalID: -7362380371132747875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_107
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 796
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e586268d791ec220800000000000000
+      internalID: 2507970069404222945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_108
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 809
+        width: 30
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e2eede8cb8884aa0800000000000000
+      internalID: -6176536545506434328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_109
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 783
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d8b520e9e93f0880800000000000000
+      internalID: -8642625483249960745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_110
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 791
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8359f73afb715da0800000000000000
+      internalID: -5957844517423328369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_111
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 791
+        width: 28
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0506afd92cebe5f0800000000000000
+      internalID: -726227250300189427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_112
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 789
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80e3bf641982b91e0800000000000000
+      internalID: -2190112189359374840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_113
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 784
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 620fe186fdf544c30800000000000000
+      internalID: 4342701353821204518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_114
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 773
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7e2fae79375070f0800000000000000
+      internalID: -1121300402765091203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_115
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 753
+        width: 32
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28db8857356e36d00800000000000000
+      internalID: 964867991315987842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_116
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 779
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50055175e8deaa000800000000000000
+      internalID: 48111941642964997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_117
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 755
+        width: 28
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f17b6d5cf71cdfc10800000000000000
+      internalID: 2089038556693968671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_118
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 743
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bed57fad660dd2d0800000000000000
+      internalID: -3252436287726690637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_119
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 757
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dd857315811ae220800000000000000
+      internalID: 2515842605094637015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_120
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 729
+        width: 44
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99f800328f9335e30800000000000000
+      internalID: 4490996991320428441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_121
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 761
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfff2474d6104d7d0800000000000000
+      internalID: -2894687091633750020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_122
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 747
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95a3d0e8335ae0bf0800000000000000
+      internalID: -356165679670543783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_123
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 744
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0885b6527b304f9f0800000000000000
+      internalID: -435719178806404992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_124
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 721
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1b63897c439bd1e0800000000000000
+      internalID: -2171980438610679010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_125
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 744
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0c57882a98d95290800000000000000
+      internalID: -7901045914628301811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_126
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 730
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7f2ea0c391f82f40800000000000000
+      internalID: 5704074544959860605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_127
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 727
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ad80e16d997f6f60800000000000000
+      internalID: 8029770377483816358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_128
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 734
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c3afa6ef8ed18530800000000000000
+      internalID: 3855607465637815241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_129
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 730
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcee1503c5c68aa70800000000000000
+      internalID: 8838433411918065359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_130
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 728
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f05d190e241a14030800000000000000
+      internalID: 3477237695914300687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_131
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 705
+        width: 38
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5bd17745b9982b10800000000000000
+      internalID: 1956983041959254875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_132
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 714
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a89d3dc12d79a1f0800000000000000
+      internalID: -1033157055374059359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_133
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 704
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06031e0586c622c00800000000000000
+      internalID: 874380472952631392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_134
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 711
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cec299e7846bfce0800000000000000
+      internalID: -1370391126702108989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_135
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 672
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71ec3378aa2fd7560800000000000000
+      internalID: 7313268184146234903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_136
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 694
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30f7850df0b849750800000000000000
+      internalID: 6310821877889138435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_137
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 680
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 682eab7e6ad41a840800000000000000
+      internalID: 5233549621228921478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_138
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 690
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be330f98d7a0d6880800000000000000
+      internalID: -8616218977788480533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_139
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 672
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acc5c729d982af120800000000000000
+      internalID: 2448314004661886154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_140
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 666
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 255198ff9a63f09d0800000000000000
+      internalID: -2805963939063982766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_141
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 642
+        width: 26
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d18783bd64588b20800000000000000
+      internalID: 3136849970603721173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_142
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 648
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87cb1fb22c7127660800000000000000
+      internalID: 7381988861942021240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_143
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 638
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 731ae1234a39f5600800000000000000
+      internalID: 459248020439867703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_144
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 626
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee8c54a28aa233d90800000000000000
+      internalID: -7119299684190533394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_145
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 632
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24b711d0c518650c0800000000000000
+      internalID: -4587336938074047678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_146
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 618
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d2c955ae888b6b70800000000000000
+      internalID: 8893352035414033108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_147
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 626
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59ccb6675ca1f80b0800000000000000
+      internalID: -5724327165966955371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_148
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 608
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2198693178532a670800000000000000
+      internalID: 8548453896968112402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_149
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 596
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e528817c7b4b53890800000000000000
+      internalID: -7478872904766553506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_150
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 602
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e4fd56a723f3c500800000000000000
+      internalID: 415442942268667104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_151
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 596
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c0bae13d9dfc3ae0800000000000000
+      internalID: -1568099718642618175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_152
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 308
+        width: 198
+        height: 310
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cedbf8e1be9e8b5c0800000000000000
+      internalID: -4199349456483664404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_153
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 590
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25a14ec902de22850800000000000000
+      internalID: 6350899148872751698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_154
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 582
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0042b7c32d6714aa0800000000000000
+      internalID: -6178526568445697024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_155
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 598
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a31162c34b009e50800000000000000
+      internalID: 6813958621863416742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_156
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 569
+        width: 29
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7315ac0743c159ea0800000000000000
+      internalID: -5866751928024018633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_157
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 604
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87fc2a5b26d40b450800000000000000
+      internalID: 6102462581436501880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_158
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 598
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd2a26d9f2c9d7020800000000000000
+      internalID: 2341199109620409052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_159
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 308
+        height: 607
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4778eeee5951ed6d0800000000000000
+      internalID: -2963907771060287628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_160
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 590
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 047833649f247beb0800000000000000
+      internalID: -4704217647373121728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_161
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 558
+        width: 41
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49f60f9e2c3af2fd0800000000000000
+      internalID: -2364491221802389612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_162
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 558
+        width: 43
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 405f9617170dcd190800000000000000
+      internalID: -7936239257681005308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_163
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 569
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7d3c6073d5a29970800000000000000
+      internalID: 8760246552731860349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_164
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 548
+        width: 25
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ada921fc8e164c420800000000000000
+      internalID: 2649350133335104218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_165
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 594
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4e40201a486eb450800000000000000
+      internalID: 6106432812068392522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_166
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 586
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b3f51cd5db245b00800000000000000
+      internalID: 816325629981356981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_167
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 548
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59ff555b526b7bef0800000000000000
+      internalID: -92404994265448555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_168
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 572
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e54a8ab6c684e9ac0800000000000000
+      internalID: -3846557401227942818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_169
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 566
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 925705b70845e97c0800000000000000
+      internalID: -4062716903040191191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_170
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 562
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d748e2ec0d256daa0800000000000000
+      internalID: -6136626385479891843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_171
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 574
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1635f37f6aa2eeff0800000000000000
+      internalID: -5019652979731615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_172
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 548
+        width: 13
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2765b4adb1704d6a0800000000000000
+      internalID: -6425502952142973326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_173
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 377
+        width: 118
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53f48f4e2f6ecf430800000000000000
+      internalID: 3818180515001290549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_174
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 300
+        width: 242
+        height: 269
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 339e15ebe8e52f9b0800000000000000
+      internalID: -5047868265157498573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_175
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 566
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b93df69751d36c810800000000000000
+      internalID: 1785181464739959707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_176
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 562
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af755b9c966337850800000000000000
+      internalID: 6373497725642954746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_177
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 560
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ef8f5bceebf0f4e0800000000000000
+      internalID: -1949781635618598936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_178
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 554
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4144f582e845ea060800000000000000
+      internalID: 6966598643128157204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_179
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 513
+        width: 41
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d81354cc93e92350800000000000000
+      internalID: 5992571041641339094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_180
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 544
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 914a271b5cd3c0320800000000000000
+      internalID: 2525461410342937625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_181
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 517
+        width: 18
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec33b9b31a4feca80800000000000000
+      internalID: -8444543277946162226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_182
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 539
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d541413631eaf6f0800000000000000
+      internalID: -649959573330770477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_183
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 473
+        width: 27
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcb39d71c99b3a4c0800000000000000
+      internalID: -4277371141005689905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_184
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 530
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c5b74ac6f2d36890800000000000000
+      internalID: -7465891799852665400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_185
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 495
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f99fc8ef1e731bb10800000000000000
+      internalID: 1995437553679661471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_186
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 445
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8b6df6aef31e21d0800000000000000
+      internalID: -3373737086409675892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_187
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 467
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c6147918cab927b0800000000000000
+      internalID: -5248458522140338487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_188
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 465
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7acf4d449992507a0800000000000000
+      internalID: -6411672756230488921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_189
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 469
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9664a8b7a4abfe60800000000000000
+      internalID: 7997166603590723226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_190
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 453
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27761935ad1054ee0800000000000000
+      internalID: -1277612882073131150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_191
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 427
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fab4db4acaedcf670800000000000000
+      internalID: 8573972623686192047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_192
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 435
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0874fda329c28e490800000000000000
+      internalID: -7716868954934786176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_193
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 427
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc232d76148ae0e20800000000000000
+      internalID: 3318774974286803659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_194
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 423
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8950638dafad138a0800000000000000
+      internalID: -6327035230574738024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_195
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 397
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 053c66b6f12801ef0800000000000000
+      internalID: -139468516990991536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_196
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 406
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 439025b940d16bda0800000000000000
+      internalID: -5929519953763759820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_197
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 383
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbda003c8c4da6890800000000000000
+      internalID: -7463919473683026500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_198
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 409
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69df367a69815bd30800000000000000
+      internalID: 4446487242430741910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_199
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 401
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de1c34cdff6430070800000000000000
+      internalID: 8071373021904093677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_200
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 399
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bceb27dfe753ed90800000000000000
+      internalID: -7069710302422766413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_201
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 403
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b849a181863921b0800000000000000
+      internalID: -5680949525097133901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_202
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 369
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73db1a594ebf26950800000000000000
+      internalID: 6440987376274750775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_203
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 387
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9098dc5b22afefd0800000000000000
+      internalID: -2310449776692784995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_204
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 393
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7061aa2e151bac960800000000000000
+      internalID: 7623100284531250695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_205
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 343
+        width: 49
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf7d2f3698aadce20800000000000000
+      internalID: 3372539203034470395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_206
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 337
+        width: 26
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b55b90b4b211291b0800000000000000
+      internalID: -5651435704756357797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_207
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 379
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62e49a7b7ce807420800000000000000
+      internalID: 2625755571187961382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_208
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 373
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d81195212d3a13fa0800000000000000
+      internalID: -5822692720567053939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_209
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 355
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee8ce01052791dbe0800000000000000
+      internalID: -1454215019476629266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_210
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 352
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a715492f82a46440800000000000000
+      internalID: 4928242628006582185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_211
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 322
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69a0b55618aaf35b0800000000000000
+      internalID: -5386399156583855466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_212
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 325
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5772ef8ce20e32e0800000000000000
+      internalID: -2144273157532256419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_213
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 316
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e97ad36bb3d279e40800000000000000
+      internalID: 5663044790925502366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_214
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 290
+        width: 35
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c856a112868974f70800000000000000
+      internalID: 9171466739162703244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_215
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 302
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4db5d41dc52e4b380800000000000000
+      internalID: -8956284870656697388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_216
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 0
+        width: 285
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cd4e5692af987000800000000000000
+      internalID: 33952517861559745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_217
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 304
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f5a2623a84339740800000000000000
+      internalID: 5157523766424806901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_218
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 307
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c520dad95bcbbbae0800000000000000
+      internalID: -1532423759969058212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_219
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 306
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9c95f5185aac1550800000000000000
+      internalID: 6132964087874034842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_220
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 306
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2a113fff211de450800000000000000
+      internalID: 6119566366508915246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_221
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 307
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af4f4fb232335d860800000000000000
+      internalID: 7554000176138220794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_222
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 299
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e64a6c023f3123f90800000000000000
+      internalID: -6975490937895607186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_223
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 0
+        width: 325
+        height: 319
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35951c5f74df05ab0800000000000000
+      internalID: -5021235099010508461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_224
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 278
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 280730a63fe0409f0800000000000000
+      internalID: -503260819740200830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_225
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 0
+        width: 307
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 178f0bc871955be40800000000000000
+      internalID: 5671537263422535793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_226
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 286
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 677a625883597f100800000000000000
+      internalID: 141745983270070134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_227
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 293
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8af133c594bb42ec0800000000000000
+      internalID: -3592540678980952152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_228
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 290
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2074139589b305e30800000000000000
+      internalID: 4490154354005853954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_229
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 258
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df1ce72b97c57dc00800000000000000
+      internalID: 925309926203376125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_230
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 282
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b97971957f44fb760800000000000000
+      internalID: 7475769735600641947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_231
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 272
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82926cbcc56599450800000000000000
+      internalID: 6095998527178418472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_232
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 262
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c99fcd91251db2e50800000000000000
+      internalID: 6785747414115219868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_233
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 256
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 327fe10180580f370800000000000000
+      internalID: 8354323578448967459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_234
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 238
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 453c5946fa1c45930800000000000000
+      internalID: 4131139717256561492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_235
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 222
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80f22d9703fb44a40800000000000000
+      internalID: 5351612472146145032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_236
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 190
+        width: 59
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76e76cead66979740800000000000000
+      internalID: 5158757296004038247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_237
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 214
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac266f88b38f468a0800000000000000
+      internalID: -6312647843081985334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_238
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 194
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eefa0b8d60eef5310800000000000000
+      internalID: 1396096122680815598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_239
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 194
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f5a8b5dcb53d0590800000000000000
+      internalID: -7706444302205278727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_240
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 150
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19d3e97c1fff08440800000000000000
+      internalID: 4936226605499301265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_241
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 144
+        width: 53
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15b016ea12171b1b0800000000000000
+      internalID: -5642604468645065903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_242
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 160
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8186123eacc20ef0800000000000000
+      internalID: -143327189585722993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_243
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 165
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da495a2514d564cd0800000000000000
+      internalID: -2574267601854819155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_244
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 152
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79cfb1f7e1aea9ec0800000000000000
+      internalID: -3559275138780496745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_245
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 99
+        width: 58
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4783f55dac5bfd60800000000000000
+      internalID: 7925029868829640524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_246
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 134
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7acb3f5da5101a580800000000000000
+      internalID: -8817765105766515545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_247
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 142
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 062a81e11e41a6fe0800000000000000
+      internalID: -1195119794008317344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_248
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 138
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ab7093c5c12a5fd0800000000000000
+      internalID: -2352530722074362973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_249
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 128
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de18d918a7335f180800000000000000
+      internalID: -9082296472269127187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_250
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 65
+        width: 71
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3b498369d8d429c0800000000000000
+      internalID: -3952796144735007937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_251
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 126
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc38568b082936a60800000000000000
+      internalID: 7666132072261845964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_252
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 114
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f00f85f701d32eb0800000000000000
+      internalID: -4745719750203604747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_253
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 102
+        width: 43
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8abb684d8bcf9ec0800000000000000
+      internalID: -3557901372933555573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_254
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 134
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d15eda32a373c0b0800000000000000
+      internalID: -5709592761966112295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_255
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 81
+        width: 29
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa1b8e38f2b16b360800000000000000
+      internalID: 7184960146406683055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_256
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 116
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db41127ed03570990800000000000000
+      internalID: -7419870541892217667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_257
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 93
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3427d2061ef2032c0800000000000000
+      internalID: -4454007386441682365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_258
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 93
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c019123b2fc7a5d0800000000000000
+      internalID: -3051242438089174840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_259
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 77
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcc203d70f9cf5f50800000000000000
+      internalID: 6872433591120309455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_260
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 87
+        width: 34
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96c1bfb308574e6d0800000000000000
+      internalID: -2962113461280367511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_261
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 67
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04752d0249e81edd0800000000000000
+      internalID: -2458527154710620352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_262
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 78
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eba9cfc4750242e0800000000000000
+      internalID: -2143144473414489114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_263
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 73
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 593f31fce7f1505a0800000000000000
+      internalID: -6555799053067357291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_264
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 81
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00eb074ed862f39d0800000000000000
+      internalID: -2792470853081580032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_265
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 49
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc66df8c89cdf6d50800000000000000
+      internalID: 6732842516707370703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_266
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 48
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cea5276d4e2ddeb00800000000000000
+      internalID: 859574984189827820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_267
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 41
+        width: 12
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4819fb0b1401c4c0800000000000000
+      internalID: -4269126457559017394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_268
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 51
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 179f56f8dd886f650800000000000000
+      internalID: 6266346416707598705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_269
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 9
+        width: 53
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a83e1ade0f79a56f0800000000000000
+      internalID: -695076131440565366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_270
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 21
+        width: 40
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79217ece2c4f03cf0800000000000000
+      internalID: -274450459234200937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_271
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 13
+        width: 30
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93c2b3ca2efa6dab0800000000000000
+      internalID: -4983602549551846343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_272
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 22
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44d2e34c36287e820800000000000000
+      internalID: 2947467846143061316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jose_Atlas_Original_273
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 17
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 183b0096489511340800000000000000
+      internalID: 4832742300377461633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Jose_Atlas_Original_0: 6801098700484086566
+      Jose_Atlas_Original_1: 9128809868094175750
+      Jose_Atlas_Original_10: -3141404177034539747
+      Jose_Atlas_Original_100: 8701663522401263888
+      Jose_Atlas_Original_101: -3910142709973148560
+      Jose_Atlas_Original_102: 8211286943813168713
+      Jose_Atlas_Original_103: -5537307523917288296
+      Jose_Atlas_Original_104: -3201015619628837782
+      Jose_Atlas_Original_105: 284211110341295192
+      Jose_Atlas_Original_106: -7362380371132747875
+      Jose_Atlas_Original_107: 2507970069404222945
+      Jose_Atlas_Original_108: -6176536545506434328
+      Jose_Atlas_Original_109: -8642625483249960745
+      Jose_Atlas_Original_11: -985787118321164532
+      Jose_Atlas_Original_110: -5957844517423328369
+      Jose_Atlas_Original_111: -726227250300189427
+      Jose_Atlas_Original_112: -2190112189359374840
+      Jose_Atlas_Original_113: 4342701353821204518
+      Jose_Atlas_Original_114: -1121300402765091203
+      Jose_Atlas_Original_115: 964867991315987842
+      Jose_Atlas_Original_116: 48111941642964997
+      Jose_Atlas_Original_117: 2089038556693968671
+      Jose_Atlas_Original_118: -3252436287726690637
+      Jose_Atlas_Original_119: 2515842605094637015
+      Jose_Atlas_Original_12: -5723735477030804125
+      Jose_Atlas_Original_120: 4490996991320428441
+      Jose_Atlas_Original_121: -2894687091633750020
+      Jose_Atlas_Original_122: -356165679670543783
+      Jose_Atlas_Original_123: -435719178806404992
+      Jose_Atlas_Original_124: -2171980438610679010
+      Jose_Atlas_Original_125: -7901045914628301811
+      Jose_Atlas_Original_126: 5704074544959860605
+      Jose_Atlas_Original_127: 8029770377483816358
+      Jose_Atlas_Original_128: 3855607465637815241
+      Jose_Atlas_Original_129: 8838433411918065359
+      Jose_Atlas_Original_13: 6968364498211314633
+      Jose_Atlas_Original_130: 3477237695914300687
+      Jose_Atlas_Original_131: 1956983041959254875
+      Jose_Atlas_Original_132: -1033157055374059359
+      Jose_Atlas_Original_133: 874380472952631392
+      Jose_Atlas_Original_134: -1370391126702108989
+      Jose_Atlas_Original_135: 7313268184146234903
+      Jose_Atlas_Original_136: 6310821877889138435
+      Jose_Atlas_Original_137: 5233549621228921478
+      Jose_Atlas_Original_138: -8616218977788480533
+      Jose_Atlas_Original_139: 2448314004661886154
+      Jose_Atlas_Original_14: 6684790266751066515
+      Jose_Atlas_Original_140: -2805963939063982766
+      Jose_Atlas_Original_141: 3136849970603721173
+      Jose_Atlas_Original_142: 7381988861942021240
+      Jose_Atlas_Original_143: 459248020439867703
+      Jose_Atlas_Original_144: -7119299684190533394
+      Jose_Atlas_Original_145: -4587336938074047678
+      Jose_Atlas_Original_146: 8893352035414033108
+      Jose_Atlas_Original_147: -5724327165966955371
+      Jose_Atlas_Original_148: 8548453896968112402
+      Jose_Atlas_Original_149: -7478872904766553506
+      Jose_Atlas_Original_15: 4915247845249863280
+      Jose_Atlas_Original_150: 415442942268667104
+      Jose_Atlas_Original_151: -1568099718642618175
+      Jose_Atlas_Original_152: -4199349456483664404
+      Jose_Atlas_Original_153: 6350899148872751698
+      Jose_Atlas_Original_154: -6178526568445697024
+      Jose_Atlas_Original_155: 6813958621863416742
+      Jose_Atlas_Original_156: -5866751928024018633
+      Jose_Atlas_Original_157: 6102462581436501880
+      Jose_Atlas_Original_158: 2341199109620409052
+      Jose_Atlas_Original_159: -2963907771060287628
+      Jose_Atlas_Original_16: -4191472455088727896
+      Jose_Atlas_Original_160: -4704217647373121728
+      Jose_Atlas_Original_161: -2364491221802389612
+      Jose_Atlas_Original_162: -7936239257681005308
+      Jose_Atlas_Original_163: 8760246552731860349
+      Jose_Atlas_Original_164: 2649350133335104218
+      Jose_Atlas_Original_165: 6106432812068392522
+      Jose_Atlas_Original_166: 816325629981356981
+      Jose_Atlas_Original_167: -92404994265448555
+      Jose_Atlas_Original_168: -3846557401227942818
+      Jose_Atlas_Original_169: -4062716903040191191
+      Jose_Atlas_Original_17: -3881743509363721395
+      Jose_Atlas_Original_170: -6136626385479891843
+      Jose_Atlas_Original_171: -5019652979731615
+      Jose_Atlas_Original_172: -6425502952142973326
+      Jose_Atlas_Original_173: 3818180515001290549
+      Jose_Atlas_Original_174: -5047868265157498573
+      Jose_Atlas_Original_175: 1785181464739959707
+      Jose_Atlas_Original_176: 6373497725642954746
+      Jose_Atlas_Original_177: -1949781635618598936
+      Jose_Atlas_Original_178: 6966598643128157204
+      Jose_Atlas_Original_179: 5992571041641339094
+      Jose_Atlas_Original_18: -5109642498299987460
+      Jose_Atlas_Original_180: 2525461410342937625
+      Jose_Atlas_Original_181: -8444543277946162226
+      Jose_Atlas_Original_182: -649959573330770477
+      Jose_Atlas_Original_183: -4277371141005689905
+      Jose_Atlas_Original_184: -7465891799852665400
+      Jose_Atlas_Original_185: 1995437553679661471
+      Jose_Atlas_Original_186: -3373737086409675892
+      Jose_Atlas_Original_187: -5248458522140338487
+      Jose_Atlas_Original_188: -6411672756230488921
+      Jose_Atlas_Original_189: 7997166603590723226
+      Jose_Atlas_Original_19: -1975835832504775145
+      Jose_Atlas_Original_190: -1277612882073131150
+      Jose_Atlas_Original_191: 8573972623686192047
+      Jose_Atlas_Original_192: -7716868954934786176
+      Jose_Atlas_Original_193: 3318774974286803659
+      Jose_Atlas_Original_194: -6327035230574738024
+      Jose_Atlas_Original_195: -139468516990991536
+      Jose_Atlas_Original_196: -5929519953763759820
+      Jose_Atlas_Original_197: -7463919473683026500
+      Jose_Atlas_Original_198: 4446487242430741910
+      Jose_Atlas_Original_199: 8071373021904093677
+      Jose_Atlas_Original_2: 731294235720480400
+      Jose_Atlas_Original_20: 4552870838537523751
+      Jose_Atlas_Original_200: -7069710302422766413
+      Jose_Atlas_Original_201: -5680949525097133901
+      Jose_Atlas_Original_202: 6440987376274750775
+      Jose_Atlas_Original_203: -2310449776692784995
+      Jose_Atlas_Original_204: 7623100284531250695
+      Jose_Atlas_Original_205: 3372539203034470395
+      Jose_Atlas_Original_206: -5651435704756357797
+      Jose_Atlas_Original_207: 2625755571187961382
+      Jose_Atlas_Original_208: -5822692720567053939
+      Jose_Atlas_Original_209: -1454215019476629266
+      Jose_Atlas_Original_21: 2551976243979152620
+      Jose_Atlas_Original_210: 4928242628006582185
+      Jose_Atlas_Original_211: -5386399156583855466
+      Jose_Atlas_Original_212: -2144273157532256419
+      Jose_Atlas_Original_213: 5663044790925502366
+      Jose_Atlas_Original_214: 9171466739162703244
+      Jose_Atlas_Original_215: -8956284870656697388
+      Jose_Atlas_Original_216: 33952517861559745
+      Jose_Atlas_Original_217: 5157523766424806901
+      Jose_Atlas_Original_218: -1532423759969058212
+      Jose_Atlas_Original_219: 6132964087874034842
+      Jose_Atlas_Original_22: 2497030762340035140
+      Jose_Atlas_Original_220: 6119566366508915246
+      Jose_Atlas_Original_221: 7554000176138220794
+      Jose_Atlas_Original_222: -6975490937895607186
+      Jose_Atlas_Original_223: -5021235099010508461
+      Jose_Atlas_Original_224: -503260819740200830
+      Jose_Atlas_Original_225: 5671537263422535793
+      Jose_Atlas_Original_226: 141745983270070134
+      Jose_Atlas_Original_227: -3592540678980952152
+      Jose_Atlas_Original_228: 4490154354005853954
+      Jose_Atlas_Original_229: 925309926203376125
+      Jose_Atlas_Original_23: 8017890049687495561
+      Jose_Atlas_Original_230: 7475769735600641947
+      Jose_Atlas_Original_231: 6095998527178418472
+      Jose_Atlas_Original_232: 6785747414115219868
+      Jose_Atlas_Original_233: 8354323578448967459
+      Jose_Atlas_Original_234: 4131139717256561492
+      Jose_Atlas_Original_235: 5351612472146145032
+      Jose_Atlas_Original_236: 5158757296004038247
+      Jose_Atlas_Original_237: -6312647843081985334
+      Jose_Atlas_Original_238: 1396096122680815598
+      Jose_Atlas_Original_239: -7706444302205278727
+      Jose_Atlas_Original_24: -499934271929262871
+      Jose_Atlas_Original_240: 4936226605499301265
+      Jose_Atlas_Original_241: -5642604468645065903
+      Jose_Atlas_Original_242: -143327189585722993
+      Jose_Atlas_Original_243: -2574267601854819155
+      Jose_Atlas_Original_244: -3559275138780496745
+      Jose_Atlas_Original_245: 7925029868829640524
+      Jose_Atlas_Original_246: -8817765105766515545
+      Jose_Atlas_Original_247: -1195119794008317344
+      Jose_Atlas_Original_248: -2352530722074362973
+      Jose_Atlas_Original_249: -9082296472269127187
+      Jose_Atlas_Original_25: -8881165337947655933
+      Jose_Atlas_Original_250: -3952796144735007937
+      Jose_Atlas_Original_251: 7666132072261845964
+      Jose_Atlas_Original_252: -4745719750203604747
+      Jose_Atlas_Original_253: -3557901372933555573
+      Jose_Atlas_Original_254: -5709592761966112295
+      Jose_Atlas_Original_255: 7184960146406683055
+      Jose_Atlas_Original_256: -7419870541892217667
+      Jose_Atlas_Original_257: -4454007386441682365
+      Jose_Atlas_Original_258: -3051242438089174840
+      Jose_Atlas_Original_259: 6872433591120309455
+      Jose_Atlas_Original_26: 3891117111809789875
+      Jose_Atlas_Original_260: -2962113461280367511
+      Jose_Atlas_Original_261: -2458527154710620352
+      Jose_Atlas_Original_262: -2143144473414489114
+      Jose_Atlas_Original_263: -6555799053067357291
+      Jose_Atlas_Original_264: -2792470853081580032
+      Jose_Atlas_Original_265: 6732842516707370703
+      Jose_Atlas_Original_266: 859574984189827820
+      Jose_Atlas_Original_267: -4269126457559017394
+      Jose_Atlas_Original_268: 6266346416707598705
+      Jose_Atlas_Original_269: -695076131440565366
+      Jose_Atlas_Original_27: 3505181158994619104
+      Jose_Atlas_Original_270: -274450459234200937
+      Jose_Atlas_Original_271: -4983602549551846343
+      Jose_Atlas_Original_272: 2947467846143061316
+      Jose_Atlas_Original_273: 4832742300377461633
+      Jose_Atlas_Original_28: 2743833899133030105
+      Jose_Atlas_Original_29: 7334547323222098687
+      Jose_Atlas_Original_3: -6039262030676850321
+      Jose_Atlas_Original_30: -6663056699902358693
+      Jose_Atlas_Original_31: -6072840361998449534
+      Jose_Atlas_Original_32: 8316337836656044655
+      Jose_Atlas_Original_33: 2556053396544945796
+      Jose_Atlas_Original_34: -7103576419700922434
+      Jose_Atlas_Original_35: 8042782060717063159
+      Jose_Atlas_Original_36: -2717115309270948013
+      Jose_Atlas_Original_37: -3997503756945852066
+      Jose_Atlas_Original_38: -1073783211865732823
+      Jose_Atlas_Original_39: 5056236684530726356
+      Jose_Atlas_Original_4: -6145345565694462509
+      Jose_Atlas_Original_40: 3874980749861090747
+      Jose_Atlas_Original_41: -4472184796930683503
+      Jose_Atlas_Original_42: 5444587422942865788
+      Jose_Atlas_Original_43: 2557239432750383028
+      Jose_Atlas_Original_44: -5199616414905887030
+      Jose_Atlas_Original_45: 4769409322399254635
+      Jose_Atlas_Original_46: 1946136505890301481
+      Jose_Atlas_Original_47: 3832403828610561238
+      Jose_Atlas_Original_48: -2069202650669838799
+      Jose_Atlas_Original_49: 4132080240581705190
+      Jose_Atlas_Original_5: 1945402211687163620
+      Jose_Atlas_Original_50: -9128713560651989199
+      Jose_Atlas_Original_51: -4409069031507654045
+      Jose_Atlas_Original_52: -7626327979500352109
+      Jose_Atlas_Original_53: 1314545073359042406
+      Jose_Atlas_Original_54: -3288413322074457619
+      Jose_Atlas_Original_55: -8189417134728828374
+      Jose_Atlas_Original_56: -753480312898563766
+      Jose_Atlas_Original_57: -7689267332141999845
+      Jose_Atlas_Original_58: 3991038714485115481
+      Jose_Atlas_Original_59: 8365436635421111688
+      Jose_Atlas_Original_6: 296601556718431592
+      Jose_Atlas_Original_60: 27529388118269893
+      Jose_Atlas_Original_61: -8663975937087095625
+      Jose_Atlas_Original_62: -2364553222349440603
+      Jose_Atlas_Original_63: -6927349191352774513
+      Jose_Atlas_Original_64: 3811538113801016170
+      Jose_Atlas_Original_65: 7437042639418500529
+      Jose_Atlas_Original_66: 4897286370954033549
+      Jose_Atlas_Original_67: -8403371103727066366
+      Jose_Atlas_Original_68: -7353490063868660653
+      Jose_Atlas_Original_69: -131068955318964026
+      Jose_Atlas_Original_7: -783369983878100105
+      Jose_Atlas_Original_70: 9146296700661030137
+      Jose_Atlas_Original_71: -7170580952420072794
+      Jose_Atlas_Original_72: 6991411399162573449
+      Jose_Atlas_Original_73: 312054894069236762
+      Jose_Atlas_Original_74: -8175660217611085095
+      Jose_Atlas_Original_75: -5475647377086154301
+      Jose_Atlas_Original_76: -8574575926580830460
+      Jose_Atlas_Original_77: -6837449247478079635
+      Jose_Atlas_Original_78: -2523414720864619202
+      Jose_Atlas_Original_79: -8399832222493378067
+      Jose_Atlas_Original_8: 3733892403222854289
+      Jose_Atlas_Original_80: -890131723110648071
+      Jose_Atlas_Original_81: 8589813852067811710
+      Jose_Atlas_Original_82: 2832524615316793282
+      Jose_Atlas_Original_83: -6618659541639511874
+      Jose_Atlas_Original_84: -207274131925652976
+      Jose_Atlas_Original_85: -169139438008234976
+      Jose_Atlas_Original_86: -4707657678008575473
+      Jose_Atlas_Original_87: -7084982118420924545
+      Jose_Atlas_Original_88: -8669015342842262478
+      Jose_Atlas_Original_89: 2128655492353791658
+      Jose_Atlas_Original_9: -8569531266367656516
+      Jose_Atlas_Original_90: -6886088235332246306
+      Jose_Atlas_Original_91: 2737555399595900215
+      Jose_Atlas_Original_92: 1133543285757136213
+      Jose_Atlas_Original_93: -879172900681528238
+      Jose_Atlas_Original_94: 6726202651721988179
+      Jose_Atlas_Original_95: 8228296764190749412
+      Jose_Atlas_Original_96: -3546853522423486551
+      Jose_Atlas_Original_97: -4675288435002726173
+      Jose_Atlas_Original_98: 8456283358489855093
+      Jose_Atlas_Original_99: 7156475228435941523
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

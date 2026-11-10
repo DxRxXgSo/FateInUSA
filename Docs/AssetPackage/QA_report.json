@@ -1,0 +1,22 @@
+{
+  "number_of_assets": 391,
+  "modules": {
+    "Logan": 93,
+    "Ciudad": 103,
+    "Comisaria": 88
+  },
+  "terrain_tiles": 10,
+  "characters": 80,
+  "weapons": 17,
+  "warn_count": 0,
+  "warnings": [],
+  "tests": {
+    "source_files_byte_identical": true,
+    "all_exported_images_openable": true,
+    "all_manifest_paths_exist": true,
+    "all_crops_inside_original_bounds": true,
+    "terrain_opposite_edges_match": true,
+    "all_environment_exports_have_rgba_channel": true,
+    "all_test_flags_pass": true
+  }
+}

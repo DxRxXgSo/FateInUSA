@@ -1,0 +1,3809 @@
+fileFormatVersion: 2
+guid: 986239220f5dcc34f85f26d95e1795fc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3545488366289757468
+    second: Carlos_Atlas_Original_0
+  - first:
+      213: 6143067572542377726
+    second: Carlos_Atlas_Original_1
+  - first:
+      213: 8918717324081646596
+    second: Carlos_Atlas_Original_2
+  - first:
+      213: -2117079658585788990
+    second: Carlos_Atlas_Original_3
+  - first:
+      213: -8311997536666104613
+    second: Carlos_Atlas_Original_4
+  - first:
+      213: -3862780900199097615
+    second: Carlos_Atlas_Original_5
+  - first:
+      213: 7288789873486940045
+    second: Carlos_Atlas_Original_6
+  - first:
+      213: -6541768174977241587
+    second: Carlos_Atlas_Original_7
+  - first:
+      213: -4419403215522709249
+    second: Carlos_Atlas_Original_8
+  - first:
+      213: 219914591087337787
+    second: Carlos_Atlas_Original_9
+  - first:
+      213: -565309834758593137
+    second: Carlos_Atlas_Original_10
+  - first:
+      213: 5136254497293588976
+    second: Carlos_Atlas_Original_11
+  - first:
+      213: -1876447034788729758
+    second: Carlos_Atlas_Original_12
+  - first:
+      213: -4494048245379806404
+    second: Carlos_Atlas_Original_13
+  - first:
+      213: -6839648868648556068
+    second: Carlos_Atlas_Original_14
+  - first:
+      213: 1042506149177744425
+    second: Carlos_Atlas_Original_15
+  - first:
+      213: -6455304595134853653
+    second: Carlos_Atlas_Original_16
+  - first:
+      213: -174654333328039734
+    second: Carlos_Atlas_Original_17
+  - first:
+      213: 552670895080947098
+    second: Carlos_Atlas_Original_18
+  - first:
+      213: -4361356906492036448
+    second: Carlos_Atlas_Original_19
+  - first:
+      213: 4974388499749881551
+    second: Carlos_Atlas_Original_20
+  - first:
+      213: -5127893758818288160
+    second: Carlos_Atlas_Original_21
+  - first:
+      213: 4975077480199602243
+    second: Carlos_Atlas_Original_22
+  - first:
+      213: 831484827534720606
+    second: Carlos_Atlas_Original_23
+  - first:
+      213: -5356833952738214133
+    second: Carlos_Atlas_Original_24
+  - first:
+      213: 6304552185336760102
+    second: Carlos_Atlas_Original_25
+  - first:
+      213: -6464793775069273869
+    second: Carlos_Atlas_Original_26
+  - first:
+      213: -789449216659452807
+    second: Carlos_Atlas_Original_27
+  - first:
+      213: -6919111381860513247
+    second: Carlos_Atlas_Original_28
+  - first:
+      213: 1778370096521850378
+    second: Carlos_Atlas_Original_29
+  - first:
+      213: -1105719854491375732
+    second: Carlos_Atlas_Original_30
+  - first:
+      213: 6632348462884055763
+    second: Carlos_Atlas_Original_31
+  - first:
+      213: -5304797550852997158
+    second: Carlos_Atlas_Original_32
+  - first:
+      213: 741766590798682331
+    second: Carlos_Atlas_Original_33
+  - first:
+      213: -6549462005421994520
+    second: Carlos_Atlas_Original_34
+  - first:
+      213: 1621596754889036066
+    second: Carlos_Atlas_Original_35
+  - first:
+      213: 203425088767906000
+    second: Carlos_Atlas_Original_36
+  - first:
+      213: 5975751099667633846
+    second: Carlos_Atlas_Original_37
+  - first:
+      213: 7980532299332744873
+    second: Carlos_Atlas_Original_38
+  - first:
+      213: -4166291947547076834
+    second: Carlos_Atlas_Original_39
+  - first:
+      213: 8654220599521556385
+    second: Carlos_Atlas_Original_40
+  - first:
+      213: -3305821611398331474
+    second: Carlos_Atlas_Original_41
+  - first:
+      213: -7258411220440851205
+    second: Carlos_Atlas_Original_42
+  - first:
+      213: 1680593655470938347
+    second: Carlos_Atlas_Original_43
+  - first:
+      213: 2491425736072259851
+    second: Carlos_Atlas_Original_44
+  - first:
+      213: 6664360218637992253
+    second: Carlos_Atlas_Original_45
+  - first:
+      213: 31116943893938584
+    second: Carlos_Atlas_Original_46
+  - first:
+      213: 1550070080421778435
+    second: Carlos_Atlas_Original_47
+  - first:
+      213: -2751366742185736998
+    second: Carlos_Atlas_Original_48
+  - first:
+      213: -8218394116504539575
+    second: Carlos_Atlas_Original_49
+  - first:
+      213: -252667379034576773
+    second: Carlos_Atlas_Original_50
+  - first:
+      213: 9083572573156370529
+    second: Carlos_Atlas_Original_51
+  - first:
+      213: 8954910421358270560
+    second: Carlos_Atlas_Original_52
+  - first:
+      213: -4247436466406685757
+    second: Carlos_Atlas_Original_53
+  - first:
+      213: -4381846626979821002
+    second: Carlos_Atlas_Original_54
+  - first:
+      213: -7318442868968514135
+    second: Carlos_Atlas_Original_55
+  - first:
+      213: -1920118300767788687
+    second: Carlos_Atlas_Original_56
+  - first:
+      213: -751934125250249207
+    second: Carlos_Atlas_Original_57
+  - first:
+      213: 5635890933081470865
+    second: Carlos_Atlas_Original_58
+  - first:
+      213: 7267448477954181846
+    second: Carlos_Atlas_Original_59
+  - first:
+      213: 5733354080623550136
+    second: Carlos_Atlas_Original_60
+  - first:
+      213: -8135621438819958755
+    second: Carlos_Atlas_Original_61
+  - first:
+      213: -4874711663221909512
+    second: Carlos_Atlas_Original_62
+  - first:
+      213: 2292411263299571109
+    second: Carlos_Atlas_Original_63
+  - first:
+      213: -3329814019033700957
+    second: Carlos_Atlas_Original_64
+  - first:
+      213: -7597383497339074217
+    second: Carlos_Atlas_Original_65
+  - first:
+      213: -9004015060552578191
+    second: Carlos_Atlas_Original_66
+  - first:
+      213: 3136128828263780970
+    second: Carlos_Atlas_Original_67
+  - first:
+      213: 2375286775499272121
+    second: Carlos_Atlas_Original_68
+  - first:
+      213: 246537250573173250
+    second: Carlos_Atlas_Original_69
+  - first:
+      213: -2737363221517717192
+    second: Carlos_Atlas_Original_70
+  - first:
+      213: 7815454258033291746
+    second: Carlos_Atlas_Original_71
+  - first:
+      213: 2199231072478887268
+    second: Carlos_Atlas_Original_72
+  - first:
+      213: 3515112460280261429
+    second: Carlos_Atlas_Original_73
+  - first:
+      213: 8990975768053316004
+    second: Carlos_Atlas_Original_74
+  - first:
+      213: -3248843767405997144
+    second: Carlos_Atlas_Original_75
+  - first:
+      213: -5952051513692491678
+    second: Carlos_Atlas_Original_76
+  - first:
+      213: 5206879932420820306
+    second: Carlos_Atlas_Original_77
+  - first:
+      213: 735957938791069966
+    second: Carlos_Atlas_Original_78
+  - first:
+      213: -6816959039463416069
+    second: Carlos_Atlas_Original_79
+  - first:
+      213: -7453013131014247847
+    second: Carlos_Atlas_Original_80
+  - first:
+      213: -7707278718752644026
+    second: Carlos_Atlas_Original_81
+  - first:
+      213: 3292062669515326728
+    second: Carlos_Atlas_Original_82
+  - first:
+      213: -1739238581333224533
+    second: Carlos_Atlas_Original_83
+  - first:
+      213: -3668352494691337098
+    second: Carlos_Atlas_Original_84
+  - first:
+      213: -875703639744918784
+    second: Carlos_Atlas_Original_85
+  - first:
+      213: -7377911655560435143
+    second: Carlos_Atlas_Original_86
+  - first:
+      213: -1143306453219382155
+    second: Carlos_Atlas_Original_87
+  - first:
+      213: -999677054205204903
+    second: Carlos_Atlas_Original_88
+  - first:
+      213: 8744136178957227303
+    second: Carlos_Atlas_Original_89
+  - first:
+      213: -2664898273661397462
+    second: Carlos_Atlas_Original_90
+  - first:
+      213: -1051462511747468642
+    second: Carlos_Atlas_Original_91
+  - first:
+      213: 7857150628234186531
+    second: Carlos_Atlas_Original_92
+  - first:
+      213: -6944691346503935531
+    second: Carlos_Atlas_Original_93
+  - first:
+      213: 501336793781442822
+    second: Carlos_Atlas_Original_94
+  - first:
+      213: -1760909476843764694
+    second: Carlos_Atlas_Original_95
+  - first:
+      213: -2521254049841967563
+    second: Carlos_Atlas_Original_96
+  - first:
+      213: 814578835423176512
+    second: Carlos_Atlas_Original_97
+  - first:
+      213: 8258739819585883351
+    second: Carlos_Atlas_Original_98
+  - first:
+      213: 4133772295292264561
+    second: Carlos_Atlas_Original_99
+  - first:
+      213: -3531422455335481941
+    second: Carlos_Atlas_Original_100
+  - first:
+      213: 3394708312390433528
+    second: Carlos_Atlas_Original_101
+  - first:
+      213: 1620379555585963172
+    second: Carlos_Atlas_Original_102
+  - first:
+      213: 722007614710018705
+    second: Carlos_Atlas_Original_103
+  - first:
+      213: -2444159072465381399
+    second: Carlos_Atlas_Original_104
+  - first:
+      213: 791676532118289223
+    second: Carlos_Atlas_Original_105
+  - first:
+      213: 8959582658007205268
+    second: Carlos_Atlas_Original_106
+  - first:
+      213: 5955170428943028347
+    second: Carlos_Atlas_Original_107
+  - first:
+      213: -7839120537625568571
+    second: Carlos_Atlas_Original_108
+  - first:
+      213: -4737726373855302776
+    second: Carlos_Atlas_Original_109
+  - first:
+      213: 685043076971414958
+    second: Carlos_Atlas_Original_110
+  - first:
+      213: 8135619555903760034
+    second: Carlos_Atlas_Original_111
+  - first:
+      213: 3948945968049777876
+    second: Carlos_Atlas_Original_112
+  - first:
+      213: -4718130246479345730
+    second: Carlos_Atlas_Original_113
+  - first:
+      213: 5034070326601226958
+    second: Carlos_Atlas_Original_114
+  - first:
+      213: 2142330148003525648
+    second: Carlos_Atlas_Original_115
+  - first:
+      213: -4947151706573518778
+    second: Carlos_Atlas_Original_116
+  - first:
+      213: -1207411899689275863
+    second: Carlos_Atlas_Original_117
+  - first:
+      213: -6072197444726190140
+    second: Carlos_Atlas_Original_118
+  - first:
+      213: -3705048078664266377
+    second: Carlos_Atlas_Original_119
+  - first:
+      213: 4594999552261617766
+    second: Carlos_Atlas_Original_120
+  - first:
+      213: 6468170177176637609
+    second: Carlos_Atlas_Original_121
+  - first:
+      213: -7583322396779353720
+    second: Carlos_Atlas_Original_122
+  - first:
+      213: -4800801959877944094
+    second: Carlos_Atlas_Original_123
+  - first:
+      213: -4725727388417224674
+    second: Carlos_Atlas_Original_124
+  - first:
+      213: 323285928031388059
+    second: Carlos_Atlas_Original_125
+  - first:
+      213: 7305466525130383192
+    second: Carlos_Atlas_Original_126
+  - first:
+      213: -2164786738958261777
+    second: Carlos_Atlas_Original_127
+  - first:
+      213: -5235328879959432310
+    second: Carlos_Atlas_Original_128
+  - first:
+      213: 6545404214553886172
+    second: Carlos_Atlas_Original_129
+  - first:
+      213: 3346881193438254195
+    second: Carlos_Atlas_Original_130
+  - first:
+      213: 5858062484450152976
+    second: Carlos_Atlas_Original_131
+  - first:
+      213: 8572151677199357581
+    second: Carlos_Atlas_Original_132
+  - first:
+      213: 2072050751199073023
+    second: Carlos_Atlas_Original_133
+  - first:
+      213: 6219450772797403207
+    second: Carlos_Atlas_Original_134
+  - first:
+      213: 2440933868259126081
+    second: Carlos_Atlas_Original_135
+  - first:
+      213: 2223833246235037303
+    second: Carlos_Atlas_Original_136
+  - first:
+      213: 7711328421572857590
+    second: Carlos_Atlas_Original_137
+  - first:
+      213: -3864786687072450543
+    second: Carlos_Atlas_Original_138
+  - first:
+      213: 3871487096940950254
+    second: Carlos_Atlas_Original_139
+  - first:
+      213: -8306261228719805172
+    second: Carlos_Atlas_Original_140
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1244
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ead40c9d15ebcec0800000000000000
+      internalID: -3545488366289757468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 943
+        width: 276
+        height: 298
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efe0c9ce86f804550800000000000000
+      internalID: 6143067572542377726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1116
+        width: 39
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40c42022726a5cb70800000000000000
+      internalID: 8918717324081646596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_3
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 1148
+        width: 94
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cde9cc644f9e92e0800000000000000
+      internalID: -2117079658585788990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_4
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 1207
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdc481d774ad5ac80800000000000000
+      internalID: -8311997536666104613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_5
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 923
+        width: 230
+        height: 319
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fa1876bc35a46ac0800000000000000
+      internalID: -3862780900199097615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_6
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 1171
+        width: 55
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8747a3b5cbf62560800000000000000
+      internalID: 7288789873486940045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_7
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 891
+        width: 306
+        height: 348
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0ea68f2188f635a0800000000000000
+      internalID: -6541768174977241587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_8
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 891
+        width: 307
+        height: 349
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff0cc83c0302ba2c0800000000000000
+      internalID: -4419403215522709249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_9
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 1191
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b31afaac72b4d0300800000000000000
+      internalID: 219914591087337787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_10
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 1181
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f85ed2f43bd9728f0800000000000000
+      internalID: -565309834758593137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_11
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 1147
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f9df239044a74740800000000000000
+      internalID: 5136254497293588976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_12
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 1130
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26c259b1d5585f5e0800000000000000
+      internalID: -1876447034788729758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_13
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 1150
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3b4baa6eeee1a1c0800000000000000
+      internalID: -4494048245379806404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_14
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 1139
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd9eccb879fa411a0800000000000000
+      internalID: -6839648868648556068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_15
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 1052
+        width: 29
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92c56e9b1d9b77e00800000000000000
+      internalID: 1042506149177744425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_16
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 1152
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bed4a022ca62a66a0800000000000000
+      internalID: -6455304595134853653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_17
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1145
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac0ef772fc0839df0800000000000000
+      internalID: -174654333328039734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_18
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 1130
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9d3ffa304b7ba700800000000000000
+      internalID: 552670895080947098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_19
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 1020
+        width: 68
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aa78d140095973c0800000000000000
+      internalID: -4361356906492036448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_20
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 1092
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc6416e2cf3980540800000000000000
+      internalID: 4974388499749881551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_21
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 1052
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ed71bb8bcf06d8b0800000000000000
+      internalID: -5127893758818288160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_22
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 1018
+        width: 32
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 340c751fb960b0540800000000000000
+      internalID: 4975077480199602243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_23
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 1050
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5e75559b070a8b00800000000000000
+      internalID: 831484827534720606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_24
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 1046
+        width: 31
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0f7946d6e3b8a5b0800000000000000
+      internalID: -5356833952738214133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_25
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 1008
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62709e24fc44e7750800000000000000
+      internalID: 6304552185336760102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_26
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 1019
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f0e6d240507846a0800000000000000
+      internalID: -6464793775069273869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_27
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 1010
+        width: 35
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97c8dc0ce105b05f0800000000000000
+      internalID: -789449216659452807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_28
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 1027
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12a87d27bd06aff90800000000000000
+      internalID: -6919111381860513247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_29
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 996
+        width: 40
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0eac5a3e2a0ea810800000000000000
+      internalID: 1778370096521850378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_30
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 992
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c87e1f396a1b7a0f0800000000000000
+      internalID: -1105719854491375732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_31
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 941
+        width: 6
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3daefcc89c5da0c50800000000000000
+      internalID: 6632348462884055763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_32
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 883
+        width: 34
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adf7b08cbb29166b0800000000000000
+      internalID: -5304797550852997158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_33
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 952
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd8dec6c8c84b4a00800000000000000
+      internalID: 741766590798682331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_34
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 935
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ed87e0b103ab15a0800000000000000
+      internalID: -6549462005421994520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 479
+        width: 307
+        height: 446
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 221561038a1118610800000000000000
+      internalID: 1621596754889036066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_36
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 505
+        width: 300
+        height: 422
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d0d96a5a06b2d200800000000000000
+      internalID: 203425088767906000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_37
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 923
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b6d6d9d6f12ee250800000000000000
+      internalID: 5975751099667633846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_38
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 925
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a67244f7db80ce60800000000000000
+      internalID: 7980532299332744873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_39
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 923
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e17d2e33c8b5e26c0800000000000000
+      internalID: -4166291947547076834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_40
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 248
+        width: 349
+        height: 674
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a7b95288c7f91870800000000000000
+      internalID: 8654220599521556385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_41
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 891
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea30bc962cc5f12d0800000000000000
+      internalID: -3305821611398331474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_42
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 326
+        width: 283
+        height: 591
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfcd9e3a371f44b90800000000000000
+      internalID: -7258411220440851205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_43
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 849
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be8de16860ba25710800000000000000
+      internalID: 1680593655470938347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_44
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 867
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b096adeb182539220800000000000000
+      internalID: 2491425736072259851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_45
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 730
+        width: 53
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d31892f3f409c7c50800000000000000
+      internalID: 6664360218637992253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_46
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 853
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8914b4312bc8e6000800000000000000
+      internalID: 31116943893938584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_47
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 825
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30450888684f28510800000000000000
+      internalID: 1550070080421778435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_48
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 739
+        width: 67
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad4023d768e21d9d0800000000000000
+      internalID: -2751366742185736998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_49
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 842
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94e269d081662fd80800000000000000
+      internalID: -8218394116504539575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_50
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 849
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b78a0528b585e7cf0800000000000000
+      internalID: -252667379034576773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_51
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 779
+        width: 44
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1686772e0255f0e70800000000000000
+      internalID: 9083572573156370529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_52
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 829
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 068d084459b364c70800000000000000
+      internalID: 8954910421358270560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_53
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 828
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c30ac5a9031e05c0800000000000000
+      internalID: -4247436466406685757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_54
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 825
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63acf9275bd8033c0800000000000000
+      internalID: -4381846626979821002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_55
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 793
+        width: 26
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ad14264cfaaf6a90800000000000000
+      internalID: -7318442868968514135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_56
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 741
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1716204249e5a55e0800000000000000
+      internalID: -1920118300767788687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_57
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 744
+        width: 30
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90ef6f1a5e79095f0800000000000000
+      internalID: -751934125250249207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_58
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 754
+        width: 22
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1977a2381f4b63e40800000000000000
+      internalID: 5635890933081470865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_59
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 763
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6da89e7d2e92bd460800000000000000
+      internalID: 7267448477954181846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_60
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 723
+        width: 29
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8be5a13e827f09f40800000000000000
+      internalID: 5733354080623550136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_61
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 718
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d108510e767781f80800000000000000
+      internalID: -8135621438819958755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_62
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 722
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f75433d19b895cb0800000000000000
+      internalID: -4874711663221909512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_63
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 686
+        width: 8
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ad4314f5e740df10800000000000000
+      internalID: 2292411263299571109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_64
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 704
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a56163bacf1ac1d0800000000000000
+      internalID: -3329814019033700957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_65
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 681
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75980ba36fba09690800000000000000
+      internalID: -7597383497339074217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_66
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 600
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17b0f7bf1005b0380800000000000000
+      internalID: -9004015060552578191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_67
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 610
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a62568aad84c58b20800000000000000
+      internalID: 3136128828263780970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_68
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 570
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bf215dccb6b6f020800000000000000
+      internalID: 2375286775499272121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_69
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 562
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 202c05cb250eb6300800000000000000
+      internalID: 246537250573173250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_70
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 365
+        width: 244
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 831b73837aee20ad0800000000000000
+      internalID: -2737363221517717192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_71
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 550
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e173685d32167c60800000000000000
+      internalID: 7815454258033291746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_72
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 544
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46dfa16220d358e10800000000000000
+      internalID: 2199231072478887268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_73
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 521
+        width: 21
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53bed84a82038c030800000000000000
+      internalID: 3515112460280261429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_74
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 548
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a976f623dc56cc70800000000000000
+      internalID: 8990975768053316004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_75
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 552
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a316018ec9c9e2d0800000000000000
+      internalID: -3248843767405997144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_76
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 300
+        width: 192
+        height: 235
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26078810fa0166da0800000000000000
+      internalID: -5952051513692491678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_77
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 529
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25d8d0816bd824840800000000000000
+      internalID: 5206879932420820306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_78
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 526
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e09354798d5a63a00800000000000000
+      internalID: 735957938791069966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_79
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 517
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe15641fdb4561a0800000000000000
+      internalID: -6816959039463416069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_80
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 530
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95ae29b8b04919890800000000000000
+      internalID: -7453013131014247847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_81
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 519
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64422d717de3a0590800000000000000
+      internalID: -7707278718752644026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_82
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 535
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80509ca4e81cfad20800000000000000
+      internalID: 3292062669515326728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_83
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 531
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba39af3a9bbfcd7e0800000000000000
+      internalID: -1739238581333224533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_84
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 517
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67c310387d4671dc0800000000000000
+      internalID: -3668352494691337098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_85
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 471
+        width: 31
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00bcc78ed20e8d3f0800000000000000
+      internalID: -875703639744918784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_86
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 513
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93a2b1a60746c9990800000000000000
+      internalID: -7377911655560435143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_87
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 511
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57c627a96d82220f0800000000000000
+      internalID: -1143306453219382155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_88
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 451
+        width: 44
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9566df5040f6022f0800000000000000
+      internalID: -999677054205204903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_89
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 306
+        width: 193
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 725136eb689695970800000000000000
+      internalID: 8744136178957227303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_90
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 521
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a265cdba321640bd0800000000000000
+      internalID: -2664898273661397462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_91
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 463
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e92f6ac9a647861f0800000000000000
+      internalID: -1051462511747468642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_92
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 455
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32fc2ae0ed43a0d60800000000000000
+      internalID: 7857150628234186531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_93
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 457
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d957e0d3008f9f90800000000000000
+      internalID: -6944691346503935531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_94
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 455
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6091d22682b15f600800000000000000
+      internalID: 501336793781442822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_95
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 455
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a24cb17192eff87e0800000000000000
+      internalID: -1760909476843764694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_96
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 409
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53e87a2ccc4b20dd0800000000000000
+      internalID: -2521254049841967563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_97
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 429
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04723fe8227fd4b00800000000000000
+      internalID: 814578835423176512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_98
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 425
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dc4ac6fb10fc9270800000000000000
+      internalID: 8258739819585883351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_99
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 377
+        width: 33
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1702f3b300c1e5930800000000000000
+      internalID: 4133772295292264561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_100
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 347
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bad04e5bcfdddfec0800000000000000
+      internalID: -3531422455335481941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_101
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 365
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8faf814693d6c1f20800000000000000
+      internalID: 3394708312390433528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_102
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 311
+        width: 45
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a4b104ee9ebc7610800000000000000
+      internalID: 1620379555585963172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_103
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 393
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 192fae7a916150a00800000000000000
+      internalID: 722007614710018705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_104
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 355
+        width: 56
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e71727f54a941ed0800000000000000
+      internalID: -2444159072465381399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_105
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 363
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74b7ce98c999cfa00800000000000000
+      internalID: 791676532118289223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_106
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 345
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 495054225f4d65c70800000000000000
+      internalID: 8959582658007205268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_107
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 286
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b705f0a04f305a250800000000000000
+      internalID: 5955170428943028347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_108
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 0
+        width: 311
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cadb5b8769d53390800000000000000
+      internalID: -7839120537625568571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_109
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 318
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88bea5be6f6304eb0800000000000000
+      internalID: -4737726373855302776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_110
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 321
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea5c8ba8c03c18900800000000000000
+      internalID: 685043076971414958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_111
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 322
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a66d59b1e687e070800000000000000
+      internalID: 8135619555903760034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_112
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 310
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dc61de7f697dc630800000000000000
+      internalID: 3948945968049777876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_113
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 307
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb7829ed985d58eb0800000000000000
+      internalID: -4718130246479345730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_114
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 294
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eca96675a4c9cd540800000000000000
+      internalID: 5034070326601226958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_115
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 294
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0143c574be51bbd10800000000000000
+      internalID: 2142330148003525648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_116
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 292
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 648c7b7ebbf285bb0800000000000000
+      internalID: -4947151706573518778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_117
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 0
+        width: 278
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92ee07d36496e3fe0800000000000000
+      internalID: -1207411899689275863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_118
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 223
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cf8f0d88983bbba0800000000000000
+      internalID: -6072197444726190140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_119
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 223
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77d09731766059cc0800000000000000
+      internalID: -3705048078664266377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_120
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 238
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 668f1a75fb7b4cf30800000000000000
+      internalID: 4594999552261617766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_121
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 212
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a0936d918e83c950800000000000000
+      internalID: 6468170177176637609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_122
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 180
+        width: 15
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 889e3b25570a2c690800000000000000
+      internalID: -7583322396779353720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_123
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 214
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ecd970ad00206db0800000000000000
+      internalID: -4800801959877944094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_124
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 210
+        width: 49
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e109e0c6af7da6eb0800000000000000
+      internalID: -4725727388417224674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_125
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 290
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b918135b6da8c7400800000000000000
+      internalID: 323285928031388059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_126
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 218
+        width: 52
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85f57ec391b326560800000000000000
+      internalID: 7305466525130383192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_127
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 0
+        width: 282
+        height: 298
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe1aae13ee125f1e0800000000000000
+      internalID: -2164786738958261777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_128
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 196
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a83aca32f106857b0800000000000000
+      internalID: -5235328879959432310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_129
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 178
+        width: 34
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdd34df3472f5da50800000000000000
+      internalID: 6545404214553886172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_130
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 148
+        width: 21
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 374925086b2827e20800000000000000
+      internalID: 3346881193438254195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_131
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 176
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01291b1dac40c4150800000000000000
+      internalID: 5858062484450152976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_132
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 162
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d869c30888666f670800000000000000
+      internalID: 8572151677199357581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_133
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 148
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff25dc51e2761cc10800000000000000
+      internalID: 2072050751199073023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_134
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 128
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7403e9a968def4650800000000000000
+      internalID: 6219450772797403207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_135
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 134
+        width: 31
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14b2ec9ab60ffd120800000000000000
+      internalID: 2440933868259126081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_136
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 114
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77e0b891e84acde10800000000000000
+      internalID: 2223833246235037303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_137
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 119
+        width: 25
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fe4932d754240b60800000000000000
+      internalID: 7711328421572857590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_138
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 91
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11843601cf48d5ac0800000000000000
+      internalID: -3864786687072450543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_139
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 89
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee27cada0094ab530800000000000000
+      internalID: 3871487096940950254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carlos_Atlas_Original_140
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 73
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d6e82cb6b3abc80800000000000000
+      internalID: -8306261228719805172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Carlos_Atlas_Original_0: -3545488366289757468
+      Carlos_Atlas_Original_1: 6143067572542377726
+      Carlos_Atlas_Original_10: -565309834758593137
+      Carlos_Atlas_Original_100: -3531422455335481941
+      Carlos_Atlas_Original_101: 3394708312390433528
+      Carlos_Atlas_Original_102: 1620379555585963172
+      Carlos_Atlas_Original_103: 722007614710018705
+      Carlos_Atlas_Original_104: -2444159072465381399
+      Carlos_Atlas_Original_105: 791676532118289223
+      Carlos_Atlas_Original_106: 8959582658007205268
+      Carlos_Atlas_Original_107: 5955170428943028347
+      Carlos_Atlas_Original_108: -7839120537625568571
+      Carlos_Atlas_Original_109: -4737726373855302776
+      Carlos_Atlas_Original_11: 5136254497293588976
+      Carlos_Atlas_Original_110: 685043076971414958
+      Carlos_Atlas_Original_111: 8135619555903760034
+      Carlos_Atlas_Original_112: 3948945968049777876
+      Carlos_Atlas_Original_113: -4718130246479345730
+      Carlos_Atlas_Original_114: 5034070326601226958
+      Carlos_Atlas_Original_115: 2142330148003525648
+      Carlos_Atlas_Original_116: -4947151706573518778
+      Carlos_Atlas_Original_117: -1207411899689275863
+      Carlos_Atlas_Original_118: -6072197444726190140
+      Carlos_Atlas_Original_119: -3705048078664266377
+      Carlos_Atlas_Original_12: -1876447034788729758
+      Carlos_Atlas_Original_120: 4594999552261617766
+      Carlos_Atlas_Original_121: 6468170177176637609
+      Carlos_Atlas_Original_122: -7583322396779353720
+      Carlos_Atlas_Original_123: -4800801959877944094
+      Carlos_Atlas_Original_124: -4725727388417224674
+      Carlos_Atlas_Original_125: 323285928031388059
+      Carlos_Atlas_Original_126: 7305466525130383192
+      Carlos_Atlas_Original_127: -2164786738958261777
+      Carlos_Atlas_Original_128: -5235328879959432310
+      Carlos_Atlas_Original_129: 6545404214553886172
+      Carlos_Atlas_Original_13: -4494048245379806404
+      Carlos_Atlas_Original_130: 3346881193438254195
+      Carlos_Atlas_Original_131: 5858062484450152976
+      Carlos_Atlas_Original_132: 8572151677199357581
+      Carlos_Atlas_Original_133: 2072050751199073023
+      Carlos_Atlas_Original_134: 6219450772797403207
+      Carlos_Atlas_Original_135: 2440933868259126081
+      Carlos_Atlas_Original_136: 2223833246235037303
+      Carlos_Atlas_Original_137: 7711328421572857590
+      Carlos_Atlas_Original_138: -3864786687072450543
+      Carlos_Atlas_Original_139: 3871487096940950254
+      Carlos_Atlas_Original_14: -6839648868648556068
+      Carlos_Atlas_Original_140: -8306261228719805172
+      Carlos_Atlas_Original_15: 1042506149177744425
+      Carlos_Atlas_Original_16: -6455304595134853653
+      Carlos_Atlas_Original_17: -174654333328039734
+      Carlos_Atlas_Original_18: 552670895080947098
+      Carlos_Atlas_Original_19: -4361356906492036448
+      Carlos_Atlas_Original_2: 8918717324081646596
+      Carlos_Atlas_Original_20: 4974388499749881551
+      Carlos_Atlas_Original_21: -5127893758818288160
+      Carlos_Atlas_Original_22: 4975077480199602243
+      Carlos_Atlas_Original_23: 831484827534720606
+      Carlos_Atlas_Original_24: -5356833952738214133
+      Carlos_Atlas_Original_25: 6304552185336760102
+      Carlos_Atlas_Original_26: -6464793775069273869
+      Carlos_Atlas_Original_27: -789449216659452807
+      Carlos_Atlas_Original_28: -6919111381860513247
+      Carlos_Atlas_Original_29: 1778370096521850378
+      Carlos_Atlas_Original_3: -2117079658585788990
+      Carlos_Atlas_Original_30: -1105719854491375732
+      Carlos_Atlas_Original_31: 6632348462884055763
+      Carlos_Atlas_Original_32: -5304797550852997158
+      Carlos_Atlas_Original_33: 741766590798682331
+      Carlos_Atlas_Original_34: -6549462005421994520
+      Carlos_Atlas_Original_35: 1621596754889036066
+      Carlos_Atlas_Original_36: 203425088767906000
+      Carlos_Atlas_Original_37: 5975751099667633846
+      Carlos_Atlas_Original_38: 7980532299332744873
+      Carlos_Atlas_Original_39: -4166291947547076834
+      Carlos_Atlas_Original_4: -8311997536666104613
+      Carlos_Atlas_Original_40: 8654220599521556385
+      Carlos_Atlas_Original_41: -3305821611398331474
+      Carlos_Atlas_Original_42: -7258411220440851205
+      Carlos_Atlas_Original_43: 1680593655470938347
+      Carlos_Atlas_Original_44: 2491425736072259851
+      Carlos_Atlas_Original_45: 6664360218637992253
+      Carlos_Atlas_Original_46: 31116943893938584
+      Carlos_Atlas_Original_47: 1550070080421778435
+      Carlos_Atlas_Original_48: -2751366742185736998
+      Carlos_Atlas_Original_49: -8218394116504539575
+      Carlos_Atlas_Original_5: -3862780900199097615
+      Carlos_Atlas_Original_50: -252667379034576773
+      Carlos_Atlas_Original_51: 9083572573156370529
+      Carlos_Atlas_Original_52: 8954910421358270560
+      Carlos_Atlas_Original_53: -4247436466406685757
+      Carlos_Atlas_Original_54: -4381846626979821002
+      Carlos_Atlas_Original_55: -7318442868968514135
+      Carlos_Atlas_Original_56: -1920118300767788687
+      Carlos_Atlas_Original_57: -751934125250249207
+      Carlos_Atlas_Original_58: 5635890933081470865
+      Carlos_Atlas_Original_59: 7267448477954181846
+      Carlos_Atlas_Original_6: 7288789873486940045
+      Carlos_Atlas_Original_60: 5733354080623550136
+      Carlos_Atlas_Original_61: -8135621438819958755
+      Carlos_Atlas_Original_62: -4874711663221909512
+      Carlos_Atlas_Original_63: 2292411263299571109
+      Carlos_Atlas_Original_64: -3329814019033700957
+      Carlos_Atlas_Original_65: -7597383497339074217
+      Carlos_Atlas_Original_66: -9004015060552578191
+      Carlos_Atlas_Original_67: 3136128828263780970
+      Carlos_Atlas_Original_68: 2375286775499272121
+      Carlos_Atlas_Original_69: 246537250573173250
+      Carlos_Atlas_Original_7: -6541768174977241587
+      Carlos_Atlas_Original_70: -2737363221517717192
+      Carlos_Atlas_Original_71: 7815454258033291746
+      Carlos_Atlas_Original_72: 2199231072478887268
+      Carlos_Atlas_Original_73: 3515112460280261429
+      Carlos_Atlas_Original_74: 8990975768053316004
+      Carlos_Atlas_Original_75: -3248843767405997144
+      Carlos_Atlas_Original_76: -5952051513692491678
+      Carlos_Atlas_Original_77: 5206879932420820306
+      Carlos_Atlas_Original_78: 735957938791069966
+      Carlos_Atlas_Original_79: -6816959039463416069
+      Carlos_Atlas_Original_8: -4419403215522709249
+      Carlos_Atlas_Original_80: -7453013131014247847
+      Carlos_Atlas_Original_81: -7707278718752644026
+      Carlos_Atlas_Original_82: 3292062669515326728
+      Carlos_Atlas_Original_83: -1739238581333224533
+      Carlos_Atlas_Original_84: -3668352494691337098
+      Carlos_Atlas_Original_85: -875703639744918784
+      Carlos_Atlas_Original_86: -7377911655560435143
+      Carlos_Atlas_Original_87: -1143306453219382155
+      Carlos_Atlas_Original_88: -999677054205204903
+      Carlos_Atlas_Original_89: 8744136178957227303
+      Carlos_Atlas_Original_9: 219914591087337787
+      Carlos_Atlas_Original_90: -2664898273661397462
+      Carlos_Atlas_Original_91: -1051462511747468642
+      Carlos_Atlas_Original_92: 7857150628234186531
+      Carlos_Atlas_Original_93: -6944691346503935531
+      Carlos_Atlas_Original_94: 501336793781442822
+      Carlos_Atlas_Original_95: -1760909476843764694
+      Carlos_Atlas_Original_96: -2521254049841967563
+      Carlos_Atlas_Original_97: 814578835423176512
+      Carlos_Atlas_Original_98: 8258739819585883351
+      Carlos_Atlas_Original_99: 4133772295292264561
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,2 @@
+using UnityEngine;
+public class SideCameraFollow:MonoBehaviour{public Transform target;[SerializeField]Vector2 min=new(-2,-1),max=new(52,4);[SerializeField]float smooth=5f;void LateUpdate(){if(!target)return;var p=transform.position;var q=new Vector3(Mathf.Clamp(target.position.x,min.x,max.x),Mathf.Clamp(target.position.y+1,min.y,max.y),p.z);transform.position=Vector3.Lerp(p,q,1-Mathf.Exp(-smooth*Time.deltaTime));}}
