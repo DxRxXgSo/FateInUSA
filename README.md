@@ -8,6 +8,8 @@ Proyecto de plataformas 2D en Unity `6000.3.23f1`. El Nivel 1 usa recursos pixel
 git clone https://github.com/DxRxXgSo/FateInUSA.git
 ```
 
+La copia portátil del paquete de recursos está disponible en [FateInUSA_Tilesets_y_Assets_Unity6.zip](Docs/AssetPackage/FateInUSA_Tilesets_y_Assets_Unity6.zip). Los recursos gráficos ya están integrados también en `Assets/_FateInUSA/Art/Prepared/`.
+
 ## Abrir
 
 Abre la carpeta del repositorio con Unity `6000.3.23f1` y la escena `Assets/_FateInUSA/Scenes/Level01_BarrioLogan.unity`.

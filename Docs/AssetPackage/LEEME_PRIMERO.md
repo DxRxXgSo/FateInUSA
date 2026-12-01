@@ -4,6 +4,7 @@
 
 ## Entrega y estado
 
+- La copia portátil del paquete fuente está en `Docs/AssetPackage/FateInUSA_Tilesets_y_Assets_Unity6.zip`. Se sustituyeron las rutas personales de Windows por `%USERPROFILE%`; el ZIP original de OneDrive permanece intacto.
 - **93 módulos separados de Logan**, 103 módulos de Ciudad y 88 módulos de Comisaria.
 - **10 tiles de material de 64 × 64 píxeles**, con los bordes opuestos idénticos por píxel; sirven para rellenos repetibles, **no** para autorresolver esquinas/plataformas.
 - **80 celdas de animación** (4 × 4 por personaje), con canvas uniforme de 314 × 314.
